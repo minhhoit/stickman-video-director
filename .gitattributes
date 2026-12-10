@@ -26,3 +26,22 @@
 *.ttf binary
 *.otf binary
 *.woff2 binary
+
+# Exclude heavy media and non-plugin directories from GitHub repository archives (zip/tarball)
+# so Claude and Antigravity plugin installers stay well under archive size limits.
+# All media assets remain intact in Git for `git clone` and `./install.sh`.
+assets/ export-ignore
+docs/ export-ignore
+tests/ export-ignore
+scripts/ export-ignore
+*.mp4 export-ignore
+*.gif export-ignore
+*.wav export-ignore
+*.mp3 export-ignore
+*.ogg export-ignore
+*.m4a export-ignore
+*.flac export-ignore
+*.png export-ignore
+*.jpg export-ignore
+*.jpeg export-ignore
+*.webp export-ignore
