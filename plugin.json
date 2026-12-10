@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "stickman-video-director",
+  "displayName": "Stickman Video Director",
+  "version": "1.0.0",
+  "description": "Turn topics, notes, articles, or scripts into finished 2D stickman & whiteboard animated MP4 videos across 20 visual styles (Model Engine A1-A10 & Code Engine B1-B10).",
+  "author": {
+    "name": "minhhoit",
+    "url": "https://github.com/minhhoit"
+  },
+  "homepage": "https://github.com/minhhoit/stickman-video-director",
+  "repository": "https://github.com/minhhoit/stickman-video-director",
+  "suggestedPrompts": [
+    "Create a 60-second B1 Minimal Line Art stickman explainer video about why procrastination happens",
+    "Make a 9:16 B9 Whiteboard Animation video explaining compound interest",
+    "List all 20 stickman video styles and help me pick the best one for my topic"
+  ]
+}

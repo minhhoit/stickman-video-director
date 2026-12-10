@@ -233,13 +233,61 @@ Still deciding on a style? Below, you’ll find detailed descriptions, suggested
 
 You can also use this skill with other agents that can read and write files and run commands. Results may vary with the model’s capabilities, tool setup, and execution approach.
 
-### Step 1: Install the skill
+### Step 1: Install the plugin / skill
 
-On first use, your agent will check the required setup and help you install or configure anything missing. Send the following to your AI agent:
+#### Option A: Fast 1-command installer for Claude Code & Antigravity (Recommended)
+
+Uses Git sparse checkout to skip heavy README preview videos and install only the plugin/skill files in seconds:
+
+```bash
+# Install globally for both Claude Code and Antigravity
+curl -fsSL https://raw.githubusercontent.com/minhhoit/stickman-video-director/main/install.sh | bash
+
+# Or install for a single tool
+curl -fsSL https://raw.githubusercontent.com/minhhoit/stickman-video-director/main/install.sh | bash -s -- --claude
+curl -fsSL https://raw.githubusercontent.com/minhhoit/stickman-video-director/main/install.sh | bash -s -- --antigravity
+
+# Install into the current project only (.claude/skills & .agents/plugins)
+curl -fsSL https://raw.githubusercontent.com/minhhoit/stickman-video-director/main/install.sh | bash -s -- --project
+
+# Uninstall
+curl -fsSL https://raw.githubusercontent.com/minhhoit/stickman-video-director/main/install.sh | bash -s -- --uninstall
+```
+
+#### Option B: Claude Code native plugin marketplace
+
+In Claude Code (2.1.275+):
+
+```text
+/plugin install stickman-video-director --marketplace minhhoit/stickman-video-director
+```
+
+Or in two steps:
+
+```text
+/plugin marketplace add minhhoit/stickman-video-director
+/plugin install stickman-video-director@stickman-video-director
+```
+
+#### Option C: Antigravity native plugin CLI
+
+```bash
+agy plugin install https://github.com/minhhoit/stickman-video-director
+```
+
+Once installed, invoke `/directing-stickman-videos` or manage the plugin in **Customizations > Installed**.
+
+#### Option D: `skills.sh` CLI or chat prompt
+
+```bash
+npx skills add minhhoit/stickman-video-director --skill directing-stickman-videos
+```
+
+Or send the following to your AI agent:
 
 ```text
 Help me install this skill:
-https://github.com/kaomei/stickman-video-director
+https://github.com/minhhoit/stickman-video-director
 
 After installation, read SKILL.md and tell me you’re ready.
 ```

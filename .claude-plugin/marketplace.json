@@ -1,0 +1,34 @@
+{
+  "name": "stickman-video-director",
+  "owner": {
+    "name": "minhhoit",
+    "url": "https://github.com/minhhoit"
+  },
+  "metadata": {
+    "description": "Stickman Video Director plugin marketplace for Claude Code — 20 battle-tested 2D stickman & whiteboard video styles."
+  },
+  "plugins": [
+    {
+      "name": "stickman-video-director",
+      "source": "./",
+      "description": "Turn topics, notes, articles, or scripts into finished 2D stickman & whiteboard animated MP4 videos across 20 visual styles (Model Engine A1-A10 & Code Engine B1-B10).",
+      "version": "1.0.0",
+      "author": {
+        "name": "minhhoit",
+        "url": "https://github.com/minhhoit"
+      },
+      "homepage": "https://github.com/minhhoit/stickman-video-director",
+      "repository": "https://github.com/minhhoit/stickman-video-director",
+      "license": "MIT",
+      "keywords": [
+        "stickman",
+        "video",
+        "animation",
+        "whiteboard",
+        "youtube",
+        "shorts",
+        "ffmpeg"
+      ]
+    }
+  ]
+}
