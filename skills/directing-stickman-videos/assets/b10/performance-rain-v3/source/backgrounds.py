@@ -69,7 +69,7 @@ def foot_steps(t,initial,steps):
     return tuple(map(tuple,f))
 
 class Rain:
-    key='01-rain';title='雨天候车 · The First Step'
+    key='01-rain';title='Waiting in the Rain · The First Step'
     captions=[(0,1.65,["Waiting won't stop it."],'stop it.'),(1.8,3.65,['Take the first step.'],'first step.'),(3.85,6.3,['Okay. A smaller one.'],'smaller one.'),(6.55,9.95,['Make your own shelter.'],'shelter.')]
     cues=[(.22,'rain_flinch'),(.67,'runner_slide'),(1.27,'canopy_snap'),(2.88,'wet_step'),(3.22,'puddle_splash'),(3.72,'back_step'),(5.22,'small_step'),(5.87,'wet_step'),(6.76,'wet_step'),(7.39,'wet_step'),(8.16,'palm_rain')]
     beats=[(0,1.55,'Rain lands; shoulders flinch; both hands drive the runner, canopy snaps and settles.'),(1.55,3.4,'Commit to first step; planted foot splashes the puddle.'),(3.4,4.6,'Recoil, look down and recover the planted balance.'),(4.6,7.55,'Smaller steps around the puddle, with alternating support feet.'),(7.55,10,'Open palm catches rain while the umbrella and body settle.')]
@@ -156,7 +156,7 @@ class Rain:
         captions(Painter(im),t,Rain.captions,'#f0c18c');return im
 
 class Park:
-    key='02-park';title='公园一页 · An Unplanned Moment'
+    key='02-park';title='A Page in the Park · An Unplanned Moment'
     captions=[(0,1.55,['One more thing.'],'more thing.'),(1.75,3.8,['Then the day interrupted.'],'interrupted.'),(4.05,6.4,["You don't have to",'finish everything.'],'everything.'),(6.7,9.95,["Some moments", "aren't tasks."],"aren't tasks.")]
     cues=[(.31,'pen_check'),(.88,'pen_check'),(1.55,'leaf_land'),(2.31,'brush_leaf'),(2.69,'leaf_return'),(3.22,'pen_put_down'),(3.79,'leaf_pickup'),(5.44,'book_close'),(6.67,'leaf_release')]
     beats=[(0,1.6,'Quick list checks; falling leaf lands on the working page.'),(1.6,2.95,'Head follows interruption; brush it away, but it returns.'),(2.95,4.75,'Put pen down; deliberately pick up leaf and inspect it.'),(4.75,6.7,'Far hand closes notebook; open the leaf hand.'),(6.7,10,'Leaf catches breeze; head tracks it; hand rests and body relaxes.')]
@@ -241,7 +241,7 @@ class Park:
         captions(Painter(im),t,Park.captions,'#ebcd84');return im
 
 class Laundry:
-    key='03-laundry';title='洗衣间隙 · Let It Finish'
+    key='03-laundry';title='Laundry Pause · Let It Finish'
     captions=[(0,1.6,['Faster. Faster.'],'Faster.'),(1.85,3.85,["It won't finish sooner."],'sooner.'),(4.05,6.8,['Then, a little warmth.'],'warmth.'),(7,9.95,['Let some things','take their time.'],'their time.')]
     cues=[(.48,'locked_latch'),(1.1,'button_press'),(1.48,'impatient_tap'),(1.83,'impatient_tap'),(2.35,'cycle_chime'),(2.87,'latch_release'),(2.94,'door_hinge'),(3.89,'cloth_grip'),(4.46,'cloth_tension'),(4.92,'cloth_release'),(5.25,'back_step'),(6.22,'cloth_settle'),(7.7,'cloth_fold'),(8.25,'cloth_settle')]
     beats=[(0,1.3,'Pull locked handle, recoil and try a button; the machine continues.'),(1.3,2.55,'Tap foot impatiently; drum decelerates and chime redirects head.'),(2.55,3.55,'Lean before hand reaches latch, open door then release to its stop.'),(3.55,5.55,'Two-hand cloth grip, anticipation, brief resistance and quick pull with backward weight shift.'),(5.55,7.1,'Cloth follows through; hands bring it close.'),(7.1,10,'Hands fold the cloth; arms lower and shoulders relax into a short final hold.')]

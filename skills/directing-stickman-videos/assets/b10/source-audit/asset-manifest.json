@@ -2,7 +2,7 @@
   "schema": "b10-source-asset-audit/1",
   "created_at": "2026-11-14T08:46:35.569584+00:00",
   "style": "B10",
-  "display_name": "B10：生活哲思风",
+  "display_name": "B10: Slice-of-Life",
   "source_root": "historical-project/",
   "audit_scope": {
     "read_only_source": true,
@@ -62,7 +62,7 @@
       },
       "approval": {
         "evidence_source": "Parent agent read original source chat; not inferred from validation flags.",
-        "quote": "我觉得不错，你觉得这个风格适合和你现在这个归到一起么",
+        "quote": "I think this looks good. Do you think this style fits well grouped together with your current one?",
         "approved_scope": "Dark V18 portrait style acknowledged in following source-chat turn.",
         "not_approved_by_this_evidence": [
           "Landscape output",
@@ -114,7 +114,7 @@
       },
       "approval": {
         "evidence_source": "Parent agent read original source chat; not inferred from validation flags.",
-        "quote": "可以的",
+        "quote": "This works",
         "approved_scope": "Lighter top-shade look approved as still; applying it to full film authorized. V7 full film delivered for user review.",
         "not_approved_by_this_evidence": [
           "V7 complete film acceptance",

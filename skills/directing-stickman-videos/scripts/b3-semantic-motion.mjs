@@ -7,7 +7,7 @@ const EPS = 1e-7, ANCHOR_TOLERANCE = 16;
 const EVENT_KINDS = new Set(['action', 'state_change', 'relationship', 'signal_state']);
 const GRAPHIC_ROLES = new Set(['connector', 'emphasis', 'signal', 'artwork', 'decoration']);
 const DELTAS = {x: 2, y: 2, angle: .02, progress: .02, scaleX: .02, scaleY: .02, w: 2};
-const GENERIC = /^(?:pass|passed|ok|okay|good|fine|checked|done|n\/?a|unknown|none|animate|animation|motion|move|movement|effect|decoration|通过|正常|已检查|合格|无|没有|动画|运动|移动|动效|装饰|让画面动起来)[.!。！\s]*$/iu;
+const GENERIC = /^(?:pass|passed|ok|okay|good|fine|checked|done|n\/?a|unknown|none|animate|animation|motion|move|movement|effect|decoration)[.!。\s]*$/iu;
 const LIMITS = [
   'Production declarations and finite geometric/keyframe checks are not semantic or actual-MP4 acceptance.',
   'A connector anchor inside an authored artwork box does not establish the correct real-world object, visible raster ink, alpha visibility after compositing, occlusion, or a truthful relationship.',

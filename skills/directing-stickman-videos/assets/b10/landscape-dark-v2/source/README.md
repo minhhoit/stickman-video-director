@@ -1,11 +1,11 @@
-# B10 原生横屏可编辑工程
+# B10 Native Landscape Editable Project
 
-1920×1080 · 60fps · 16 秒。V2 聚焦人物：原生单卧室近景，移除右侧客厅与屋外全景，放大人物与手机动作，低对比窗景只交代夜到晨。保留原故事、动作时间和 AAC 混音；未添加旁白。
+1920×1080 · 60fps · 16 seconds. V2 focuses on the character: native single-bedroom close-up, removing the right-side living room and exterior panorama, enlarging the character and phone actions, with a low-contrast window view conveying only night-to-morning. Retains the original story, action timing, and AAC mix; no voice-over added.
 
-安装 Pillow、NumPy 并确保本机有 FFmpeg 后，在此目录运行：
+After installing Pillow and NumPy and ensuring FFmpeg is available locally, run in this directory:
 
 ```sh
 python3 build_landscape.py
 ```
 
-仅修改画面时继续复用 audio.m4a；字幕、动作和声音 cue 见 timeline.json。animation/landscape.py 是横屏构图入口；原竖屏 renderer 作为来源资料保留。字体许可保存在 assets/fonts/。本地待审版本，尚未发布。
+Continue reusing `audio.m4a` when modifying visuals only; captions, actions, and sound cues are in `timeline.json`. `animation/landscape.py` is the landscape composition entry point; the original portrait renderer is retained as source reference. Font license is stored in `assets/fonts/`. Local version pending review, unpublished.

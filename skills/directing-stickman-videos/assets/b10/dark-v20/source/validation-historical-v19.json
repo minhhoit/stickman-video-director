@@ -3,7 +3,7 @@
   "status": "local_revision_awaiting_user_review",
   "original": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
   "original_sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
-  "revision": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+  "revision": "historical-project/outputs/B10-final-review-20261115/dark-portrait-two-line-caption-revision/dark-portrait-two-line-caption-revision.mp4",
   "revision_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
   "modification": "Closing caption changed from three semantic lines to two; same typography, color, timing and animation",
   "closing_lines": [

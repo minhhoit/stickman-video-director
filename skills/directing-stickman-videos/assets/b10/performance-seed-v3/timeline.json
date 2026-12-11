@@ -1,5 +1,5 @@
 {
-  "title_zh": "先种下，再等待",
+  "title_zh": "Plant First, Wait After",
   "title_en": "Start Before You Feel Ready",
   "duration": 18,
   "fps": 60,
@@ -87,7 +87,7 @@
   },
   "review_state": "mechanical and sampled decoded-time-section checks passed; normal-speed sensory and listening not certified; local user preview pending",
   "version": "V3",
-  "revision_of": "historical-project/outputs/B10-先种下再等待-V2-20261115",
+  "revision_of": "historical-project/outputs/B10-plant-first-wait-after-V2-20261115",
   "shot_plan": [
     {
       "range": [

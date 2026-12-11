@@ -1,4 +1,4 @@
-# B3 · Retro TV Style / 复古电视风: design and motion
+# B3 · Retro TV Style: design and motion
 
 Read after [Autopilot](autopilot.md) and its [shared production QA](autopilot-production-qa.md). This is B3 of the existing Skill, not a newly named Skill or permission to remake media. The user accepted the dog-behavior v6 and chair/clothes v1 examples. Preserve those recordings and films; they were authored in project-local renderers. The bundled declarative runtime now supports the underlying layered mechanisms, but does not automatically reproduce their art or certify a new story's quality. Apply these decisions only to B3; preserve A/B1/B2.
 

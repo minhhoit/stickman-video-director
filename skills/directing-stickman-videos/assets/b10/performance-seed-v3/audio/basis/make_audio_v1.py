@@ -332,34 +332,34 @@ def create():
         measurement_path='audio/measurements.json', cue_path='audio/cue-manifest.json',
         final_listening='not_checked', files=files)
     (ROOT/'audio-sources.json').write_text(json.dumps(sources,indent=2,ensure_ascii=False)+'\n')
-    contract = f'''# 《先种下，再等待》声音约定
+    contract = f'''# "Plant First, Wait After" Audio Contract
 
-18 秒，48 kHz 双声道，无旁白。三条全长对齐分轨：`audio/music.wav`、`audio/effects.wav`、`audio/ambience.wav`；最终混音为 `audio/mix.wav`。原始合成、时间线与来源记录均保留，暂未发布。
+18 seconds, 48 kHz stereo, no voice-over. Three full-length aligned stems: `audio/music.wav`, `audio/effects.wav`, `audio/ambience.wav`; final mix is `audio/mix.wav`. Original synthesis, timeline, and provenance records are retained, unpublished.
 
-配乐为本次新写的 80 BPM 六小节短曲：轻毛毡钢琴主旋律、柔和拨弦回答与圆润低音。和声从 Gmaj7、D/F#、Em7、Asus(add9)、Gmaj7 到 D(add9) 收束；旋律从犹豫的短动机走向发芽后的高音，16.62 秒落回 D，18 秒前自然淡出。水声和近景接触处降低音乐，避免掩盖细小动作。音乐只做轻度总线峰值整理，动作声保持独立动态；导出前所有分轨应用同一主增益。
+The score is a newly composed 80 BPM six-bar piece: light felt-piano lead melody, soft answering plucks, and round bass. Harmony resolves from Gmaj7, D/F#, Em7, Asus(add9), Gmaj7 to D(add9); melody rises from a hesitant motif to higher notes after sprouting, settles back to D at 16.62s, and fades naturally before 18s. Music ducks slightly during water pouring and close-up contacts to avoid masking subtle actions. Only gentle music-bus peak leveling is applied while keeping action dynamics independent; a single common master gain is applied across all stems before export.
 
-## 动作与材料
+## Actions & Materials
 
-| 时间 | 声音与同步依据 |
+| Time | Sound & Sync Basis |
 | --- | --- |
-| 2.45–2.87 / 3.12–3.84 s | 纸种子包的轻微移位与捏取摩擦，按动作段安排 |
-| 4.32 s | 一粒干种子落土，精确接触起点；声音尺度很小 |
-| 4.80 s | 指尖压土，柔软颗粒声 |
-| 5.65 s | 纸包放在木桌，轻纸响与小接触声 |
-| 6.40 / 6.62 s | 手握喷漆金属壶、壶底离桌 |
-| 7.40–8.92 s | 细水流与轻落土水滴；直接水流在 8.92 s 停止，仅保留很短的墙面反射 |
-| 9.75 / 10.05 s | 金属小壶放回木桌、手指松开；落桌主瞬态严格在 9.75 s |
-| 0–18 s | 克制的露台晨风，少量远处鸟鸣，不加入无依据的交通或人声 |
+| 2.45–2.87 / 3.12–3.84 s | Subtle shifting and pinching friction of paper seed packet, aligned to gesture intervals |
+| 4.32 s | Single dry seed landing in soil, exact contact onset; small physical scale |
+| 4.80 s | Fingertip pressing soil, soft granular sound |
+| 5.65 s | Paper packet set down on wooden bench, light paper rustle and small contact |
+| 6.40 / 6.62 s | Hand gripping painted-metal watering can; base lifting off wooden bench |
+| 7.40–8.92 s | Fine water stream and light droplets onto soil; direct stream stops at 8.92s, leaving only short wall reflection |
+| 9.75 / 10.05 s | Small metal can set back down on wooden bench; finger release; primary set-down transient strictly at 9.75s |
+| 0–18 s | Restrained balcony morning breeze and sparse distant bird chirps, with no unmotivated traffic or voices |
 
-场景为低饱和青绿色喷漆金属小壶、木桌、陶土盆和纸种子包。无电子按键声，不给每次字幕进入另加音效；发芽由音乐回应，不添加“植物爆开”的假接触声。声像仅作小幅空间提示，细节在单声道中仍保留。
+The scene features a desaturated teal painted-metal watering can, wooden bench, terracotta pot, and paper seed packet. No electronic button clicks, and no extra SFX on caption entrances; sprouting is answered musically without adding fake "plant pop" contact sounds. Stereo panning provides subtle spatial cues while preserving detail in mono.
 
-## 已测量与待审范围
+## Measured vs. Pending Review Scope
 
-最终 WAV：**{after['integrated_lufs']:.2f} LUFS / {after['true_peak_dbtp']:.2f} dBTP**，LRA {after['loudness_range_lu']:.2f} LU；项目采用约 −16 LUFS、低于 −2 dBTP 的工作目标。测量工具是 FFmpeg loudnorm，分析值来自 `input_*` 字段；工具日志中的动态归一化输出没有用于生成交付音频。最终混音没有额外限制器、动态响度归一化或削波。
+Final WAV: **{after['integrated_lufs']:.2f} LUFS / {after['true_peak_dbtp']:.2f} dBTP**, LRA {after['loudness_range_lu']:.2f} LU; the project uses a working target around -16 LUFS and below -2 dBTP. Measured via FFmpeg loudnorm using `input_*` fields; dynamic normalization output in tool logs was not used to generate delivered audio. No extra limiter, dynamic loudness normalization, or clipping is applied to the final mix.
 
-每轨均为 864000 帧、48 kHz、双声道、32 位浮点 WAV。交付分轨相加与最终混音的最大误差为 {report['stem_sum_max_absolute_error']:.3g}，来自浮点舍入。哈希、音符、事件与测量详见 `audio-sources.json`、`audio/cue-manifest.json` 和 `audio/measurements.json`。
+Each stem is 864000 frames, 48 kHz, stereo, 32-bit float WAV. Maximum error between summed delivered stems and final mix is {report['stem_sum_max_absolute_error']:.3g}, due to floating-point rounding. Hashes, notes, events, and measurements are detailed in `audio-sources.json`, `audio/cue-manifest.json`, and `audio/measurements.json`.
 
-这是本地合成与客观测量记录。实际完整听审、手机/耳机听感和最终视频编码后的视听同步仍为 **not_checked**；不得据此标记最终音轨听审通过。程序原创与来源清楚不等于承诺平台 Content ID 清权。
+This is a local synthesis and objective measurement record. Actual full listening, phone/headphone playback quality, and audiovisual sync after final video encoding remain **not_checked**; this must not be used to mark final audio listening as passed. Procedural originality and clear provenance do not promise platform Content ID clearance.
 '''
     (ROOT/'audio-contract.md').write_text(contract)
     print(json.dumps(dict(mix=str(OUT/'mix.wav'),gain_db=gain_db,

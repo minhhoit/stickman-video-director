@@ -1,6 +1,6 @@
 # Changelog
 
-[🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
+[🇺🇸 English](CHANGELOG.md) · [🇨🇳 Simplified Chinese](CHANGELOG.zh-CN.md)
 
 > This is the English translation of [`CHANGELOG.zh-CN.md`](CHANGELOG.zh-CN.md). If the two differ, the Chinese version is authoritative.
 >

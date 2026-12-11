@@ -1,85 +1,84 @@
-# B10：生活哲思风—制作标准
+# B10: Slice of Life — Production Standards
 
-本地候选风格，暂不发布。冷色夜景版与暖色生活版同属 B10，没有主次关系；不可因某一样片改为暖色，就覆盖另一版的场景、人物材质、音乐或动作标准。显示名称「生活哲思风」已由用户确认，深色与暖色是同一风格的两种色调。
+Local candidate style, not yet publicly released. The cool night-scene branch and warm-life branch both belong to B10 with equal standing; never let one sample's warm palette overwrite the other branch's scene, character material, music, or motion standards. The display name "Slice of Life" is user-confirmed; dark and warm are two color palettes of the same style.
 
-## 参考与适用范围
+## References and Scope
 
-制作前先按 [已安装工作流](b10-installed-workflow.md) 找到实际参考、可编辑源与本次输出位置，再读取本文件、`b10-scene-storytelling-acceptance.md`、风格参考索引，以及 B 模式共用声音来源、许可与完整性交付规则。以已核实的实际成片、源码和时间线研究参考，不能只读 README 或看一张静帧。
+Before production, locate the actual references, editable sources, and output paths via the [installed workflow](b10-installed-workflow.md), then read this document, `b10-scene-storytelling-acceptance.md`, the style reference index, and the shared B-mode audio sourcing, licensing, and completeness delivery rules. Study references from verified actual cuts, source code, and timelines—never from just reading the README or looking at a single still frame.
 
-- 冷色夜景参考：[`dark-v20/reference.mp4`](../assets/b10/dark-v20/reference.mp4)（本地插接与两行结尾修订；[原V18](../assets/b10/dark-v18/reference.mp4)完整保留），16 秒、1080×1920、60fps。深蓝夜景/室内空间、冷白人物与柔和淡青光晕。用户对原V18称“我觉得不错”；V19先按既有最多两行规则修正结尾字幕；V20再局部补足手持插头接近、插入手机和充电反馈。人物、场景、结尾镜头及原音轨保留，原V19亦完整归档。用户另已确认V20插接动作及两行结尾的画面效果（见[确认记录](../assets/b10/review-fixes-20261115/user-visual-confirmations.json)）；新修订仍待完整审片，不扩展为所有新稿与其他尺寸的批准。
-- 暖色生活参考：[`warm-v7/reference.mp4`](../assets/b10/warm-v7/reference.mp4)，16 秒、1080×1920、60fps。暖色生活场景、柔白人物与克制暖白光晕。顶部减轻遮罩的预览获准应用，V7 全片已交付；记录完整用户审片范围，不伪造后续全片批准。
-- 两者均采用无旁白、有背景乐、有同步音效及低电平环境声的完整短叙事。两条原片保留，各自音轨按原版复用，不相互替换。
-- 新增原生横屏：[`深色夜景横屏 V5`](../assets/b10/landscape-dark-v5/reference.mp4) 与 [`暖色生活横屏 V1`](../assets/b10/landscape-warm-v1/reference.mp4)，均为 16 秒、1920×1080、60fps，各自完整保留对应竖屏剧情与原音轨。深色 V4 的原生构图已获用户确认；当前 V5 仅补充插接动作，保留此构图，原V4及其批准记录留档，新输出不继承旧哈希批准。暖色 V1 已获用户对人物焦点、横屏构图、动作/镜头节奏和叙事的画面认可，保留为横屏样片；完整六项审核与编码实听仍须按当前输出完成。
-- 旧横版是构图/演进资料，不是最新完整通过基准。`single-character-landscape-v3` 无音轨；`two-room-rhythm-v11` 后续收到节奏/结尾修改。不能把这些版本标成与最新竖版同等通过，也不在 README 展示为正式合格样片。
+- Cool night reference: [`dark-v20/reference.mp4`](../assets/b10/dark-v20/reference.mp4) (local plug-in and two-line ending revision; [original V18](../assets/b10/dark-v18/reference.mp4) preserved in full), 16s, 1080×1920, 60fps. Deep blue night/interior space, cool white character, and soft pale-cyan glow. The user said of original V18 "I think it looks good"; V19 fixed the ending captions per the existing max-two-lines rule; V20 locally added hand-held plug approach, phone insertion, and charging feedback. Character, scene, ending shot, and original audio track are preserved, and V19 is also archived in full. The user also visually confirmed V20's plug-in action and two-line ending (see [confirmation log](../assets/b10/review-fixes-20261115/user-visual-confirmations.json)); the new revision still awaits full review and does not extend approval to new drafts or other ratios.
+- Warm life reference: [`warm-v7/reference.mp4`](../assets/b10/warm-v7/reference.mp4), 16s, 1080×1920, 60fps. Warm living space, soft white character, and restrained warm-white glow. The reduced top-scrim preview was approved and applied, and V7 full film was delivered; log the exact user review scope without fabricating blanket approval.
+- Both use complete short narratives with no narration, background music, synchronized SFX, and low-level ambience. Both original cuts are preserved with their respective audio tracks reused verbatim, never swapped.
+- New native landscape: [`Landscape Dark V5`](../assets/b10/landscape-dark-v5/reference.mp4) and [`Landscape Warm V1`](../assets/b10/landscape-warm-v1/reference.mp4), both 16s, 1920×1080, 60fps, preserving their corresponding portrait stories and original audio tracks. Dark V4's native composition was user-confirmed; current V5 only adds the plug-in action while keeping that composition, with V4 and its approval log archived (new outputs do not inherit old-hash approvals). Warm V1 received user visual approval for character focus, landscape composition, action/camera pacing, and narrative, and is kept as the landscape sample; full six-gate review and encoded listening must still be completed per current output.
+- Older landscape versions are composition/evolution archives, not current full-pass baselines. `single-character-landscape-v3` has no audio track; `two-room-rhythm-v11` later received pacing/ending revisions. Never mark those versions as equally approved alongside the latest portrait cuts, nor display them in the README as official passing samples.
 
-新故事沿用表达方法与质量，不复制餐桌、卧室、刷手机、时间/温度数值或原文案。可用于生活习惯、选择与后果、注意力、成长等可以通过具体行为说明的短故事。优先一个角色、一个完整空间与少量有用道具；按故事需要换场景，不扩成无因果的素材拼贴。
+Carry over the expressive method and quality to new stories without copying the dining table, bedroom, phone scrolling, time/temperature numbers, or original copy. Suitable for habits, choices and consequences, attention, growth, and other short stories expressible through concrete physical behavior. Prefer one character, one cohesive space, and a few useful props; change scenes when the story requires it rather than expanding into an unmotivated asset collage.
 
-## 动作与步态必读
+## Required Reading: Performance and Gait
 
-逐段执行 [完整动作、步态与镜头标准](b10-performance-direction.md)，先设计全身姿态与可见因果，再安排关节、道具、镜头及声音。已确认雨站 V3 为内部步态参考，[种植 V3](../assets/b10/performance-seed-v3/README.md) 补充全身因果动作、镜头节奏、醒目字幕与放大时间流逝的方法；保留原有样片与配乐。新场景不机械套用其数值、配色或剧情。
+Follow the [complete performance, gait, and camera standards](b10-performance-direction.md) beat by beat: design full-body poses and visible causality first, then joints, props, camera, and sound. Approved Rain Station V3 serves as the internal gait reference, and [Seed V3](../assets/b10/performance-seed-v3/README.md) supplements full-body causal acting, camera pacing, bold captions, and enlarged time-passage methods; preserve original samples and scores. Do not mechanically copy their numbers, palettes, or plots into new scenes.
 
-## 故事与节奏
+## Story and Pacing
 
-1. 0–1 秒直接进入可见的欲望或冲突，人物已经在做某件事；避免先给空场、片名卡或无事发生的慢推镜。
-2. 先建立行为与代价，再逐次放大后果，最后由人物做出选择。镜头变化服从信息与动作；不能用纯字幕、数字、指针、缩放或光效替代故事画面的进展。
-3. 每个 beat 写清触发动作、身体/道具变化、可见后果、字幕与声音节点。重复动作必须带来新的可见代价，不能把同一滑动循环当整段内容。
-4. 动作有准备、接触/用力、结果和短暂停顿；长时间架手、空挥、均匀慢漂、无限呼吸不能充当主演出。停顿用于让人看懂结果，并在时间线中说明原因。
-5. 收尾兑现本故事中的选择，文字有阅读时间，场景与角色仍可见。可沿用样片约三秒的结尾阅读节奏，按实际文案校验；不硬锁新片必须 16 秒，也不照搬 B4 的单张图时长规则。
+1. Enter visible desire or conflict at 0–1s with the character already doing something; avoid opening with empty rooms, title cards, or slow push-ins where nothing happens.
+2. Establish behavior and cost first, escalate consequences step by step, and conclude with the character making a choice. Camera changes serve information and action; never substitute pure captions, numbers, pointers, zooms, or glow effects for visual story progress.
+3. For each beat, specify trigger action, body/prop change, visible consequence, captions, and sound cues. Repeated actions must bring new visible costs—never stretch a single swipe loop across an entire segment.
+4. Actions need preparation, contact/effort, result, and brief pauses; prolonged raised arms, empty swings, uniform slow drift, or endless breathing cannot serve as primary acting. Pauses let the viewer read results and must state their reason in the timeline.
+5. The ending pays off the story's choice, giving text reading time while scene and character remain visible. You may adopt the sample's ~3s ending reading pace, verified against actual copy; do not hard-lock new films to 16s or copy B4's single-image duration rules.
 
-镜头按「建立行动空间 → 看清关键接触 → 读懂后果与反应」组织，可用全景、细节插入、反应景与有限推进/拉回。每次变化要增加信息；关键落脚/接触连续可见，不能靠切镜遮住失效动作。字幕和道具变化处不必机械切镜，也不用无尽慢推、匀速漂移或抖动填节奏。细则见动作标准。
+Organize shots as `establish action space → show key contact clearly → read consequence and reaction`, using wide shots, detail inserts, reaction shots, and bounded push-ins/pull-backs. Every change must add information; key footfalls/contacts remain continuously visible rather than hiding failed motion behind cuts. Do not cut mechanically on every caption or prop change, nor pad pacing with endless slow push-ins, uniform drift, or jitter. See performance standards for details.
 
-## 共同画面语言与两个色调变体
+## Shared Visual Language and Two Palette Variants
 
-角色为无脸、圆润的实心白色简化人物；头身、躯干与上下臂比例稳定，关节自然弯折，轮廓干净，不退化成细黑线人、不额外生成五官。身体先合成完整轮廓再施加克制光晕，避免肩颈接缝、肢体断块或糊成一团。
+Characters are faceless, rounded solid-white minimalist figures; head-to-body, torso, and upper/lower arm proportions stay stable, joints bend naturally, and silhouettes stay clean without degrading into thin black stick figures or adding facial features. Composite the full body silhouette first before applying a restrained glow so neck/shoulder seams, detached limbs, or muddy blobs never appear.
 
-| 变体 | 场景与人物材质 | 必须保留的层次 |
+| Variant | Scene & Character Materials | Required Depth Layers |
 | --- | --- | --- |
-| 冷色夜景 | 深蓝/近黑场景，冷白实心人物，淡青色贴边柔光，局部屏幕光 | 近、中、远景分离；人物与床/手机等遮挡正确；结尾变暗时仍读得清人物和空间，不形成黑尾 |
-| 暖色生活 | 暖墙面、木家具与生活道具，柔白实心人物，低强度暖白光晕 | 暖室内与深色窗外有对比；阴影有支撑与空间距离；顶部字幕遮罩克制，不能把墙纸与吊灯压灰 |
+| Cool Night | Deep blue / near-black scene, cool white solid character, pale-cyan rim soft glow, local screen light | Foreground/midground/background separation; accurate occlusion between character and bed/phone; when darkening at the end, character and space remain readable with no black tail |
+| Warm Life | Warm walls, wooden furniture and everyday props, soft white solid character, low-intensity warm-white glow | Contrast between warm interior and dark outside window; shadows show ground support and spatial distance; restrained top caption scrim that does not gray out wallpaper or pendant light |
 
-不是把同一底图套冷暖滤镜。新场景按同一二维插画方法原生绘制：清楚几何轮廓、有限色阶、适量材质细节和柔和局部光。可随故事从夜到昼，但角色身份与笔触统一；避免写实照片拼贴、厚重3D材质或无意义霓虹。
+Do not apply warm/cool filters to the same base art. Paint new scenes natively using the same 2D illustration method: clean geometric silhouettes, limited tonal steps, measured surface texture, and soft local light. Time of day may progress from night to day with the story, keeping character identity and brushwork unified; avoid photo collages, heavy 3D materials, or unmotivated neon.
 
-## 角色、道具与微动画
+## Characters, Props, and Micro-Animation
 
-- 定义固定骨长、臀部/脚部支撑、手与道具的共享局部握持点。坐姿贴合椅/床面，起身先支撑再落脚再站稳；站定不滑脚，躯干不伸缩。
-- 手先碰道具再带动；道具落到支撑面后才松手；双手端物先同时抓稳。 插线等精细接触须在实际编码画面看清「未接入 → 手持接近 → 端口接合 → 状态反馈」，不能以线材淡入、提示字或声音替代插接动作。握持、接触、遮挡与光效随同一变换走，不用独立自由补间制造穿模、漂浮或滑脱。
-- 微动画来自故事：视线转移、点头/反应、手指与屏幕内容、蒸汽随状态消退、布料/被褥遮挡、手机震动、局部提示线。每个主要段落至少有可见且有意义的身体/道具事件；不能只交一张会呼吸的图。
-- 局部提示线有明确对象和消失时间，音乐重拍或接触点可做克制强调；不使用无关全屏闪光、整画面抖动或常驻运动装饰冒充动作。
+- Define fixed bone lengths, hip/foot support, and shared local grip points between hands and props. Seated poses rest flush on chair/bed surfaces; standing up shifts support, plants feet, and stabilizes; planted feet do not slide and torsos do not stretch.
+- Hands touch props before driving them; props settle onto a support surface before release; two-handed lifts grip with both hands first. Fine contacts like plugging in a cable must clearly show `unplugged → hand approaching → port engagement → status feedback` in the actual encoded frames—never replace the plug-in action with fading wires, hint text, or SFX. Grip, contact, occlusion, and glow follow the same transform; never use independent free tweens that cause clipping, floating, or slipping.
+- Micro-animation comes from the story: gaze shifts, nods/reactions, fingers and screen content, steam fading with state, cloth/blanket occlusion, phone vibration, local accent lines. Every major segment needs visible, meaningful body/prop events; never deliver a single breathing still image.
+- Local accent lines have clear targets and fade-out times, with restrained emphasis on musical downbeats or contacts; never pass off unrelated full-screen flashes, whole-frame shake, or constant decorative motion as acting.
 
-## 字幕与多语言
+## Captions and Multilingual Support
 
-默认字幕承担主要语言叙事。采用样片相当的粗体、描边/投影与少量语义关键词着色/柔光，短促进入后稳定；关键动作可给很小的缩放脉冲，收尾按语义淡出。每次换句与关键强调须在实际成片可见，不能只声明有 CSS/动画参数。
+By default, captions carry the primary verbal narrative. Use bold weight, outline/shadow, and selective semantic keyword coloring/soft glow comparable to the samples, settling after a brief entry; key beats may use a tiny scale pulse before fading out semantically. Every line change and key emphasis must be visible in the actual finished cut—never just declared in CSS/animation parameters.
 
-按意群安排，最多两行字幕；不把 B1 的单行样式机械套用。保持短语、专名、修饰与宾语关系，长句先重新分段，再调整字号。用实际字形测量安全区，不按固定字数截断或把文字缩成不可读小字。通常只放一个当前语义卡片，不把多个长段堆到画面。
+Break lines by semantic phrase, max two lines; do not mechanically apply B1's single-line style. Keep phrases, proper nouns, and modifiers intact; re-segment long sentences first before adjusting font size. Measure safe zones using actual glyphs rather than truncating at fixed character counts or shrinking text to unreadable sizes. Usually show one current semantic card at a time rather than stacking multiple long paragraphs.
 
-**醒目可读也是硬性要求。** 在实际手机大小检查编码后的字形；短句正文与语义关键词要有明确字号/颜色层级、受控描边和阴影。进入短促有力，有限强调后安定，不持续跳动。长句先按语义拆卡，不把字缩小到仅放大画面才看得清。种植V3在1080宽输出中正文与关键词约72–128px只作观感示例，不把字体、英文、像素值或金色变成所有画面的固定模板。实际字形在进入/强调期间也须留安全区，不遮人物和关键事件。
+**Bold legibility is also mandatory.** Inspect encoded glyphs at actual phone viewing size; short body text and semantic keywords need clear size/color hierarchy, controlled outline, and shadow. Entry is crisp and bounded, settling after limited emphasis without constant bouncing. Split long sentences semantically into cards rather than shrinking text until only zooming in makes it readable. Seed V3's ~72–128 px body/keyword sizing in 1080-wide output is only a visual feel example—not a fixed template for fonts, English, pixel values, or gold color. Actual glyphs must stay within safe zones during entry/emphasis without covering characters or key events.
 
-其他语言保持同等排版与动效品质。Poppins 是拉丁文参考字体，不能假设包含中文字形；为目标文字核验字体覆盖、合法来源与必要许可，实际渲染检查缺字/方框、标点、字重、换行与关键词着色。无旁白时按视觉因果与阅读时间定字幕；用户明确要求旁白时，再对齐已确认语音的实际停顿，并保持三层声音与动作不漏。
+Maintain equal layout and motion quality across other languages. Poppins is a Latin reference font and cannot be assumed to contain Chinese glyphs; verify font coverage, legal sources, and required licenses for target scripts, and inspect actual renders for missing glyphs/tofu boxes, punctuation, weight, line breaks, and keyword coloring. Without narration, time captions to visual causality and reading time; when the user explicitly requests narration, align to actual pauses in the approved voiceover while keeping all three audio layers and actions intact.
 
-## 时间流逝与关键状态信息
+## Key Time Passage and Status Info
 
-当时间、温度、电量或其他状态决定剧情后果时，把关键信息做大、清楚且有单位/语义上下文，在正常速度和手机大小下一眼看懂；不能用角落微小数字充当主要演出。采用清楚的前后状态、有限转换与足够停留，同时用环境变化和物理后果互相印证，例如时间跨越与光线/冷却/生长呼应。不能只让计数器动，结果却凭空出现；也不能依赖反复闪黑或昼夜循环炫技。
+When time, temperature, battery, or another state drives plot consequences, make key info large, clear, and paired with unit/semantic context so it reads at a glance at 1× speed and phone size; never rely on tiny corner numbers as primary acting. Use clear before/after states, finite transitions, and sufficient holds, corroborated by environmental changes and physical consequences (e.g., time jumps echoed by light/cooling/growth). Never move only a counter while results appear out of nowhere, nor rely on repeated flash-blacks or flashy day/night loops.
 
-种植V3的大日数卡、有限日夜与植物成长是已确认例子；新故事可用完全不同的场景、单位和线索，不要求三天、太阳/月亮或植物。面板及环境动效保留人物主视觉；逐段检查面板、真实字形、头部/手臂/道具与字幕的动画范围，正向留白，不遮关键接触。在原生横屏和竖屏中分别核验。详见动作标准和对应验收记录。
+Seed V3's large day cards, finite day/night shifts, and plant growth are one approved example; new stories may use completely different scenes, units, and cues without requiring three days, sun/moon, or plants. Keep panels and environmental motion clear of the character's primary visual focus; check animation bounds for panels, actual glyphs, head/arms/props, and captions segment by segment, keeping positive whitespace and never occluding key contacts. Verify natively in both landscape and portrait. See performance standards and review logs for details.
 
-## 声音默认例外与共用时间线
+## Audio Default Exception and Shared Timeline
 
-**B10 默认无旁白，不是静音片。** 未被用户要求时不自动添加 Brian 或其他旁白，也不因“无配音”删除 BGM、动作音效或环境声。
+**B10 defaults to no narration, not a silent film.** Do not auto-add Brian or other narration unless requested by the user, and never delete BGM, action SFX, or ambience just because there is "no voiceover."
 
-音画共用 cue timeline：动作触发、接触时刻、局部线条、信息变化、字幕强调和声音事件从同一语义节点派生。音乐按建立、递进、停顿与收尾编排，给关键接触让位；动作音效与材料一致、不过度夸张，环境声只维持空间。不能靠连续铺一条音乐掩盖缺少 Foley，也不能为了数量给每次文字弹入乱加响声。
+Picture and sound share a cue timeline: action triggers, contact moments, local accent lines, info changes, caption emphasis, and sound events derive from the same semantic nodes. Arrange music with build, progression, pauses, and resolution, yielding space to key contacts; action SFX match materials without exaggeration, and ambience simply sustains the space. Never mask missing Foley with a continuous music carpet, nor spam chimes on every text pop-in just for count.
 
-已有参考音乐/音效按各版本复用与归档，不无故全量重做。新故事优先在同类参考音色、节奏与情绪基础上按新动作编排；外部音源仍执行 B 模式自动找配乐、核验实际使用许可、记录来源与必要署名的规则。仅“程序称原创”不等于平台清权承诺。输出成片和对齐分轨、cue、来源记录；仅完整原混音未改动的回放可按[验收中的原音复用条件](b10-scene-storytelling-acceptance.md)记录既有分轨限制，不冒称分轨级复现。不需要旁白轨时显式标 `voice_over=false`，其他声音层不得省略。
+Reuse and archive existing reference music/SFX per version without remaking everything unnecessarily. Base new stories on similar reference timbre, rhythm, and mood arranged to new actions; external audio still follows Mode B's rules for auto-sourcing music, verifying actual licenses, logging sources, and required attribution. "Program claims original" alone is not a platform clearance guarantee. Deliver the finished cut plus aligned stems, cues, and source logs; only unmodified complete original-mix replays may log existing stem limits per [audio reuse conditions in acceptance](b10-scene-storytelling-acceptance.md) without claiming stem-level reproduction. Mark `voice_over=false` explicitly when no narration track is needed; never omit the other audio layers.
 
-## 原生横竖构图与交付
+## Native Landscape/Portrait Composition and Delivery
 
-只制作用户要求的尺寸。9:16 与 16:9 都要原生安排场景、人物行动空间、道具、字幕和信息面板；不可裁切竖片、拉伸、加宽空背景冒充横版。每个实际交付尺寸单独测量与审片。当前四条已确认样片为竖屏深色 V20、暖色 V7，横屏深色 V5、暖色 V1。用户于 2026-12-10 完成四条成片原速观看与最终音轨听审，接受四版。新的适配仍需按实际输出独立验收。
+Produce only the aspect ratio(s) requested by the user. Both 9:16 and 16:9 require native staging for scenes, character action space, props, captions, and info panels; never crop portrait, stretch, or pad empty background walls to fake landscape. Measure and review each delivered ratio separately. The four currently confirmed samples are portrait dark V20 and warm V7, and landscape dark V5 and warm V1. On 2026-12-10, the user watched all four cuts at 1× speed and listened to the final audio tracks, accepting all four versions. New adaptations still require independent review on their actual outputs.
 
-**横屏先保人物焦点，再安排环境。** 单人单地点的动作故事，默认以正在发生的身体动作及关键道具构成主视觉，背景只交代时间、地点和必要因果。不得为填满16:9添加与故事无关的第二房间、客厅、家具组或屋外全景；也不能只删道具却让人物继续缩在画角。按实际播放大小检查首、中、尾：第一眼能找到人物与当前动作，字幕及信息面板不与人物争夺主次，环境细节与亮度退后。需要全景时由故事信息触发，并及时回到动作主体。深色横屏V1因两房全景过杂、人物不突出、右侧客厅多余而被用户否定，保留为反例，不作画面质量基准。
+**In landscape, protect character focus first, then arrange the environment.** For single-character, single-location action stories, default to active body motion and key props as the primary visual, with the background conveying only time, place, and necessary causality. Never add an unrelated second room, living room, furniture set, or outdoor panorama just to fill 16:9; nor delete props while leaving the character shrunk in a corner. Check opening, middle, and ending at actual playback size: the viewer must spot the character and current action at first glance, captions and info panels must not compete with the character, and environmental detail/brightness must recede. Use wide panoramas only when triggered by story info, returning promptly to the acting subject. Dark landscape V1 was rejected by the user for an overly cluttered two-room panorama, weak character focus, and a superfluous right-hand living room; it is kept as a counterexample, not a visual quality baseline.
 
-**人物突出与环境完成度同时验收。** 聚焦人物不能退化为大面积纯色/渐变墙面。按故事地点设计统一的墙面材质、织物褶皱、地板/家具层次和有来源的柔和光影；这些细节以较低对比退居背景，在实际播放大小下仍能辨认生活空间的质感。冷色夜景保持冷色与可读暗部，不能用增加无关家具或提高背景亮度代替绘制完成度。深色横屏V2因背景过于单调被要求继续改稿；V3补充卧室材质与光影；历史V4扩大窗外视野、让黑夜到日出的变化清楚可见，该构图已获用户确认；当前V5保留此构图并局部补足插接，新输出仍待完整审片。时间变化是剧情因果时，用可见环境状态呼应信息面板，不能只改时钟数字；不要求新故事都有窗户或日出。该原则用于新故事各自的场景，不要求复制这间卧室。
+**Verify character focus and background completeness together.** Focusing on the character must not degrade into large flat/gradient empty walls. Design cohesive wall textures, fabric folds, floor/furniture depth, and motivated soft lighting per story location; keep these details receding in lower contrast while remaining recognizable as a lived-in space at actual viewing size. Cool night scenes stay cool with readable darks—never substitute unrelated furniture or boosted background brightness for illustration polish. Dark landscape V2 was sent back for an overly plain background; V3 added bedroom textures and lighting; historical V4 expanded the window view so night-to-sunrise progression read clearly, earning user confirmation; current V5 keeps that composition with local plug-in additions, while new outputs still await full review. When time progression is plot-causal, echo info panels with visible environmental state rather than only changing clock digits; new stories do not require windows or sunrises. Apply this principle to each new story's own setting without copying this bedroom.
 
-交付实际编码视频、成片抽帧、时间线、可编辑源文件、必要字体/许可、声音来源/分轨与独立验收记录。记录输出文件哈希、尺寸、时长和审片范围；用户可读本地预览与视频所在目录一并提供。全部六项验收通过才可声称制作完成；未实际检查的环节写 `not_checked` 并列为阻挡项，允许交付明确标识的待审预览。风格认可、制作验收和发布授权分别记录，不互相推定。
-
+Deliver the actual encoded video, cut frame samples, timeline, editable source files, required fonts/licenses, audio sources/stems, and independent review log. Record output file hash, dimensions, duration, and review scope; provide a user-playable local preview alongside the video folder. Production may be declared complete only when all six gates pass; mark uninspected items `not_checked` as blockers, while allowing delivery of clearly labeled pending-review previews. Log style approval, production acceptance, and publish authorization separately without inferring one from another.
 
 ## Current-output acceptance and shared audio baseline
 

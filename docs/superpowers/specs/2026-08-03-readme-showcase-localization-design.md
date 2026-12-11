@@ -19,7 +19,7 @@ The default `README.md` is English. Four localized siblings provide complete nat
 - `README.ko.md` — Korean
 - `README.pt-BR.md` — Brazilian Portuguese
 
-Every file begins with the same language navigation in this order: English, 简体中文, 日本語, 한국어, Português do Brasil. The active language is visually emphasized. All five files retain equivalent sections, commands, links, claims, and calls to action while using natural localization rather than literal translation.
+Every file begins with the same language navigation in this order: English, Simplified Chinese, 日本語, 한국어, Português do Brasil. The active language is visually emphasized. All five files retain equivalent sections, commands, links, claims, and calls to action while using natural localization rather than literal translation.
 
 ## Homepage sequence
 

@@ -12,7 +12,7 @@
 
 - Default repository homepage is English.
 - Localized files are `README.zh-CN.md`, `README.ja.md`, `README.ko.md`, and `README.pt-BR.md`.
-- Every README starts with language links in this order: English, 简体中文, 日本語, 한국어, Português do Brasil.
+- Every README starts with language links in this order: English, Simplified Chinese, 日本語, 한국어, Português do Brasil.
 - Every README includes equivalent hero, demo, advantages, platform, workflow, output, installation, reliability, repository, contribution, star, and license sections.
 - All five versions use natural creator-focused language while preserving identical commands, paths, model names, platform names, ratios, and verified capability claims.
 - The hero targets YouTube Shorts, TikTok, Instagram Reels, and YouTube creators without guaranteeing views, engagement, or virality.
@@ -305,7 +305,7 @@ Expected: each command exits `1` with `missing README` for its requested file.
 
 - [ ] **Step 2: Write the Simplified Chinese README**
 
-Mirror every English section and stable marker. Bold `简体中文` in the language switcher. Use natural creator vocabulary such as `短视频创作者`, `分镜`, `旁白`, `视觉隐喻`, `转场`, and `提示词生产包`. Translate the promise as an energetic benefit rather than word-for-word English. Preserve platform names, code blocks, paths, model names, ratios, and the Skill invocation exactly.
+Mirror every English section and stable marker. Bold `Simplified Chinese` in the language switcher. Use natural creator vocabulary such as `short-form video creator`, `storyboard`, `voiceover`, `visual metaphor`, `transition`, and `prompt production pack`. Translate the promise as an energetic benefit rather than word-for-word English. Preserve platform names, code blocks, paths, model names, ratios, and the Skill invocation exactly.
 
 - [ ] **Step 3: Write the Japanese README**
 

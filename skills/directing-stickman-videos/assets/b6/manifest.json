@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "B6",
-  "name": "Dynamic Meme Animation / 动感 Meme 风",
+  "name": "Dynamic Meme Animation",
   "scope": "B6 installable production package; publication authorized by the project owner on 2026-11-13. New stories still require native planning and actual media review.",
   "provenance": "User-directed AI still artwork and deterministic cutouts from the Eiffel project; animated by code. No Instagram source frames or source soundtrack redistributed in this pack.",
   "acceptance": {
@@ -332,7 +332,7 @@
       "path": "reference/approved-character-v21b.png",
       "sha256": "1437e6ac129d6d8dbd38b38b6142a0c2e99552a8913989034a3fc2dbd9b2c7da",
       "bytes": 1641134,
-      "source_project_relative": "outputs/eiffel-meme-style-v21/V21b-短侧分人物静帧.png",
+      "source_project_relative": "outputs/eiffel-meme-style-v21/V21b-short-side-split-character-still.png",
       "size": [
         1024,
         1536

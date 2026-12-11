@@ -2,7 +2,7 @@
 """Portable B8 Cinema Presentation & Code-Animation Engine (`60fps`).
 
 Implements the benchmark-verified 6-Beat Cinema Presentation Structure and unified
-B-tier clothed-stickman rendering rules from `@HeyHistorically` (`希腊神话1/2`, `B8.1`, `B8.2`):
+B-tier clothed-stickman rendering rules from `@HeyHistorically` (`Greek Mythology 1/2`, `B8.1`, `B8.2`):
 1. `0%` flat-floor horizontal scissor-leg stick-walking — stage movement through edit cuts
    (`World-Before-Faces -> Tip-Registered Macro Contact -> Tight Chest-Up MCU/CU ->
    Registered Portal Push-Through -> Scene-Level Cold->Warm OTS -> Tiny-Scale Landscape Pull-Back`).

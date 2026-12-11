@@ -3,7 +3,7 @@
   "style": "B7",
   "format": "9:16",
   "accepted_date": "2026-11-13",
-  "user_acceptance": "这版可以了，把B7竖屏的排版和短字幕规则也写进skill，更新本地待发布包，暂时不发布。",
+  "user_acceptance": "This version is good—write B7 portrait's layout and short-caption rules into the skill too, update the local release-candidate package, and hold off on publishing for now.",
   "accepted_scope": "Exact 10-second v3 native portrait layout, caption size, whitespace and short semantic caption switching.",
   "full_portrait_film_approved": false,
   "media": "fast-forward-portrait-v3-10s.mp4",

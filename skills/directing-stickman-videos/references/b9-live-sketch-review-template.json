@@ -151,7 +151,7 @@
     "editor_drag_guidance": "New complete films/tests require at least one meaningful editor drag of the same completed owner: select, continuously move through intermediate positions, land/align and release. Selection flashes, straightening a box, physical character movement and imperceptible jitter do not qualify. Review the whole operation plus at least 0.5 seconds of context on each side. For a partial revision declare its actual scope and preserved operation evidence; do not expand production just to fill a template. Missing a known required owner movement is fail; unavailable normal-speed viewing remains not_checked.",
     "music_rights_guidance": "Apply references/music-sourcing-and-license.md automatically for actual new music. Record track fingerprints, authoritative license evidence, declared platforms/commercial/edit/distribution scope and completed ready-to-paste credits; pass only for covered actual use, or document actual no-music as not_used. Preserve unaffected approved audio and disclose existing unresolved sample-distribution rights without inventing retrospective clearance. Feed findings into technical_and_preservation; do not use a passing encode or credit alone as permission."
   },
-  "style": "B9 · 白板图解风 · Whiteboard Animation",
+  "style": "B9 · Whiteboard Animation",
   "single_pen_review": {
     "verdict": "not_checked",
     "schedule_source": "",

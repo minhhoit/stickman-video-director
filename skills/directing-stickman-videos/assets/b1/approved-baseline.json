@@ -2,9 +2,9 @@
   "schema": "b1-reference-evidence-v1",
   "baseline_id": "b1-2026-10-23-ryan-v4",
   "style": "B1",
-  "name": "极简手绘风",
+  "name": "Minimal Hand-Drawn",
   "accepted_on": "2026-10-23",
-  "user_confirmation": "我觉得这个效果挺好的，固定下来为B1吧，也就是后面都要做成这个效果",
+  "user_confirmation": "I think this effect looks great—let's lock it in as B1, meaning everything going forward should achieve this effect",
   "purpose": "Current B1 picture, character, motion, typography, background and sound reference; not an executable runtime project or a fixed storyboard.",
   "production_standard": "../../references/b1-minimal-handdrawn.md",
   "evidence": [

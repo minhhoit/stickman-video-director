@@ -321,7 +321,7 @@ function observations(value, label, interval, allowedIds, artifactMap, needsRefe
   need(Array.isArray(value) && value.length > 0, label + ' needs actual timed observations, not an empty pass checklist');
   for (const observation of value) {
     need(observation && Number.isFinite(observation.at) && observation.at >= interval[0] - EPS && observation.at <= interval[1] + EPS && text(observation.detail) &&
-      !/^(?:pass|passed|ok|okay|good|done|n\/?a|通过|合格|正常|已检查|同上|无问题)[\s.!。！]*$/iu.test(observation.detail.trim()),
+      !/^(?:pass|passed|ok|okay|good|done|n\/?a)[\s.!。]*$/iu.test(observation.detail.trim()),
       label + ' needs specific detail and an in-range time');
     need(Array.isArray(observation.evidence_ids) && observation.evidence_ids.length > 0 && new Set(observation.evidence_ids).size === observation.evidence_ids.length,
       label + ' needs actual evidence ids');

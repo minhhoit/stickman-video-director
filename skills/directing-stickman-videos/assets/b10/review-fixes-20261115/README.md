@@ -1,9 +1,9 @@
-# B10 局部插接修复与比例核验（本地）
+# B10 Local Plug-In Repair & Aspect-Ratio Verification (Local)
 
-本轮仅用代码修正深色横竖版开头的充电接触。自由插头先出现，另一只手带动插头接近并接入手机，接触后才有充电反馈；没有以提示字、音效或线材淡入代替动作。V20 保留 V19 的两行结尾，V5 保留 V4 的原生卧室构图、窗外夜色到日出。两片均保留原 AAC，局部编码后保留原后710帧；各自验证见相邻版本的 revision-verification.json。
+This iteration uses code-only edits to fix the opening charging contact in both the dark landscape and portrait versions. The loose plug appears first, the other hand guides the plug toward and into the phone port, and charging feedback appears only after physical contact—never substituting text prompts, sound effects, or cable fade-ins for the physical action. V20 keeps V19's two-line ending, and V5 keeps V4's native bedroom composition and window night-to-sunrise progression. Both films retain their original AAC audio, re-encoding the opening segment while preserving the remaining 710 frames; see each version's adjacent `revision-verification.json` for details.
 
-旧横屏V4的 source/timeline.json 顶层 aspect_ratio 从错误的9:16改为16:9，与原1920×1080和ratio一致。原视频不变；嵌套竖屏来源档案不冒充横屏时间线。
+In the earlier landscape V4 `source/timeline.json`, the top-level `aspect_ratio` was corrected from the erroneous `9:16` to `16:9` to match the native 1920×1080 dimensions and `ratio`. The original video remains unchanged; nested portrait source archives do not masquerade as landscape timelines.
 
-两张拼板只说明局部接触和几何可达性。声音复核确认暖色落手机音效对齐，无依据要求重混。完整正常速度观感与最终编码实听仍未认证，不能从技术测量、原音复用或局部图推断通过。
+The two contact-sheet boards only demonstrate local contact and geometric reachability. Audio re-verification confirmed that the warm phone set-down SFX is properly aligned, with no basis to request a remix. Full normal-speed viewing and final encoded audio listening remain uncertified and cannot be inferred as passing from technical measurements, audio reuse, or partial frames.
 
-本轮用户待确认两处为深色竖屏V20及暖色横屏V1。V4历史构图批准留存，新V5不伪称获得旧输出批准。B7–B9、正式全局Skill、工作区顶层README、配乐和已确认补充动作参考均不动；候选仓库多语言README仅更新当前深色样片及预览GIF引用，暂不发布。
+The two items awaiting user confirmation in this round are Dark Portrait V20 and Warm Landscape V1. V4's historical composition approval is preserved, and the new V5 does not falsely claim to inherit the old output's approval. B7–B9, the official global Skill, the workspace top-level README, music tracks, and confirmed supplemental motion references remain untouched; the candidate repository's multilingual READMEs only updated references to the current dark sample and preview GIF, with no publication yet.

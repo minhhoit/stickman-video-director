@@ -1,7 +1,7 @@
 {
   "version": 1,
   "approved_at": "2026-11-15T12:02:39.831Z",
-  "approval_quote": "这两版可以，先把人物和画风提示词固定下来",
+  "approval_quote": "Both of these versions work—lock down the character and style prompts first",
   "approved_rounds": [
     33,
     34
@@ -15,7 +15,7 @@
   "usage": "Repeat both blocks verbatim for future tests. Only scene/action/camera vary. Existing phrases mentioning360p remain unchanged as part of the approved anchor; output settings are independently selected in Flow.",
   "scope": "Frozen A7 character and visual grammar. Change scene and performance blocks only.",
   "style_id": "A7",
-  "name_zh": "橡皮管动画风",
+  "name_zh": "Rubber Hose Animation",
   "name_en": "Rubber Hose Animation",
   "publication": "A7 Director mode",
   "lyrics": "Optional, project-specific; not a default requirement"

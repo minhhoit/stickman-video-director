@@ -1,6 +1,6 @@
 # Contributing to Stickman Video Director
 
-[🇺🇸 English](#english) · [🇨🇳 简体中文](#中文)
+[🇺🇸 English](#english)
 
 <a id="english"></a>
 
@@ -96,33 +96,3 @@ These rules come from how the project already works. Please follow them so your 
 - In the description, explain **what** changed and **why**, and list the checks you ran and their results.
 - The maintainer reads Chinese. A short Chinese summary at the end of your pull request helps a lot, and machine translation is fine.
 - By contributing, you agree that your contribution is licensed under the project's [MIT License](LICENSE).
-
----
-
-<a id="中文"></a>
-
-## 中文
-
-感谢你的帮助！贡献不一定要写代码：报告问题、建议画风、分享作品、改进文档和翻译都很有价值。
-
-**参与方式**
-
-- 报告问题或安装问题、提出功能建议：[新建 issue](https://github.com/kaomei/stickman-video-director/issues/new/choose)
-- 征集新画风、投稿作品：[Telegram 社区](https://telegram.me/stickmanskill)
-- 修改文档、翻译或代码：提交 pull request。较大的改动请先开 issue 讨论。
-
-**基本规则**
-
-1. 已确认的样片、参考图、提示词及其指纹均有测试检查。只有维护者同意具体改动时才更新。
-2. 保持现有的画风编号（A1–A7、B1–B7）、文件路径、锚点和命令不变。
-3. README 的共用内容改动需同步各语言，单个译本的修正只需改对应译本。`README.md` 与 `README.en.md` 保持一致。
-4. 面向用户的改动请同时更新 `CHANGELOG.zh-CN.md`（以中文版为准）和 `CHANGELOG.md`。
-5. 只添加你有权使用的媒体素材，并记录来源、许可和署名。
-6. 不要提交 API 密钥等机密信息。
-7. 技术检查通过不等于视觉验收；影响画面或声音的改动，请说明你实际看过、听过的内容。
-
-**提交 PR**
-
-- 每个 PR 只做一件事，说明改了什么、为什么改，以及运行了哪些检查。
-- 运行检查的方法见上方英文部分的 "Running the checks"。
-- 贡献内容默认采用本项目的 [MIT 许可证](LICENSE)。

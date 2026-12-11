@@ -1,4 +1,4 @@
-# A6 · Amber Noir / 暖金暗影风
+# A6 · Amber Noir
 
 A Model Engine style with reference-guided illustrated acting, independent narration and local finishing. Follow the [A unified workflow](mode-execution-boundaries.md#a-unified-workflow): approved storyboard → independent prompt package → optional authorized browser trial → user-confirmed final resolution, total credit budget and production scope → continuous finishing. It is not a B style or a new Skill. These drawing and sound rules apply only to A6; preserve A1–A5 and every B style. Use the shared [A production and review contract](a-production-and-review.md) for source/edited-shot timing, progress and review. Do not import A1–A5's prompt structure, device-density pacing, always-moving rule or embedded narrator blocks into A6.
 
@@ -12,9 +12,9 @@ The approved A6 complete-film sample used **Google Flow · Veo 3.1 Fast · 720p 
 
 Example selection response (adapt to available tools, existing choices and verified sample):
 
-> 已选 A6「暖金暗影风」。已确认样片使用 Flow 的 Veo 3.1 Fast、720p，当时生成素材最长 8 秒；新项目按所选模型的实际能力与剧情安排素材长度和剪辑镜头。声音与文字沿用独立 Gemini Puck 旁白、剧情音效、大写动态字幕和左上角白色标题。
+> Selected A6 "Amber Noir". Confirmed sample clips used Flow's Veo 3.1 Fast at 720p, where generated clips were up to 8 seconds long; for new projects, plan clip lengths and edited shots based on the selected model's actual capabilities and the story. Sound and text follow the standalone Gemini Puck narration, story SFX, uppercase dynamic captions, and top-left white title.
 >
-> 先确认故事与分镜，再交付独立可用的提示词。拿到提示词后，你可以自行生成；如果希望我代操作，推荐用内置浏览器打开 Flow，按当前模型支持的最低分辨率先试有代表性的镜头。效果认可后，再确认正式分辨率、积分总预算和成片范围。Renoise MCP 仅在你明确选择且工具可用时作为生成平台选项。
+> Confirm the story and storyboard first, then deliver standalone usable prompts. Once you have the prompts, you can generate the clips yourself; if you'd like me to operate it for you, I recommend opening Flow in the built-in browser and testing a representative shot at the lowest resolution supported by the current model. After approving the test result, confirm the final resolution, total credit budget, and production scope. Renoise MCP is only used as a generation platform option if you explicitly choose it and the tool is available.
 
 Flow is the recommended default, not permission to submit a generation. Deliver the complete prompt package after storyboard approval, then offer optional built-in-browser generation when that capability exists. Reuse a known platform choice and existing authorization; continue non-billable planning and prompt handoff when generation has not been requested. Explain only the missing setup when production reaches it. Do not promise that every Codex/Claude environment has browser control, that either platform is unlimited/free or that MCP inherently produces higher quality.
 
@@ -53,7 +53,7 @@ Explain this handoff only after A6 selection, when the user chooses or asks abou
 
 Example (adapt language and do not repeat completed setup):
 
-> 如果选择 Renoise 生成平台，可以打开 [MCP 安装入口](https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&utm_medium=xcom)，按页面说明连接到你正在用的 Agent；装好后把参考图片或视频链接发给我。你已有的主题、时长和比例不用重填。我会核对工具和参考，先交付分镜对应的独立提示词；如需代生成，再确认低成本试片。效果认可后，确认正式分辨率、积分总预算和成片范围，再连续完成生成、配音、组装和字幕。若参考链接打不开，直接发图片或视频文件也可以。
+> If you choose the Renoise generation platform, open the [MCP installation entry](https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&utm_medium=xcom) and follow the instructions to connect it to your current Agent; once installed, send me the reference image or video link. You don't need to re-enter your existing topic, duration, or aspect ratio. I will check the tools and references, deliver standalone prompts for each storyboard beat first; if you need me to generate for you, we will confirm a low-cost test clip first. After approving the result, confirm the final resolution, total credit budget, and production scope, then proceed through generation, voiceover, assembly, and subtitles. If the reference link cannot be opened, you can also send the image or video file directly.
 
 Inspect current supported models and their identifiers before naming or choosing one. Treat a suggested display name such as “Seedance 2.5” as unverified until checked. Follow the host's applicable Renoise workflow/model-routing instructions when using this platform. Explain and authorize the actual video, reference-image, narration and other billable tasks before submission; do not say only the video model costs money. No paid call is authorized by selecting a style alone. Track submitted jobs and reuse valid outputs; no silent paid fallback or unbounded retry loop.
 

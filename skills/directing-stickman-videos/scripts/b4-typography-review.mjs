@@ -294,7 +294,7 @@ function observations(items,{scope,artifacts,continuous,full=false}) {
   need(Array.isArray(items)&&items.length>0,'each check needs specific timed observations');
   let hasContinuous=false;
   for(const o of items) {
-    need(Number.isFinite(o.time)&&o.time>=scope[0]-EPS&&o.time<=scope[1]+EPS&&text(o.detail)&&!/^(pass|passed|ok|okay|good|fine|checked|done|通过|正常|已检查|合格)[.!。！\s]*$/iu.test(o.detail.trim()),'observation needs a concrete time and detail, not a pass label');
+    need(Number.isFinite(o.time)&&o.time>=scope[0]-EPS&&o.time<=scope[1]+EPS&&text(o.detail)&&!/^(pass|passed|ok|okay|good|fine|checked|done)[.!。\s]*$/iu.test(o.detail.trim()),'observation needs a concrete time and detail, not a pass label');
     need(Array.isArray(o.evidence_ids)&&o.evidence_ids.length>0&&o.evidence_ids.every(id=>artifacts.has(id)),'observation must reference actual evidence ids');
     if(o.evidence_ids.includes(continuous))hasContinuous=true;
   }

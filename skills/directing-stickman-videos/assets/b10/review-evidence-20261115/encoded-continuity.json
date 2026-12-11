@@ -5,7 +5,7 @@
   "reports": [
     {
       "id": "dark-portrait-caption-revision",
-      "path": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+      "path": "historical-project/outputs/B10-final-review-20261115/dark-portrait-two-line-caption-revision/dark-portrait-two-line-caption-revision.mp4",
       "sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
       "size": 5104074,
       "checked_at": "2026-11-15T04:53:14.051416+00:00",
@@ -5202,7 +5202,7 @@
           "stream=index,codec_type,codec_name,width,height,time_base,start_pts,start_time,duration_ts,duration,nb_frames,r_frame_rate,avg_frame_rate,sample_rate,channels,initial_padding,trailing_padding:format=start_time,duration:frame=media_type,stream_index,pts,pts_time,best_effort_timestamp,best_effort_timestamp_time,pkt_dts,pkt_dts_time,duration,duration_time,nb_samples:packet=stream_index,pts,pts_time,dts,dts_time,duration,duration_time,flags,side_data_list",
           "-of",
           "json",
-          "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4"
+          "historical-project/outputs/B10-final-review-20261115/dark-portrait-two-line-caption-revision/dark-portrait-two-line-caption-revision.mp4"
         ],
         "started_at": "2026-11-15T04:53:12.710857+00:00",
         "completed_at": "2026-11-15T04:53:14.051559+00:00",
@@ -5214,7 +5214,7 @@
       },
       "full_decode": {
         "reused": true,
-        "source_report": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/revision-verification.json",
+        "source_report": "historical-project/outputs/B10-final-review-20261115/dark-portrait-two-line-caption-revision/revision-verification.json",
         "source_report_sha256": "f74d4a00dd0e057b715529e5f5f3bfc6d89b3a3a63c96537e212c54ecfa24654",
         "method_source": "historical-project/work/b10-final-review-20261115/assemble_caption_repair.py",
         "method_source_sha256": "723a473f63c6075caab94f11725bcc6230ab88ea02522cae2d9a25ba5dd6c58b",
@@ -5223,7 +5223,7 @@
           "-v",
           "error",
           "-i",
-          "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+          "historical-project/outputs/B10-final-review-20261115/dark-portrait-two-line-caption-revision/dark-portrait-two-line-caption-revision.mp4",
           "-f",
           "null",
           "-"

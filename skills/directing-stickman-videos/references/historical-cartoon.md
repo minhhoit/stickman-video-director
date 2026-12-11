@@ -1,4 +1,4 @@
-# Style 5 — Historical Cartoon / 历史卡通风
+# Style 5 — Historical Cartoon
 
 Historical explainers, daily life, civilization stories and comic historical shorts, using expressive stick figures in colorful historical worlds.
 

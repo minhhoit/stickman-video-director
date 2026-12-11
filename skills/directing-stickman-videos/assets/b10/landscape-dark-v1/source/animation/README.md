@@ -1,7 +1,7 @@
-# V18 动画源文件
+# V18 Animation Source Files
 
-保留 V17 冷白色主体，增强紧贴轮廓的淡青柔光。两层柔光模糊半径为10和4个人物坐标单位，夜间强度为0.16和0.38，白天保留70%柔光强度。主体颜色与亮度不变。
+Preserves V17 cool-white body while enhancing the tight pale-cyan contour glow. Two-layer glow blur radii are 10 and 4 character-coordinate units, night intensities 0.16 and 0.38, retaining 70% glow intensity during daytime. Body color and brightness remain unchanged.
 
-`python3 -B render.py` 渲染16秒、1080 × 1920、60 fps无声画面。上一级 `build_video.py` 可合成保留的原音轨。
+`python3 -B render.py` renders a silent 16s, 1080 × 1920, 60 fps cut. The parent `build_video.py` composites the preserved original audio track.
 
-`python3 -B render.py --frame 15.9 --output ending.png` 输出静帧。字体许可见 assets/fonts/OFL-Poppins.txt。
+`python3 -B render.py --frame 15.9 --output ending.png` outputs a still frame. See assets/fonts/OFL-Poppins.txt for font license.

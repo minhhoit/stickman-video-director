@@ -1,30 +1,30 @@
-# B10 最终编码连续性核验
+# B10 Final Encoded Continuity Verification
 
-核验时间：2026-11-15T04:53:15.171224+00:00
+Verified at: 2026-11-15T04:53:15.171224+00:00
 
-本报告只核验当前最终 MP4 的全时间轴时间戳、帧数、AAC priming/padding 和完整解码错误。深色竖屏绑定两行字幕修订版，其余三条绑定原始候选成片。未重渲染、未重跑响度、未改候选或待发布包。
+This report verifies only full-timeline timestamps, frame counts, AAC priming/padding, and full decode errors on the current final MP4s. Dark portrait binds the two-line caption revision, while the other three bind the original candidate deliverables. No re-rendering, loudness re-runs, or changes to candidates or pending release packages were performed.
 
-四条既有完整 FFmpeg 解码记录均与本次文件 SHA-256 一致，已复用；新增全文件 ffprobe 帧/包遍历，补齐每帧 PTS 与每个音频包的首尾/跳样本证据。命令、returncode、完整 stderr、逐帧/逐包时间戳及引用报告指纹保存在 [JSON](encoded-continuity.json)。
+All four existing full FFmpeg decode logs match the current file SHA-256s and are reused; new full-file ffprobe frame/packet traversals were added to complete per-frame PTS and per-audio-packet head/tail/skip-sample evidence. Commands, return codes, full stderr, per-frame/per-packet timestamps, and referenced report fingerprints are stored in [JSON](encoded-continuity.json).
 
-| 文件 | 视频帧/时轴 | 音频解码时轴 | AAC 包首尾 | 客观结论 |
+| File | Video Frames / Timeline | Decoded Audio Timeline | AAC Packet Span | Objective Verdict |
 |---|---|---|---|---|
-| dark-portrait-caption-revision | 960 帧；0.000000–15.983333，末帧覆盖至 16.000000s | 768000 samples/channel；0.000000–16.000000s | -0.021333–16.000000s | 通过 |
-| warm-v7 | 960 帧；0.000000–15.983333，末帧覆盖至 16.000000s | 768000 samples/channel；0.000000–16.000000s | -0.021333–16.000000s | 通过 |
-| landscape-dark-v4 | 960 帧；0.000000–15.983333，末帧覆盖至 16.000000s | 768000 samples/channel；0.000000–16.000000s | -0.021333–16.000000s | 通过 |
-| landscape-warm-v1 | 960 帧；0.000000–15.983333，末帧覆盖至 16.000000s | 768000 samples/channel；0.000000–16.000000s | -0.021333–16.000000s | 通过 |
+| dark-portrait-caption-revision | 960 frames; 0.000000–15.983333, last frame covers through 16.000000 s | 768,000 samples/channel; 0.000000–16.000000 s | -0.021333–16.000000 s | Pass |
+| warm-v7 | 960 frames; 0.000000–15.983333, last frame covers through 16.000000 s | 768,000 samples/channel; 0.000000–16.000000 s | -0.021333–16.000000 s | Pass |
+| landscape-dark-v4 | 960 frames; 0.000000–15.983333, last frame covers through 16.000000 s | 768,000 samples/channel; 0.000000–16.000000 s | -0.021333–16.000000 s | Pass |
+| landscape-warm-v1 | 960 frames; 0.000000–15.983333, last frame covers through 16.000000 s | 768,000 samples/channel; 0.000000–16.000000 s | -0.021333–16.000000 s | Pass |
 
-## 可以确认的结果
+## Confirmed Results
 
-- 全部视频解码得到 960 帧，presentation PTS 从 0 开始严格递增；每一相邻帧间隔精确为 1/60 秒，最后显示帧起点为 15.983333 秒，覆盖至 16 秒。未发现缺帧、重复 PTS、倒退 PTS 或时间跳空。
-- 视频包 DTS 均严格递增。H.264 B 帧可导致压缩包 PTS 在解码顺序中重排，该正常重排没有被误报为 presentation 倒退。
-- 音频解码从 0 开始连续覆盖至 16 秒，48 kHz 双声道各 768000 个采样；每个解码帧的 PTS 与前帧采样长度相接，编码包也连续。
-- 四条 AAC 首包均为 PTS −1024（−21.333333 ms），首包 Skip Samples 明确跳过 1024 个 priming 采样；discard_padding=0，没有额外尾端丢弃 padding 信号。末包 PTS=766976，duration=1024，结束于 768000（16 秒）。解码结果为 0–16 秒，未把负首包误判成先响或音画错位。
-- 全量 ffprobe 遍历无错误，已复用的完整 FFmpeg 视频＋音频解码退出成功且 stderr 为空。
+- All videos decode to 960 frames with presentation PTS strictly increasing from 0; every adjacent frame interval is exactly 1/60 s, and the final displayed frame starts at 15.983333 s and covers through 16 s. No dropped frames, duplicate PTS, backward PTS, or timestamp gaps were found.
+- Video packet DTS values are strictly increasing. H.264 B-frames cause compressed packet PTS reordering in decode order; this normal reordering was not misreported as a presentation regression.
+- Decoded audio runs continuously from 0 through 16 s at 48 kHz stereo with 768,000 samples per channel; each decoded frame's PTS abuts the previous frame's sample length, and encoded packets are contiguous.
+- All four AAC streams start with a first packet at PTS -1024 (-21.333333 ms) whose Skip Samples explicitly discards 1024 priming samples; `discard_padding=0`, with no extra trailing discard padding signal. The final packet has `PTS=766976` and `duration=1024`, ending at 768,000 (16 s). Decoded output spans 0–16 s, without misinterpreting the negative initial packet as premature sound or A/V offset.
+- Full ffprobe traversal produced zero errors, and the reused full FFmpeg video+audio decodes exited cleanly with empty stderr.
 
-## 观察边界
+## Observation Boundaries
 
-时间戳和解码正常不能证明动作自然、剪辑节奏合适、画面没有重复内容、音效与动作的语义同步、音色/混音听感或最终尾音自然。相同 PTS 数量也不能排除编码中重复了不同时间点的相同画面。此次没有运行像素级重复/循环内容检测，更没有通过正常速度主观审片。
+Normal timestamps and clean decoding cannot prove natural motion, proper edit pacing, absence of repeated visual content, semantic sync between SFX and actions, pleasant timbre/mix perception, or a natural final tail. Identical PTS counts also cannot rule out repeated identical visuals at different timestamps in the encode. Pixel-level duplicate/loop detection was not run, and normal-speed subjective review was not passed.
 
-`full_normal_speed_playback = not_checked`；`final_encoded_listening = not_checked`。本报告可支撑客观编码连续性项，不单独支撑六项感官验收全通过。
+`full_normal_speed_playback = not_checked`; `final_encoded_listening = not_checked`. This report supports the objective encoded continuity item and does not independently support passing all six sensory gates.
 
-每个文件的绝对路径、SHA-256、时间基、帧 PTS、包 PTS/DTS、AAC side_data、历史完整解码记录和工具日志均见配对 JSON。
+Each file's absolute path, SHA-256, timebase, frame PTS, packet PTS/DTS, AAC `side_data`, historical full decode logs, and tool logs are in the paired JSON.

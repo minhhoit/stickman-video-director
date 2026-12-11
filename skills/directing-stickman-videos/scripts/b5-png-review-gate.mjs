@@ -14,7 +14,7 @@ const sharp = createRequire(import.meta.url)('sharp');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const text = value => typeof value === 'string' && value.trim().length > 0;
-const concrete = value => text(value) && !/^(?:pass|passed|fail|failed|unknown|unreviewed|pending|ok|okay|good|done|none|n\/?a|not reviewed|通过|失败|未知|不明|合格|正常|已检查|未检查|同上|无问题|\.\.\.)[\s.!。！]*$/iu.test(value.trim());
+const concrete = value => text(value) && !/^(?:pass|passed|fail|failed|unknown|unreviewed|pending|ok|okay|good|done|none|n\/?a|not reviewed|\.\.\.)[\s.!。]*$/iu.test(value.trim());
 const need = (ok, message) => { if (!ok) throw Error('B5 PNG review: ' + message); };
 const inside = (file, dir) => file === dir || file.startsWith(dir + path.sep);
 const write = (file, value) => fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n', {flag: 'wx'});

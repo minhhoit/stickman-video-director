@@ -1,22 +1,22 @@
-# 先种下，再等待 V3 · B10 补充制作参考
+# Plant First, Wait After V3 · B10 Supplemental Production Reference
 
-本版人物动作、镜头节奏、字幕与放大的时间流逝效果已获用户确认。作为内部制作参考，不增加主页展示，不替换原深色/暖色横竖样片、雨站参考或各自音轨。新故事沿用方法和质量，独立设计场景、配色、文字与动作。
+The user confirmed the character action, camera rhythm, captions, and enlarged time-passage effects in this version. As an internal production reference, it does not add a homepage showcase and does not replace the original dark/warm landscape/portrait samples, the Rain Stop reference, or their respective audio tracks. New stories follow the same methodology and quality bar while independently designing their own scenes, palettes, copy, and actions.
 
-- `reference.mp4`：18秒、1080×1920、60fps，默认无旁白；V3沿用V2原AAC与同一音乐，音频复用证据见 `audio/reuse-v3.json`。
-- `source/`：实际画面、字幕、动作、渲染与声音补丁源码，附Poppins字体/OFL和依赖版本。`audio/` 保留全长 music/effects/ambience/mix、最终AAC、cue与原始合成基底。历史报告可能指向原工程，不能冒称已在新输出完成实听。
-- `review/user-acceptance.json`：当前MP4指纹与范围明确的用户认可。抽帧、几何与字形检查只证明所列机械范围；独立完整1×感官记录和最终编码听审未由此次认可自动补齐，发布仍未授权。
+- `reference.mp4`: 18s, 1080×1920, 60fps, no voice-over by default; V3 reuses V2's original AAC and the same music—audio reuse evidence is in `audio/reuse-v3.json`.
+- `source/`: Actual visual, caption, acting, rendering, and audio-patch source code, with Poppins font/OFL and dependency versions. `audio/` retains full-length `music`/`effects`/`ambience`/`mix`, final AAC, cues, and the original synthesis basis. Historical reports may point to the original project and must not be claimed as listening checks on the new output.
+- `review/user-acceptance.json`: User acceptance bound to the current MP4 fingerprint and explicit scope. Frame grabs, geometry, and glyph checks prove only the listed mechanical scope; independent full 1× sensory review and final encoded listening are not automatically fulfilled by this acceptance, and publication remains unauthorized.
 
-## 怎样研究与复用
+## How to Study and Reuse
 
-先看 `review/encoded-storyboard.jpg` 定位，再看完整成片：犹豫—落步—播种—拿起浇水壶—浇水—生长—触叶回位形成因果；细节插入仍保留接触关系；短字幕有主副层级与有限入场安定；大日数与有限日夜、植物成长互相印证。参考值不构成新故事的固定天数、时长、镜头数或字号模板。
+First locate beats in `review/encoded-storyboard.jpg`, then watch the full film: hesitation → forward step → sowing seed → lifting watering can → watering → growth → touching leaf and returning form a causal chain; detail inserts preserve contact relationships; short captions establish primary/secondary hierarchy and finite settle-in motion; large day counts are mutually corroborated by finite day/night shifts and plant growth. Reference values do not constitute fixed templates for day count, duration, shot count, or font size in new stories.
 
-将本目录复制到已安装Skill之外的工程，检查源码与依赖后运行：
+Copy this directory outside the installed Skill into a separate project, inspect the source code and dependencies, and run:
 
 ```sh
 python3 -m pip install -r source/requirements.txt
 python3 source/build_video.py --render
 ```
 
-需Python3、Pillow、NumPy、SciPy及FFmpeg/FFprobe；正常画面回放直接复用随包最终AAC，不重新合成声音。输出到外部副本根目录的 `B10-先种下再等待-V3-竖屏预览.mp4`，不会覆盖 `reference.mp4`。只复现这条参考，不是任意脚本生成器。重编码后重新绑定输出指纹，不承诺MP4二进制完全相同。声音编辑须保持来源与实际分轨，不无故重谱已确认配乐。
+Requires Python 3, Pillow, NumPy, SciPy, and FFmpeg/FFprobe; normal visual replay directly reuses the bundled final AAC without re-synthesizing audio. Outputs `B10-plant-first-wait-after-V3-portrait-preview.mp4` at the external copy's root without overwriting `reference.mp4`. This reproduces only this reference film and is not an arbitrary script generator. After re-encoding, rebind the output fingerprint; binary identity of the MP4 is not guaranteed. Audio editing must preserve provenance and actual stems without arbitrarily rescoring confirmed music.
 
-制作与验收见 [动作、镜头、字幕与时间标准](../../../references/b10-performance-direction.md) 和 [六项验收](../../../references/b10-scene-storytelling-acceptance.md)。
+See [Performance, Camera, Captions & Time Standard](../../../references/b10-performance-direction.md) and [Six Acceptance Gates](../../../references/b10-scene-storytelling-acceptance.md) for production and acceptance rules.

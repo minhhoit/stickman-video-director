@@ -1,65 +1,65 @@
-# B 模式声音素材库 / B audio library
+# B Audio Library
 
-已附带 774 个音效/声音转场、31 首背景音乐，另有 85 条短音乐句。可离线搜索、按 B1–B9 画风/剧情动作推荐并按需导出，无需账户或付费调用。
+Bundled with 774 SFX / sound transitions, 31 background music tracks, and 85 short musical stingers. Searchable offline, recommendable by B1–B9 style or story action, and exportable on demand with no account or paid API calls.
 
-音效为 730 个 SFX + 44 个声音转场。85 条短音乐句不计入音效或完整配乐。编号变体是不同录音，不表示同样数量的剧情概念。
+Sound effects comprise 730 SFX + 44 sound transitions. The 85 musical stingers are counted separately from SFX and full music tracks. Numbered variants are distinct recordings and do not represent separate story concepts.
 
-完整使用方法见 [声音库说明](../../references/b-audio-library.md)，逐项许可见 [catalog.json](catalog.json)，需署名的音乐及音效见 [CREDITS.md](CREDITS.md)。CC0 无强制署名；CC BY 3.0/4.0 需保留指定署名、许可链接与实际改动说明。素材商用/修改/再分发按各项许可执行。
+For full usage, see [Audio Library Guide](../../references/b-audio-library.md), per-item licenses in [catalog.json](catalog.json), and required music/SFX attributions in [CREDITS.md](CREDITS.md). CC0 requires no attribution; CC BY 3.0/4.0 requires preserving the specified attribution, license link, and actual modification notes. Commercial use, modification, and redistribution follow each item's license.
 
-没有独立统计当前热门榜单；以熟悉的喜剧配乐和适合故事的声音用途策展，禁止将每个文件标成“爆款音效”。没有把电影/游戏片段或来源不明梗音混入。
+No independent trending-chart tracking is claimed; curated around familiar comedy scores and story-fitting sound uses—never label every file a "viral SFX." No movie/game rips or unattributed meme clips are included.
 
-## 快速选曲 / Curated starting points
+## Curated starting points
 
-| 用途 | 候选 |
+| Use Case | Candidates |
 |---|---|
-| Meme / 喜剧 / 小计谋 | Monkeys Spinning Monkeys · Sneaky Snitch · Fluffing a Duck · Meatball Parade · Merry Go |
-| 温暖日常 / 咖啡馆 | Morning · BossaBossa · Easy Lemon · Impact Moderato |
-| 恐怖 / 压力 / 侦查 | Classic Horror 1 · Darkest Child · Decisions · Investigations |
-| 神话 / 古代氛围 / 史诗 | Temple of the Manes · Teller of the Tales · Five Armies · Hitman |
-| 像素 / 街机 | Bit Quest · 8bit Dungeon Boss · Ambler |
-| 白板 / 信息解释 | Cipher · Getting it Done · Easy Lemon |
+| Meme / Comedy / Schemes | Monkeys Spinning Monkeys · Sneaky Snitch · Fluffing a Duck · Meatball Parade · Merry Go |
+| Warm Everyday / Cafe | Morning · BossaBossa · Easy Lemon · Impact Moderato |
+| Horror / Tension / Investigation | Classic Horror 1 · Darkest Child · Decisions · Investigations |
+| Mythology / Ancient Atmosphere / Epic | Temple of the Manes · Teller of the Tales · Five Armies · Hitman |
+| Pixel / Arcade | Bit Quest · 8bit Dungeon Boss · Ambler |
+| Whiteboard / Info Explainer | Cipher · Getting it Done · Easy Lemon |
 
-先按故事试听，不默认给每条影片铺同一首音乐。
+Audition by story first rather than defaulting every film to the same music track.
 
-## 背景音乐 / Music
+## Music
 
-| ID | 曲名 / Listen | 用途 | 时长 | 许可 |
+| ID | Track / Listen | Use Case | Duration | License |
 |---|---|---|---:|---|
-| `bgm-carefree` | [Carefree](audio/music/bgm-carefree.mp3) | 日常说明、友善开场、积极结尾 | 205.1s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-classic-horror-1` | [Classic Horror 1](audio/music/bgm-classic-horror-1.mp3) | 诡异线索、悬念转折、低密度紧张感 | 90.6s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-fluffing-a-duck` | [Fluffing a Duck](audio/music/bgm-fluffing-a-duck.mp3) | 卡通失误、快速动作喜剧；原文件含两个小版本 | 67.4s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-heartbreaking` | [Heartbreaking](audio/music/bgm-heartbreaking.mp3) | 落空、失落、短暂情绪回落 | 96.0s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-investigations` | [Investigations](audio/music/bgm-investigations.mp3) | 疑点揭示、搞怪侦查、对白下的好奇感 | 93.5s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-local-forecast-elevator` | [Local Forecast - Elevator](audio/music/bgm-local-forecast-elevator.mp3) | 尴尬等待、冷面反转；源文件刻意做成劣质电梯广播音色 | 189.2s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-marty-gots-a-plan` | [Marty Gots a Plan](audio/music/bgm-marty-gots-a-plan.mp3) | 小聪明计划、铺垫到揭晓的动作喜剧 | 168.1s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-monkeys-spinning-monkeys` | [Monkeys Spinning Monkeys](audio/music/bgm-monkeys-spinning-monkeys.mp3) | 荒诞日常、轻喜剧动作、轻松反转 | 125.1s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-morning` | [Morning](audio/music/bgm-morning.mp3) | 温暖落点、平静叙述、安静晨间 | 153.3s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-scheming-weasel-faster` | [Scheming Weasel (faster version)](audio/music/bgm-scheming-weasel-faster.mp3) | 加速计划、快速蒙太奇、狡黠预备动作 | 89.1s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-sneaky-snitch` | [Sneaky Snitch](audio/music/bgm-sneaky-snitch.mp3) | 鬼祟计划、偷看、调查中的笑点 | 136.6s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-volatile-reaction` | [Volatile Reaction](audio/music/bgm-volatile-reaction.mp3) | 史诗冲突、紧张升级、短促战斗；旁白时需降音量 | 165.4s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-8bit-dungeon-boss` | [8bit Dungeon Boss](audio/music/bgm-8bit-dungeon-boss.mp3) | 像素战斗、关底对决、游戏失误笑点 | 172.0s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-ambler` | [Ambler](audio/music/bgm-ambler.mp3) | 短段落切换、轻快任务、90年代游戏式铺垫 | 46.3s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-bit-quest` | [Bit Quest](audio/music/bgm-bit-quest.mp3) | 像素冒险、探索、任务推进、游戏式解释 | 192.1s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-bossabossa` | [BossaBossa](audio/music/bgm-bossabossa.mp3) | 温暖咖啡馆、都市日常、较轻的爵士律动 | 167.3s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-cipher` | [Cipher](audio/music/bgm-cipher.mp3) | 知识解释、科技信息、工作流程、节奏蒙太奇 | 231.3s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-darkest-child` | [Darkest Child](audio/music/bgm-darkest-child.mp3) | 怪异童话、悬疑危机、隐约不安 | 238.7s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-decisions` | [Decisions](audio/music/bgm-decisions.mp3) | 选择前的压力、秘密揭示、低频悬念 | 88.6s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-easy-lemon` | [Easy Lemon](audio/music/bgm-easy-lemon.mp3) | 轻松解释、温和叙述、少抢对白的背景 | 126.4s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-five-armies` | [Five Armies](audio/music/bgm-five-armies.mp3) | 集结、战场、连续升级的史诗大场面 | 155.8s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-getting-it-done` | [Getting it Done](audio/music/bgm-getting-it-done.mp3) | 干净电子节奏、操作步骤、效率与完成感 | 209.8s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-hitman` | [Hitman](audio/music/bgm-hitman.mp3) | 强者登场、冲突升级、历史或神话动作场面 | 200.8s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-impact-moderato` | [Impact Moderato](audio/music/bgm-impact-moderato.mp3) | 松弛日常、暖色生活场景、慢节奏解释 | 75.7s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-jaunty-gumption` | [Jaunty Gumption](audio/music/bgm-jaunty-gumption.mp3) | 90年代游戏式轻快喜剧、信息列举、利落动作 | 118.4s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-meatball-parade` | [Meatball Parade](audio/music/bgm-meatball-parade.mp3) | 快速喜剧追逐、越忙越乱、轻快蒙太奇 | 204.9s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-merry-go` | [Merry Go](audio/music/bgm-merry-go.mp3) | 笨拙失误、老式闹剧、动作连锁反应 | 120.4s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-quirky-dog` | [Quirky Dog](audio/music/bgm-quirky-dog.mp3) | 古怪日常、繁琐办事、冷幽默蒙太奇 | 148.5s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-sneaky-adventure` | [Sneaky Adventure](audio/music/bgm-sneaky-adventure.mp3) | 诈骗小计划、潜行、一步步推进的小阴谋 | 73.4s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-teller-of-the-tales` | [Teller of the Tales](audio/music/bgm-teller-of-the-tales.mp3) | 古代故事开场、旅行、平静的历史叙述；古代感配乐而非历史考据复原 | 212.4s | [CC-BY-4.0 · 需署名](CREDITS.md) |
-| `bgm-temple-of-the-manes` | [Temple of the Manes](audio/music/bgm-temple-of-the-manes.mp3) | 古代神庙、希腊神话氛围、神秘仪式；古代感配乐而非历史考据复原 | 155.6s | [CC-BY-4.0 · 需署名](CREDITS.md) |
+| `bgm-carefree` | [Carefree](audio/music/bgm-carefree.mp3) | Everyday explainer, friendly intro, positive ending | 205.1s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-classic-horror-1` | [Classic Horror 1](audio/music/bgm-classic-horror-1.mp3) | Eerie clues, suspenseful turns, low-density tension | 90.6s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-fluffing-a-duck` | [Fluffing a Duck](audio/music/bgm-fluffing-a-duck.mp3) | Cartoon blunders, fast physical comedy; original file includes two short versions | 67.4s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-heartbreaking` | [Heartbreaking](audio/music/bgm-heartbreaking.mp3) | Disappointment, loss, brief emotional dip | 96.0s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-investigations` | [Investigations](audio/music/bgm-investigations.mp3) | Clue reveals, quirky sleuthing, curiosity under dialogue | 93.5s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-local-forecast-elevator` | [Local Forecast - Elevator](audio/music/bgm-local-forecast-elevator.mp3) | Awkward waiting, deadpan twist; source intentionally styled as lo-fi elevator PA | 189.2s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-marty-gots-a-plan` | [Marty Gots a Plan](audio/music/bgm-marty-gots-a-plan.mp3) | Clever schemes, setup-to-reveal action comedy | 168.1s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-monkeys-spinning-monkeys` | [Monkeys Spinning Monkeys](audio/music/bgm-monkeys-spinning-monkeys.mp3) | Absurd everyday life, light comedy action, playful twists | 125.1s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-morning` | [Morning](audio/music/bgm-morning.mp3) | Warm landing, calm narration, quiet morning | 153.3s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-scheming-weasel-faster` | [Scheming Weasel (faster version)](audio/music/bgm-scheming-weasel-faster.mp3) | Accelerating scheme, fast montage, sly wind-up | 89.1s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-sneaky-snitch` | [Sneaky Snitch](audio/music/bgm-sneaky-snitch.mp3) | Sneaky plan, peeking, comedic investigation | 136.6s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-volatile-reaction` | [Volatile Reaction](audio/music/bgm-volatile-reaction.mp3) | Epic clash, rising tension, brief combat; duck volume during narration | 165.4s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-8bit-dungeon-boss` | [8bit Dungeon Boss](audio/music/bgm-8bit-dungeon-boss.mp3) | Pixel battle, boss showdown, game-over comedy | 172.0s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-ambler` | [Ambler](audio/music/bgm-ambler.mp3) | Short segment transitions, brisk tasks, 90s game-style setup | 46.3s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-bit-quest` | [Bit Quest](audio/music/bgm-bit-quest.mp3) | Pixel adventure, exploration, quest progression, game-style explainer | 192.1s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-bossabossa` | [BossaBossa](audio/music/bgm-bossabossa.mp3) | Warm cafe, urban everyday life, light jazz groove | 167.3s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-cipher` | [Cipher](audio/music/bgm-cipher.mp3) | Knowledge explainer, tech info, workflow, rhythmic montage | 231.3s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-darkest-child` | [Darkest Child](audio/music/bgm-darkest-child.mp3) | Eerie fairy tale, suspenseful crisis, subtle unease | 238.7s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-decisions` | [Decisions](audio/music/bgm-decisions.mp3) | Pressure before a choice, secret reveal, low-frequency suspense | 88.6s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-easy-lemon` | [Easy Lemon](audio/music/bgm-easy-lemon.mp3) | Light explainer, gentle narration, unobtrusive background | 126.4s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-five-armies` | [Five Armies](audio/music/bgm-five-armies.mp3) | Gathering forces, battlefield, escalating epic spectacle | 155.8s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-getting-it-done` | [Getting it Done](audio/music/bgm-getting-it-done.mp3) | Clean electronic beat, action steps, efficiency and completion | 209.8s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-hitman` | [Hitman](audio/music/bgm-hitman.mp3) | Heavy hitter entrance, escalating conflict, historical or mythic action | 200.8s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-impact-moderato` | [Impact Moderato](audio/music/bgm-impact-moderato.mp3) | Relaxed everyday life, warm living spaces, slow-paced explainer | 75.7s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-jaunty-gumption` | [Jaunty Gumption](audio/music/bgm-jaunty-gumption.mp3) | 90s game-style upbeat comedy, item lists, crisp actions | 118.4s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-meatball-parade` | [Meatball Parade](audio/music/bgm-meatball-parade.mp3) | Fast comedy chase, escalating chaos, brisk montage | 204.9s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-merry-go` | [Merry Go](audio/music/bgm-merry-go.mp3) | Clumsy blunder, classic slapstick, chain-reaction comedy | 120.4s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-quirky-dog` | [Quirky Dog](audio/music/bgm-quirky-dog.mp3) | Quirky routine, tedious errands, deadpan comedy montage | 148.5s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-sneaky-adventure` | [Sneaky Adventure](audio/music/bgm-sneaky-adventure.mp3) | Petty scam scheme, sneaking, step-by-step mischief | 73.4s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-teller-of-the-tales` | [Teller of the Tales](audio/music/bgm-teller-of-the-tales.mp3) | Ancient story opening, journey, calm historical narration; ancient-inspired score rather than historical reconstruction | 212.4s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
+| `bgm-temple-of-the-manes` | [Temple of the Manes](audio/music/bgm-temple-of-the-manes.mp3) | Ancient temple, Greek myth atmosphere, mystery ritual; ancient-inspired score rather than historical reconstruction | 155.6s | [CC-BY-4.0 · Attribution required](CREDITS.md) |
 
-## 音效类别 / SFX coverage
+## SFX coverage
 
-| 类别 | 文件数 |
+| Category | Files |
 |---|---:|
 | `air-movement` | 3 |
 | `ambience` | 1 |
@@ -130,9 +130,9 @@
 | `whoosh` | 13 |
 | `wood-foley` | 7 |
 
-## 音效与声音转场 / SFX and transitions
+## SFX and transitions
 
-| ID / Listen | 类别 | 时长 | 来源 | 许可与本地依据 |
+| ID / Listen | Category | Duration | Source | License & Local Basis |
 |---|---|---:|---|---|
 | [kenney-interface-back-001](audio/kenney-interface/back_001.ogg) | ui-feedback | 0.064s | [Kenney](https://kenney.nl/assets/interface-sounds) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [kenney-interface-back-002](audio/kenney-interface/back_002.ogg) | ui-feedback | 0.070s | [Kenney](https://kenney.nl/assets/interface-sounds) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
@@ -491,42 +491,42 @@
 | [kenney-digital-zap-two-tone](audio/kenney-digital/zapTwoTone.ogg) | digital-game | 1.306s | [Kenney](https://kenney.nl/assets/digital-audio) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [kenney-digital-zap-two-tone2](audio/kenney-digital/zapTwoTone2.ogg) | digital-game | 1.202s | [Kenney](https://kenney.nl/assets/digital-audio) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [aeva-boing-boing](audio/aeva-boing/boing.flac) | comedy-boing | 3.652s | [Aeva](https://opengameart.org/content/boing) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
-| [antoine-nature-nature-sounds-pack-ambient-ambientnaturebirdswater01](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureBirdsWater01.wav) | nature-ambience | 10.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-ambient-ambientnaturenightrainy](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureNightRainy.wav) | weather-rain | 14.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-ambient-ambientnatureoutside](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureOutside.wav) | nature-ambience | 10.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-ambient-ambientnaturestormrainthunder](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureStormRainThunder.wav) | weather-storm | 6.500s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-ambient-ambientnaturestormrainthunder02](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureStormRainThunder02.wav) | weather-storm | 13.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-foliage-foliage01](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage01.wav) | foliage-foley | 0.647s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-foliage-foliage02](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage02.wav) | foliage-foley | 0.631s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-foliage-foliage03](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage03.wav) | foliage-foley | 0.629s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-foliage-foliage04](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage04.wav) | foliage-foley | 0.493s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-foliage-foliage05](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage05.wav) | foliage-foley | 0.545s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-foliage-foliage06](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage06.wav) | foliage-foley | 0.920s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass01](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass01.wav) | footsteps-grass | 0.242s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass02](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass02.wav) | footsteps-grass | 0.181s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass03](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass03.wav) | footsteps-grass | 0.392s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass04](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass04.wav) | footsteps-grass | 0.747s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass05](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass05.wav) | footsteps-grass | 1.098s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass06](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass06.wav) | footsteps-grass | 1.102s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass07](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass07.wav) | footsteps-grass | 0.718s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass08](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass08.wav) | footsteps-grass | 0.742s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-footstep-footstepgrass09](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass09.wav) | footsteps-grass | 0.433s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-stream-stream01](audio/antoine-nature/Nature Sounds Pack/Stream/Stream01.wav) | nature-stream | 1.500s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-stream-streamandbirds02](audio/antoine-nature/Nature Sounds Pack/Stream/StreamAndBirds02.wav) | nature-stream | 6.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [antoine-nature-nature-sounds-pack-stream-streamandbirds03](audio/antoine-nature/Nature Sounds Pack/Stream/StreamAndBirds03.wav) | nature-stream | 10.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
+| [antoine-nature-nature-sounds-pack-ambient-ambientnaturebirdswater01](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureBirdsWater01.wav) | nature-ambience | 10.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-ambient-ambientnaturenightrainy](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureNightRainy.wav) | weather-rain | 14.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-ambient-ambientnatureoutside](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureOutside.wav) | nature-ambience | 10.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-ambient-ambientnaturestormrainthunder](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureStormRainThunder.wav) | weather-storm | 6.500s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-ambient-ambientnaturestormrainthunder02](audio/antoine-nature/Nature Sounds Pack/Ambient/AmbientNatureStormRainThunder02.wav) | weather-storm | 13.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-foliage-foliage01](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage01.wav) | foliage-foley | 0.647s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-foliage-foliage02](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage02.wav) | foliage-foley | 0.631s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-foliage-foliage03](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage03.wav) | foliage-foley | 0.629s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-foliage-foliage04](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage04.wav) | foliage-foley | 0.493s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-foliage-foliage05](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage05.wav) | foliage-foley | 0.545s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-foliage-foliage06](audio/antoine-nature/Nature Sounds Pack/Foliage/Foliage06.wav) | foliage-foley | 0.920s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass01](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass01.wav) | footsteps-grass | 0.242s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass02](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass02.wav) | footsteps-grass | 0.181s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass03](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass03.wav) | footsteps-grass | 0.392s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass04](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass04.wav) | footsteps-grass | 0.747s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass05](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass05.wav) | footsteps-grass | 1.098s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass06](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass06.wav) | footsteps-grass | 1.102s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass07](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass07.wav) | footsteps-grass | 0.718s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass08](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass08.wav) | footsteps-grass | 0.742s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-footstep-footstepgrass09](audio/antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass09.wav) | footsteps-grass | 0.433s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-stream-stream01](audio/antoine-nature/Nature Sounds Pack/Stream/Stream01.wav) | nature-stream | 1.500s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-stream-streamandbirds02](audio/antoine-nature/Nature Sounds Pack/Stream/StreamAndBirds02.wav) | nature-stream | 6.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [antoine-nature-nature-sounds-pack-stream-streamandbirds03](audio/antoine-nature/Nature Sounds Pack/Stream/StreamAndBirds03.wav) | nature-stream | 10.000s | [Antoine Goumain (Antoinemax)](https://opengameart.org/content/nature-sounds-pack) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
 | [antum-bicycle-horn-bicycle-horn-1](audio/antum-bicycle-horn/bicycle-horn-1.wav) | comedy-horn | 0.707s | [AntumDeluge](https://opengameart.org/content/bicycle-horn) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [antum-fire-fire-1](audio/antum-fire/fire-1.wav) | fire | 2.871s | [AntumDeluge](https://opengameart.org/content/fire-crackling) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [bart-squeak-toys-squeak-toy-squeak-toy-squeak1](audio/bart-squeak-toys/squeak toy/squeak toy - squeak1.wav) | comedy-squeak | 0.768s | [bart](https://opengameart.org/content/squeak-toy-sounds) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [bart-squeak-toys-squeak-toy-squeak-toy-squeak2](audio/bart-squeak-toys/squeak toy/squeak toy - squeak2.wav) | comedy-squeak | 0.487s | [bart](https://opengameart.org/content/squeak-toy-sounds) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [bart-squeak-toys-squeak-toy-squeak-toy-squeak3](audio/bart-squeak-toys/squeak toy/squeak toy - squeak3.wav) | comedy-squeak | 0.845s | [bart](https://opengameart.org/content/squeak-toy-sounds) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [bart-squeak-toys-squeak-toy-squeak-toy-squeak5](audio/bart-squeak-toys/squeak toy/squeak toy - squeak5.wav) | comedy-squeak | 0.640s | [bart](https://opengameart.org/content/squeak-toy-sounds) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
-| [bf-cartoon-bounce-bounceyofrankie](audio/bf-cartoon-bounce/BounceYoFrankie.flac) | comedy-boing | 0.297s | [Blender Foundation](https://opengameart.org/content/funny-comic-cartoon-bounce-sound) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · 需署名 |
+| [bf-cartoon-bounce-bounceyofrankie](audio/bf-cartoon-bounce/BounceYoFrankie.flac) | comedy-boing | 0.297s | [Blender Foundation](https://opengameart.org/content/funny-comic-cartoon-bounce-sound) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · Attribution required |
 | [expl0it3r-applause-applause-clapping-church-crowd-immersive](audio/expl0it3r-applause/applause-clapping-church-crowd-immersive.wav) | crowd-applause | 39.146s | [eXpl0it3r](https://opengameart.org/content/applause-in-a-large-hall-or-church) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [ez-boings-bing-01-0](audio/ez-boings/bing_01_0.mp3) | comedy-boing | 0.322s | [EZduzziteh](https://opengameart.org/content/boings) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [ez-boings-bing-02](audio/ez-boings/bing_02.mp3) | comedy-boing | 0.340s | [EZduzziteh](https://opengameart.org/content/boings) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [ez-boings-bung-01](audio/ez-boings/bung_01.mp3) | comedy-boing | 0.500s | [EZduzziteh](https://opengameart.org/content/boings) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [isaiah-birds-birds-isaiah658-0](audio/isaiah-birds/birds-isaiah658_0.ogg) | nature-birds | 30.688s | [isaiah658](https://opengameart.org/content/ambient-bird-sounds) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
-| [joedeshon-slide-whistle-79671-joedeshon-slide-whistle-down-01](audio/joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav) | comedy-whistle | 1.182s | [Joe DeShon (joedeshon)](https://opengameart.org/content/slide-whistle-down) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · 需署名 |
+| [joedeshon-slide-whistle-79671-joedeshon-slide-whistle-down-01](audio/joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav) | comedy-whistle | 1.182s | [Joe DeShon (joedeshon)](https://opengameart.org/content/slide-whistle-down) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · Attribution required |
 | [kerzoven-cat-cat-mewfood](audio/kerzoven-cat/cat_mewfood.wav) | animal-cat | 1.127s | [Kerzoven](https://opengameart.org/content/cat-purr-meow) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [kerzoven-cat-cat-mewpurr](audio/kerzoven-cat/cat_mewpurr.wav) | animal-cat | 1.411s | [Kerzoven](https://opengameart.org/content/cat-purr-meow) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [kerzoven-cat-cat-mewpurr2](audio/kerzoven-cat/cat_mewpurr2.wav) | animal-cat | 2.420s | [Kerzoven](https://opengameart.org/content/cat-purr-meow) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
@@ -897,23 +897,23 @@
 | [ylmir-rain-3](audio/ylmir-rain/3.ogg) | weather-rain | 45.000s | [Ylmir](https://opengameart.org/content/rain-loopable) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [ylmir-rain-4](audio/ylmir-rain/4.ogg) | weather-rain | 37.500s | [Ylmir](https://opengameart.org/content/rain-loopable) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [horse-trotting-trot](audio/horse-trotting/Trot.ogg) | horse-hoof-foley | 12.450s | [EZduzziteh](https://opengameart.org/content/horse-trotting) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
-| [horse-gallop-clicky](audio/horse-gallop/clicky.mp3) | horse-hoof-foley | 0.523s | [congusbongus (adaptation); martian (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [horse-gallop-grass](audio/horse-gallop/grass.mp3) | horse-hoof-foley | 0.460s | [congusbongus (adaptation); StephenSaldanha (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [horse-gallop-ground](audio/horse-gallop/ground.mp3) | horse-hoof-foley | 0.391s | [congusbongus (adaptation); D4XX (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [horse-gallop-hall](audio/horse-gallop/hall.mp3) | horse-hoof-foley | 0.539s | [congusbongus (adaptation); Twigy233 (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
-| [horse-gallop-muffled](audio/horse-gallop/muffled.mp3) | horse-hoof-foley | 0.531s | [congusbongus (adaptation); MrFizzywig (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · 需署名 |
+| [horse-gallop-clicky](audio/horse-gallop/clicky.mp3) | horse-hoof-foley | 0.523s | [congusbongus (adaptation); martian (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [horse-gallop-grass](audio/horse-gallop/grass.mp3) | horse-hoof-foley | 0.460s | [congusbongus (adaptation); StephenSaldanha (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [horse-gallop-ground](audio/horse-gallop/ground.mp3) | horse-hoof-foley | 0.391s | [congusbongus (adaptation); D4XX (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [horse-gallop-hall](audio/horse-gallop/hall.mp3) | horse-hoof-foley | 0.539s | [congusbongus (adaptation); Twigy233 (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
+| [horse-gallop-muffled](audio/horse-gallop/muffled.mp3) | horse-hoof-foley | 0.531s | [congusbongus (adaptation); MrFizzywig (original)](https://opengameart.org/content/horse-gallop-on-different-surfaces) | [CC-BY-4.0](licenses/CC-BY-4.0.txt) · Attribution required |
 | [the-shop-theshopcollection-convenience-store-drinks-fridge-drone](audio/the-shop/TheShopCollection_convenience_store_drinks_fridge_drone.wav) | indoor-appliance-ambience | 11.437s | [LEGIT Audio](https://opengameart.org/content/the-shop) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
 | [the-shop-theshopcollection-convenience-store-drinks-fridge-drone-2](audio/the-shop/TheShopCollection_convenience_store_drinks_fridge_drone_2.wav) | indoor-appliance-ambience | 13.542s | [LEGIT Audio](https://opengameart.org/content/the-shop) | [CC0-1.0](licenses/CC0-1.0-legalcode.html.txt) |
-| [record-scratch-160909-raccoonanimator-scratch-speed](audio/record-scratch/160909__raccoonanimator__scratch-speed.wav) | record-scratch | 0.378s | [Racche (formerly Raccoonanimator)](https://opengameart.org/content/scratch-speed) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · 需署名 |
-| [kevin-rimshot-4-second-roll](audio/kevin-rimshot/4-second roll.wav) | comedy-percussion | 7.235s | [Kevin MacLeod](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rimshots.zip) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · 需署名 |
-| [kevin-rimshot-bah-dum](audio/kevin-rimshot/bah-dum.wav) | comedy-percussion | 7.998s | [Kevin MacLeod](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rimshots.zip) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · 需署名 |
-| [kevin-rimshot-kdum-keesh](audio/kevin-rimshot/kdum-keesh.wav) | comedy-percussion | 13.720s | [Kevin MacLeod](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rimshots.zip) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · 需署名 |
+| [record-scratch-160909-raccoonanimator-scratch-speed](audio/record-scratch/160909__raccoonanimator__scratch-speed.wav) | record-scratch | 0.378s | [Racche (formerly Raccoonanimator)](https://opengameart.org/content/scratch-speed) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · Attribution required |
+| [kevin-rimshot-4-second-roll](audio/kevin-rimshot/4-second roll.wav) | comedy-percussion | 7.235s | [Kevin MacLeod](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rimshots.zip) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · Attribution required |
+| [kevin-rimshot-bah-dum](audio/kevin-rimshot/bah-dum.wav) | comedy-percussion | 7.998s | [Kevin MacLeod](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rimshots.zip) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · Attribution required |
+| [kevin-rimshot-kdum-keesh](audio/kevin-rimshot/kdum-keesh.wav) | comedy-percussion | 13.720s | [Kevin MacLeod](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rimshots.zip) | [CC-BY-3.0](licenses/CC-BY-3.0-legalcode.html.txt) · Attribution required |
 
-## 短音乐句 / Musical stingers
+## Musical stingers
 
-这些是短落点/揭示候选，不是完整背景乐，不为每次切镜自动播放。
+These are short landing/reveal candidates, not full background music, and should not be played automatically on every cut.
 
-| ID / Listen | 时长 | 来源与许可 |
+| ID / Listen | Duration | Source & License |
 |---|---:|---|
 | [kenney-jingles-jingles-nes00](audio/kenney-jingles/jingles_NES00.ogg) | 1.758s | [Kenney](https://kenney.nl/assets/music-jingles) · CC0-1.0 |
 | [kenney-jingles-jingles-nes01](audio/kenney-jingles/jingles_NES01.ogg) | 0.408s | [Kenney](https://kenney.nl/assets/music-jingles) · CC0-1.0 |
@@ -1001,11 +1001,11 @@
 | [kenney-jingles-jingles-steel15](audio/kenney-jingles/jingles_STEEL15.ogg) | 0.945s | [Kenney](https://kenney.nl/assets/music-jingles) · CC0-1.0 |
 | [kenney-jingles-jingles-steel16](audio/kenney-jingles/jingles_STEEL16.ogg) | 0.909s | [Kenney](https://kenney.nl/assets/music-jingles) · CC0-1.0 |
 
-## 当前边界 / Coverage limits
+## Coverage limits
 
 - No clean cafe/restaurant walla without recognizable speech/music acquired in this gap-fill.
 - No neutral quiet indoor roomtone acquired: available indoor beds are specifically drinks-fridge hum/drone.
 - No horse whinny or complete carriage creak/wheel recording acquired; hoof Foley should not be labelled as carriage audio.
 - No branded meme/film/audio rip; record scratch is a separately author-licensed original.
 
-循环候选需试听接缝，来源标 loop 不代表任何剪点都无缝。技术解码不代替实际混音试听。原音频保留源电平，不能按源音量直接多层叠加。
+Loop candidates must be auditioned for seam smoothness; a source marked "loop" does not guarantee every cut point is seamless. Technical decoding does not replace actual mix listening. Source audio preserves original levels and cannot be stacked across layers at full source gain.

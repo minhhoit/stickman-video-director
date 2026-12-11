@@ -1,87 +1,87 @@
-# B10：生活哲思风—六项硬性验收
+# B10: Slice of Life — Six Mandatory Acceptance Gates
 
-适用于 B10 的所有故事场景与配色；冷色夜景与暖色生活是两个同等地位的已有参考分支。逐个实际输出尺寸填写 `b10-scene-storytelling-review-template.json`。技术检查通过不能替代成片艺术/叙事/声音验收；未检查不能写通过。
+Applies to all B10 story scenes and palettes; cool night scenes and warm-life interiors are two equally ranked existing reference branches. Fill out `b10-scene-storytelling-review-template.json` separately for each actual output aspect ratio. Technical checks passing do not substitute for finished-cut artistic, narrative, and audio acceptance; never mark pass without inspecting.
 
-先读 [动作、步态与镜头标准](b10-performance-direction.md)。本规范适用于不同新场景与色调；深色/暖色仅是已存参考分支。
+Read [Performance, Gait, and Camera Standards](b10-performance-direction.md) first. This specification applies to varied new scenes and palettes; dark/warm are simply existing reference branches.
 
-## 证据与状态
+## Evidence and Status
 
-- 绑定实际编码输出：文件、SHA256、时长、宽高、比例、语言、变体和本次检查范围；输出哈希变化后，只按受影响范围重验，原检查须保留可复用证据与指纹依据。
-- 每项 gate 的 `verdict` 为 `pass`、`fail` 或 `not_checked`；`pass` 必须有实际成片时段、具体观察和对应证据文件/播放记录。脚本存在、共用一个时间参数、像素变化率、静帧拼板或旧版本批准单独都不能证明通过。
-- `semantic_beats` 覆盖从0秒到结尾的全部语义段；每段关联动作/道具进展、后果、字幕与声音证据。字幕与计数器变了但人物/场景无进展，应标失败，不用技术指标抵消。
-- 完整视觉播放与最终编码音频实听分别记录，均须覆盖交付范围，方法、检查者与具体观察不得冒写。无法播放或实听时记 `not_checked`；即使自动测量合格，`status` 仍不能为 `ready_for_user_review`。
-- `ready_for_user_review` 只表示六项已核实通过且无未解决阻挡项；不代表用户已批准或已获发布授权。完整用户验收单独记录，不从静帧批准、旧版反馈或没有新反馈推定。
+- Bind to the actual encoded output: file, SHA256, duration, dimensions, aspect ratio, language, variant, and inspection scope; when the output hash changes, re-verify only the affected scope while retaining reusable evidence and fingerprint basis from prior checks.
+- Each gate's `verdict` is `pass`, `fail`, or `not_checked`; `pass` requires actual finished-cut time ranges, concrete observations, and matching evidence files/playback logs. Script existence, shared timing parameters, pixel-change rate, contact sheets, or prior-version approvals alone cannot prove a pass.
+- `semantic_beats` covers every semantic segment from 0s to the end; each beat links action/prop progress, consequence, caption, and sound evidence. If captions or counters change while character/scene shows no progress, mark `fail` rather than offsetting with technical metrics.
+- Full visual playback and final encoded audio listening are logged separately, each covering the full delivery scope without fabricating method, reviewer, or observations. When playback or listening is impossible, log `not_checked`; even if automated measurements pass, `status` cannot be `ready_for_user_review`.
+- `ready_for_user_review` only means all six gates are verified passing with zero open blockers; it does not mean the user has approved or authorized publishing. Full user acceptance is logged separately and never inferred from still-frame approval, old feedback, or absence of new feedback.
 
-## 1. `story_progress` — 可见因果与节奏
+## 1. `story_progress` — Visible Causality and Pacing
 
-通过条件：0–1秒进入明确行为/冲突；每个beat有有意义的身体、道具或空间事件，重复行为带来递进后果，角色选择与结尾相互兑现；停顿用于观看结果，有理由且不过长。新故事画面独立设计，未换文案照搬原故事。
+Pass criteria: clear action/conflict begins within 0–1s; every beat has meaningful body, prop, or spatial events, repeated actions yield progressive consequences, and character choices pay off in the ending; pauses exist to let consequences read, are motivated, and are not overly long. New story visuals are designed independently rather than reskinning an existing story with swapped text.
 
-必需证据：完整beat列表及每段的起止、trigger/action/consequence；至少开头、递进、转折、结尾的编码视频观察，全部段落逐项标结果。只有字幕/数字/镜头缩放变化、无身体/道具演出不能通过。不能靠微呼吸覆盖主要故事动作。
+Required evidence: complete beat list with start/end and `trigger/action/consequence`; encoded-video observations for at least opening, progression, turn, and ending, with per-segment verdicts across all beats. Changes in captions, numbers, or camera zoom alone without body/prop acting cannot pass. Micro-breathing cannot cover for primary story action.
 
-## 2. `character_contact` — 人物身份、姿态与接触
+## 2. `character_contact` — Character Identity, Posture, and Contact
 
-通过条件：轮廓、头身和骨长稳定；白色实心人物的光晕与所选变体协调，肩颈无拼接缝；坐立有支撑、手臂自然回位；握持、放下、拿起的先后清楚，道具与手共享接触变换。无漂浮、穿模、滑脚、肢体拉长或长时间无理由架手。
+Pass criteria: silhouette, head-to-body ratio, and bone lengths stay stable; the white solid character's glow harmonizes with the chosen variant, with no neck/shoulder seams; sitting/standing have real support and arms return naturally; grip, release, and pickup order are clear, with props sharing the hand's contact transform. No floating, clipping, sliding feet, limb stretching, or unmotivated prolonged raised arms.
 
-必需证据：所有实际接触/握持/承重事件逐一列起止和接触帧；关键动作之前、接触当帧、之后的画面，并结合连续正常速度播放观察。几何数值可以辅助，但不代替视觉自然度判断。不含接触的beat仍须核对姿态；不为了套样片硬添加接触剧情。
+Required evidence: list start/end and contact frame for every actual contact/grip/weight-bearing event; frames before, at contact, and after key actions, combined with continuous 1× playback observation. Geometric metrics may assist but do not replace visual naturalness judgment. Beats without contact still require posture checks; never force contact plots just to mimic a sample.
 
-模板的 `contact_review` 记录实际盘点及成片证据。存在接触时记 `pass`，并逐条填写 `contacts` 的对象归属、起止、`contact_time`、`before/contact/after`、结果与覆盖接触时刻的证据；确无接触时可记 `not_applicable`，填写实际范围的原因和成片证据，清单保持空。空清单或“不适用”字样本身不是姿态通过的依据。
+The template's `contact_review` logs the actual inventory and finished-cut evidence. Mark `pass` when contacts exist, filling object ownership, start/end, `contact_time`, `before/contact/after`, outcome, and evidence covering the contact moment for every `contacts` entry; when genuinely no contacts exist, mark `not_applicable` with the real scoped reason and finished-cut evidence while keeping the list empty. An empty list or "not applicable" label alone is not proof of posture passing.
 
-### 动作与步态记录是硬性条件
+### Performance and Gait Logs Are Mandatory
 
-`performance_review.status=pass` 必须有全片正常速度（`speed:1`）编码观察及覆盖0到结束的证据。`events` 逐条包含唯一ID、有效起止、`preparation/action/consequence/recovery` 的具体观察、`verdict=pass` 和覆盖整个事件区间的1×证据；每个 `semantic_beats` 至少与一条动作事件有效相交。后果与回位可跨相邻动作完成；合理停顿写清对象与故事原因，不硬加无意义摆动。全身演出/因果缺陷会使 `story_progress` 或 `character_contact` 失败。
+`performance_review.status=pass` requires full-film 1× (`speed:1`) encoded observation and evidence covering 0 to end. `events` includes unique ID, valid start/end, concrete observations for `preparation/action/consequence/recovery`, `verdict=pass`, and 1× evidence covering the full event interval; every `semantic_beats` entry must overlap at least one valid action event. Consequence and recovery may span adjacent actions; motivated pauses specify object and story reason without forcing meaningless sway. Full-body acting or causality defects fail `story_progress` or `character_contact`.
 
-`locomotion_review` 盘点全部实际行走。存在行走则 `status=pass`，`segments` 非空，各段有唯一ID、起止、`support_transfer/foot_roll/root_continuity/limb_naturalness/start_stop` 的具体成片观察、`verdict=pass` 和覆盖本段的1×证据；整体 `evidence` 须覆盖全片，逐段证据须覆盖对应完整行走区间。检查支撑脚世界锚点、实际足底滚动、连续前进、骨盆/膝/空闲臂配合、起步和稳定收步。走一步停一下、长时间深蹲、水平滑板脚、穿地、关节翻折或停步仍摆腿均不得通过。确无行走可 `not_applicable`，但须有全片正常速度证据、真实原因及空 `segments`；不能用该状态规避实际步行。
+`locomotion_review` inventories all actual walking. When walking exists, `status=pass`, `segments` is non-empty, and each segment has unique ID, start/end, concrete finished-cut observations for `support_transfer/foot_roll/root_continuity/limb_naturalness/start_stop`, `verdict=pass`, and 1× evidence covering that segment; overall `evidence` must cover the full film, and per-segment evidence must cover the full corresponding walk interval. Verify support-foot world anchoring, actual foot roll, continuous forward motion, pelvis/knee/free-arm coordination, starts, and stable stops. Walk-stop-walk stutters, prolonged deep squats, horizontal skateboard feet, ground clipping, joint flipping, or legs swinging after stopping all fail. When genuinely no walking exists, `not_applicable` is allowed with full-film 1× evidence, real reason, and empty `segments`; never use it to bypass actual walking.
 
-两类记录均绑定当前成片哈希、实际时段和证据；缺字段、旧版无新记录、空观察或覆盖缺口阻塞通用完整性交付。慢放/抽帧/骨长与速度等辅助检查不能替代1×自然度与意义审片，校验器也不能证明文字观察属实。六项 gate 保持不变，严禁技术通过自动写成艺术通过。
+Both records bind to the current output hash, actual intervals, and evidence; missing fields, stale records without new logs, empty observations, or coverage gaps block generic completeness delivery. Slow-motion, frame strips, bone lengths, and velocity checks cannot replace 1× naturalness and meaning review, nor can validators prove text observations are truthful. All six gates remain unchanged; technical passes must never be auto-written as artistic passes.
 
-## 3. `scene_native_layout` — 场景层次、双色调与原生排版
+## 3. `scene_native_layout` — Scene Depth, Two-Tone Palette, and Native Layout
 
-通过条件：按故事明确配色与光影方向，深色/暖色是已有参考而非全部选项，其二维插画和白色角色语言相当于所选参考；光影有近中远关系，人物/家具/道具遮挡正确，暖色顶部不压灰，冷色暗部不糊黑；镜头服从故事，主体与文字留有空间。 人物焦点与背景完成度须同时合格：环境有与参考相当的材质、织物、结构和光影层次，不能把删减杂物等同于大块纯色/渐变空墙；细节低对比退后，不能反抢人物。
+Pass criteria: define palette and light direction from the story (dark/warm are existing references, not the only options), with 2D illustration and white-character language matching the chosen reference quality; lighting has foreground/midground/background depth, character/furniture/prop occlusion is accurate, warm tops don't turn muddy gray, and cool darks don't crush to black; camera serves the story, leaving space for subject and text. Character focus and background completeness must pass together: the environment has texture, fabric, structure, and lighting depth comparable to the reference, never reducing decluttering to large flat/gradient empty walls; details recede in lower contrast rather than stealing focus from the character.
 
-实际交付9:16或16:9均需原生构图与对应安全区；不可拉伸/裁掉关键关系/填大块空白冒充适配。没有最新16:9批准基准时直记 `reference_format_status=unapproved_native_adaptation`，仍须审核该输出，不能凭竖版通过推定横版。
+Any delivered 9:16 or 16:9 output needs native composition and matching safe zones; never stretch, crop key relationships, or pad huge empty walls as adaptation. Without a current approved 16:9 baseline, log `reference_format_status=unapproved_native_adaptation` and still review the output—never infer landscape pass from a portrait pass.
 
-必需证据：输出实际尺寸与逻辑构图、完整首中尾画面、行动区域/字幕/道具占位说明，以及明显镜头变化时的边界检查。首中尾还须分别记录人物焦点、当前动作与背景材质/空间完成度，并在实际播放大小下与所选参考比较；背景不得靠新增无因果房间或装饰家具填宽，人物不得被环境细节、亮窗或HUD压成次要元素。焦点丢失即本项失败，即使尺寸和安全区合格也不能通过。只检查一种尺寸不覆盖另一种。未被要求的尺寸可标 `not_requested`，不要为此假造输出或验收。
+Required evidence: actual output dimensions and logical composition, full opening/middle/ending frames, action-zone/caption/prop layout notes, and boundary checks on major camera moves. Opening/middle/ending must each log character focus, current action, and background texture/spatial completeness, compared at actual viewing size against the chosen reference; backgrounds must not pad width with unmotivated rooms or decorative furniture, and characters must not be overwhelmed by environmental clutter, bright windows, or HUDs. Loss of focus fails this gate even if dimensions and safe zones pass. Checking one ratio does not cover another. Unrequested ratios may be marked `not_requested`; never fabricate outputs or reviews for them.
 
-### 镜头节奏必须核验实际成片
+### Camera Pacing Must Be Verified on the Actual Cut
 
-`camera_review.status=pass`，保存全片正常速度证据和覆盖全片的 `shots`。每镜记录唯一 `id`、`start/end`、`framing`、`motivation`、`readable_detail`、`contact_continuity`、与接触清单一致的 `contact_ids`、`verdict` 及覆盖整镜的1×证据。静镜头可成立，写清它让人看懂什么；不为凑镜头数切碎动作。广景建立人物、支撑与目标关系，细节景实际看清关键接触及必要关节，后果/反应景兑现动作。每个切点和推进/拉回要有信息目的，不能靠切镜隐藏瞬移、失去支撑或道具穿手。匀速慢漂、装饰抖动、只放大空场而主体行动仍平均不合格。景别/焦点缺陷使本项或故事/接触项失败。
+`camera_review.status=pass` stores full-film 1× evidence and `shots` covering the full film. Each shot logs unique `id`, `start/end`, `framing`, `motivation`, `readable_detail`, `contact_continuity`, `contact_ids` matching the contact inventory, `verdict`, and 1× evidence covering the whole shot. Static shots are valid when their informational purpose is clear; never chop actions just to inflate shot counts. Wide shots establish character, support, and target relationships; detail shots clearly show key contacts and needed joints; consequence/reaction shots pay off actions. Every cut and push-in/pull-back needs an informational purpose—never hide teleportation, lost support, or hand clipping behind cuts. Constant uniform drift, decorative shake, or zooming into empty space while subject action stays flat all fail. Framing/focus defects fail this gate or story/contact gates.
 
-### 时间流逝与关键状态必须大而直观
+### Time Passage and Key States Must Be Large and Intuitive
 
-`time_passage_review` 必须盘点本片是否用时间或状态变化推动后果。有则 `status=pass`，`segments` 非空：每段有唯一 `id`、`start/end`、实际手机检查 `viewport`、至少两个递进 `states`（各填 `at/text/unit/bounds`）、`legibility`、`environment_correlation`、`consequence_correlation`、有限 `transition`（`start/end/observation`）、`overlap_review`、`verdict` 与覆盖全段的1×证据。整体证据覆盖全片，防止遗漏后半段。`bounds` 是该viewport中的实际信息字形/内容可见范围，不是仅容器坐标。记录单位/语义上下文与真实可读停留，检查进入、转换、稳定与结束的最大占位，面板不得遮头部、手臂、道具、关键接触或字幕。
+`time_passage_review` must inventory whether the film uses time or state changes to drive consequences. When present, `status=pass` and `segments` is non-empty: each segment has unique `id`, `start/end`, actual phone-inspection `viewport`, at least two progressive `states` (each with `at/text/unit/bounds`), `legibility`, `environment_correlation`, `consequence_correlation`, bounded `transition` (`start/end/observation`), `overlap_review`, `verdict`, and 1× evidence covering the whole segment. Overall evidence covers the full film to prevent missing the second half. `bounds` is the actual visible glyph/content extent in that viewport, not just container coordinates. Log units/semantic context and readable holds, checking maximum occupancy across entry, transition, settled, and exit; panels must never cover heads, arms, props, key contacts, or captions.
 
-关键数字虽在变、但正常播放看不清大小/单位/递进；只剩小角标、环境不呼应、后果凭空出现；无限昼夜/闪黑或抢走人物焦点，均使 `story_progress` / `scene_native_layout` 失败。采用明确前后状态与环境、物理后果相互印证，不强制日历、三天、太阳/月亮或种植剧情。确无时间/状态推移叙事时才用 `not_applicable`，说明真实原因，保留空 `segments` 和全片1×证据；不能为规避审核删除实际变化。
+If key numbers change but size/unit/progression are unreadable at 1× playback, or only tiny corner badges remain without environmental correlation, or consequences appear out of nowhere, or infinite day/night/flash-black cycles steal focus from the character, then `story_progress` / `scene_native_layout` fail. Use clear before/after states corroborated by environment and physical consequences rather than forcing calendars, three days, sun/moon, or seed plots. Only use `not_applicable` when genuinely no time/state progression exists, explaining the real reason with empty `segments` and full-film 1× evidence; never delete real changes to bypass review.
 
-## 4. `caption_language_motion` — 语义、字形与实际文字动效
+## 4. `caption_language_motion` — Semantics, Glyphs, and Real Text Motion
 
-通过条件：目标语言文本完整正确，按意群分段，最多两行；实际字形无缺字、方框、重叠、裁边或过小字；粗体层次、关键词着色与克制描边/阴影匹配故事。每次换句/关键强调有可感知的进入、脉冲或淡出，随后稳定可读；字幕位置与场景安全区正确，结尾有阅读时间。
+Pass criteria: target-language text is complete and accurate, broken by semantic phrases, max two lines; actual glyphs have no missing characters, tofu boxes, overlap, clipping, or undersized text; bold hierarchy, keyword coloring, and restrained outline/shadow fit the story. Each line change or key emphasis has a perceptible entry, pulse, or fade before settling cleanly; caption placement respects scene safe zones, with reading time at the end.
 
-醒目程度参照已确认种植V3的方法：正文与语义关键词有清楚的大小/色彩层级，有限短促进入和强调后安定；手机大小下无需放大就能读懂。具体字体、颜色、像素值按语言与画面重排，不照搬英文/Poppins或固定字号。长句先按语义拆卡，不缩到过小。不能仅“有动画参数”却实际像静态字幕，也不能持续弹跳影响阅读。
+Match the prominence of the approved Seed V3 approach: clear size/color hierarchy between body text and semantic keywords, settling after brief bounded entry and emphasis so it reads effortlessly at phone size without zooming. Adapt fonts, colors, and pixel sizes to language and aspect ratio rather than copying English/Poppins or fixed pixel values. Split long sentences semantically into cards rather than shrinking text too small. Neither "having animation parameters" that look static in practice nor constant bouncing that hurts reading can pass.
 
-必需证据：全部字幕区间与原文；字体文件与合法来源/覆盖检查；各类文字事件的正常速度编码播放观察（进入、稳定、强调、退出），包括后半段和结尾。中文等语言不能只复用Poppins声明合格。动效参数/代码存在不等于实际效果足够；全文静止硬切字幕不能通过。
+Required evidence: all caption intervals and verbatim text; font files and legal source/coverage checks; 1× encoded playback observations for all text-event types (entry, settled, emphasis, exit), including the second half and ending. Languages like Chinese cannot simply reuse Poppins and claim pass. Parameter or code existence does not prove actual visual quality; static hard-cut captions throughout fail.
 
-有字幕时，`font_sources` 逐项绑定实际字体文件和许可依据的指纹、来源及ID；每条字幕的 `font_ids` 指向实际用到的字体，`rendered_line_count` 记录实际排版行数，且不得超过 `maximum_lines`（1或2）。文件类型和字段核验不能代替目标文字的真实覆盖、语义换行及可读性检查。字幕获用户明确豁免时，不虚构字体和文字事件。
+When captions exist, `font_sources` binds each actual font file and license basis's fingerprint, source, and ID; each caption's `font_ids` points to the fonts actually used, and `rendered_line_count` records actual rendered lines, never exceeding `maximum_lines` (1 or 2). File-type and field checks cannot substitute for real glyph coverage, semantic line-breaking, and legibility inspection. When the user explicitly waives captions, do not fabricate fonts or text events.
 
-有字幕时另须 `captions.readability_review.status=pass`，填写与输出比例一致的手机大小 `viewport:{width,height}`、具体 `observation` 和全片1×编码证据；每个 `captions.events[].readability` 有 `verdict`、该viewport中的实际字形 `bounds:{x,y,width,height}`、`observation`、`hierarchy` 和覆盖整条的1×证据。范围包括有限入场/强调的可见最大占位，不只填排版容器；各条 `motion.entry` 与 `motion.settle` 给出事件内有限有效的 `start/end`，说明先入场再稳定阅读的实际过程。短边不超过480px的检查视口用于暴露手机阅读问题，不等于固定成片分辨率；具体显示方式须记在观察里。缺失、未检查、越界、过小、不醒目、语义破碎或没有安定阅读时间均不能通过。用户明确豁免字幕时沿用实际豁免证据，不伪造字幕审查。
+When captions exist, `captions.readability_review.status=pass` is also required, with a phone-sized `viewport:{width,height}` matching the output ratio, concrete `observation`, and full-film 1× encoded evidence; each `captions.events[].readability` has `verdict`, actual glyph `bounds:{x,y,width,height}` in that viewport, `observation`, `hierarchy`, and 1× evidence covering the whole caption. Bounds include the maximum visible extent during bounded entry/emphasis, not just the layout container; each `motion.entry` and `motion.settle` gives bounded valid `start/end` within the event, proving entry precedes stable reading. Inspection viewports with short side ≤ 480 px expose phone-reading issues without fixing output resolution; log the exact display method in observations. Missing, uninspected, out-of-bounds, undersized, unemphasized, semantically broken, or zero-settle-time captions fail. When the user explicitly waives captions, retain actual waiver evidence and never fabricate caption review.
 
-## 5. `audio_sync_mix` — 无旁白例外、声音完整与同步
+## 5. `audio_sync_mix` — No-Narration Exception, Audio Completeness, and Sync
 
-通过条件：默认 `voice_over=false`，但BGM、Foley与适当环境声完整；用户明确加旁白时记录授权与新混音安排。配乐与所选样片的音色/节奏/情绪方向相当，按故事递进/留白/结尾编排。关键动作接触、提示音与局部视觉强调同步，音色与材质相符，无无关音效、爆音、削波、断尾或掩盖主要声音。
+Pass criteria: default `voice_over=false`, while BGM, Foley, and appropriate ambience remain complete; when the user explicitly adds narration, log authorization and new mix plan. Score matches the chosen reference's timbre/rhythm/emotional direction, arranged with build, breathing room, and resolution. Key action contacts, cues, and local visual accents are synced, timbres match materials, with no stray SFX, pops, clipping, cut tails, or masking of primary sounds.
 
-必需证据：来源/许可/署名清单、各版本原音复用指纹、cue到画面接触时刻的对应、对齐分轨与最终编码音轨测量，以及**最终编码音轨全范围实听记录**。测量和共享cue只能证明结构/数值，不能单独证明听感。实听记录必须写实际手段与观察；未听则 `not_checked`。不做“保证Content ID安全”等无依据承诺。
+Required evidence: source/license/attribution list, per-version preserved-audio fingerprints, cue-to-visual-contact mapping, aligned stems and final encoded audio measurements, plus **full-range actual listening log of the final encoded audio track**. Measurements and shared cues prove only structure/levels, never listening quality. Listening logs must state actual method and observations; if unheard, mark `not_checked`. Never make unsupported claims like "guaranteed Content ID safe."
 
-`voice_over=true` 时，必须同时保存 `voice_override_user_instruction` 与真实指令文件的 `voice_override_evidence` 指纹。`ambience_review` 对实际环境声记 `pass`、对应SFX计划中的 `cue_ids` 和成片证据；确无合理环境底色的范围可记 `not_applicable`，但须说明故事原因和证据，不因制作困难省略声音。
+When `voice_over=true`, also save `voice_override_user_instruction` and the real instruction file's `voice_override_evidence` fingerprint. `ambience_review` marks `pass` for actual ambience beds, matching `cue_ids` in the SFX plan and finished-cut evidence; when a range genuinely has no plausible ambience, mark `not_applicable` with story reason and evidence—never omit sound due to production difficulty.
 
-新增或重混声音时，`stems_review=pass` 并列出实际使用的 music/sfx/ambience/voice 分轨；`aligned_stems` 绑定真实音频文件，统一0秒起点、成片总长和采样率。`measurements` 必须绑定本次输出及真实测量报告，记录最终编码音轨的 LUFS 与 true peak，数值达标不等于听感达标。用户明确豁免的声音层不要求虚构分轨。
+When adding or remixing audio, `stems_review=pass` lists actual music/sfx/ambience/voice stems used; `aligned_stems` binds real audio files sharing 0s start, film duration, and sample rate. `measurements` must bind to the current output and real measurement report, logging the final encoded track's LUFS and true peak; passing numbers do not equal passing listening quality. Do not fabricate stems for audio layers explicitly waived by the user.
 
-`preservation_review` 对原音复用记 `pass`，`preserved_audio_fingerprints` 绑定原音源和本次输出，填写实际 AAC payload 指纹（`encoded_audio_payload_sha256`）或统一48kHz/双声道/24bit解码PCM指纹（`decoded_pcm_s24le_48k_stereo_sha256`）；校验器重新取指纹核对，不接受只写“原音保留”。新声音无复用时可记有原因和证据的 `not_applicable`。只有**完整原混音未改动且指纹核实一致**的回放，才可将 `stems_review` 记 `not_applicable`、`mode=preserved_original_mix` 并说明既有源包的编辑限制；这不构成分轨级复现通过，也不免除测量和最终实听。局部保留或新混音不能使用该例外。
+`preservation_review` marks `pass` for reused audio, with `preserved_audio_fingerprints` binding the source audio and current output via actual AAC payload fingerprint (`encoded_audio_payload_sha256`) or unified 48 kHz/stereo/24-bit decoded PCM fingerprint (`decoded_pcm_s24le_48k_stereo_sha256`); the validator recomputes fingerprints and rejects mere "audio preserved" text. When new audio has no reuse, mark `not_applicable` with reason and evidence. Only **unmodified complete original-mix playback with verified matching fingerprint** may mark `stems_review` as `not_applicable`, `mode=preserved_original_mix`, noting the source package's edit limits; this does not constitute stem-level reproduction pass, nor does it waive measurements and final listening. Partial retention or remixes cannot use this exception.
 
-## 6. `encoded_continuous_review` — 最终文件与连续独立审片
+## 6. `encoded_continuous_review` — Final File and Continuous Independent Review
 
-通过条件：输出可解码，尺寸/时长/帧率符合本任务；全片连续播放自然，无拼接停顿、重复帧造成的停滞、字幕漏段、道具状态倒退或黑尾。完整视觉播放与最终编码实听记录是不同证据项，必须各自覆盖0至成片结束。回看开头、后半段、所有高风险接触/遮挡/文字过渡及最后一帧。
+Pass criteria: output decodes cleanly; dimensions/duration/frame rate match the task; full-film continuous playback looks natural with no splice stalls, duplicate-frame freezes, dropped captions, prop-state regressions, or black tails. Full visual playback and final encoded listening are separate evidence items, each covering 0s to the end. Re-inspect the opening, second half, all high-risk contacts/occlusions/text transitions, and the final frame.
 
-必需证据：ffprobe/解码报告、输出SHA256、首中尾与高风险时段、视觉播放与编码实听各自的覆盖区间、方法、检查者、具体观察，以及未解决问题。实际观看/实听缺失时保留待审，禁止把抽帧拼板、源层监听或先前版本的正常播放冒称此编码文件的连续审片。
+Required evidence: ffprobe/decode report, output SHA256, opening/middle/ending and high-risk segments, separate coverage ranges/methods/reviewers/observations for visual playback and encoded listening, plus open issues. When actual watching/listening is missing, leave pending; never pass off contact sheets, source-layer monitoring, or prior-version playback as continuous review of this encoded file.
 
-## 本地候选与发布边界
+## Local Candidates and Release Boundaries
 
-本地README和样片预览可以展示尚待审的候选，须如实标状态；这不要求为凑六项通过而重做未授权媒体。冷色V18、暖色V7各自保留原成片和原音；旧横版作为历史资料保持其原评价。最新完整双尺寸基准及实际感官验收不足时，记录缺项，不宣称一键发布准备完毕。发布必须等待用户单独指令，不自动连带B7–B9。
+Local READMEs and sample previews may show pending candidates as long as their status is labeled truthfully; this does not require redoing unauthorized media just to force six passes. Cool V18 and warm V7 each retain their original cuts and audio; older landscape versions keep their historical evaluations as archival material. When the latest full dual-ratio baseline and sensory acceptance are incomplete, log the gaps rather than claiming one-click release readiness. Publishing must wait for explicit user instruction and never auto-bundles B7–B9.

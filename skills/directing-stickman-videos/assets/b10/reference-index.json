@@ -1,7 +1,7 @@
 {
   "schema": "b10-reference-index/1",
   "style": "B10",
-  "display_name": "生活哲思风",
+  "display_name": "Slice of Life",
   "english_name": "Slice-of-Life",
   "local_only": false,
   "publication_authorized": true,
@@ -235,7 +235,7 @@
       "approval": {
         "schema": "b10-user-acceptance/1",
         "status": "approved",
-        "quote": "这版可以了",
+        "quote": "This version works",
         "output_sha256": "b3e8346509753a5caeb668b09d0235d40ce015dbbab8fab9cbe2026f1a9b3ee2",
         "scope": "Rain V3 revised whole-body performance/contact/storytelling and gait visual acceptance only; not other scenes, full primary four six-gate review, final encoded listening or publication approval",
         "publication_authorized": false,
@@ -264,7 +264,7 @@
       "approval": {
         "schema": "b10-user-acceptance/1",
         "status": "approved",
-        "quote": "这版可以了，把这次人物动作、镜头节奏、字幕和时间流逝要放大直观的标准都写进 B10 Skill，更新本地待发布包，暂时不发布。",
+        "quote": "This version works. Write the standards from this iteration—character action, camera pacing, captions, and making time passage large and intuitive—into the B10 Skill, update the local release-pending bundle, and hold off on publishing for now.",
         "output_sha256": "9edf5447cc1491c3928afc794e3e417affc7f14c41f263a92cf26089ffa7fa2b",
         "recorded_at": "2026-11-15T06:32:11.342666+00:00",
         "scope": "Seed V3 visual performance, camera rhythm, prominent semantic captions and large intuitive time passage accepted; not a blanket six-gate pass for other films, not final encoded listening, not publication authorization",
@@ -308,7 +308,7 @@
       "source": "dark-v18/source",
       "approval": {
         "status": "style_feedback_recorded",
-        "quote": "我觉得不错，你觉得这个风格适合和你现在这个归到一起么",
+        "quote": "I think this looks good. Do you think this style fits well grouped together with your current one?",
         "scope": "V18 portrait style feedback; not blanket approval for new stories or other ratios"
       },
       "review": {
@@ -392,7 +392,7 @@
       "approval": {
         "schema": "b10-user-acceptance/1",
         "status": "approved",
-        "quote": "可以的，替换吧",
+        "quote": "This works, replace it",
         "output_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
         "scope": "Dark landscape V4 visual sample replacement only; not full six-gate/listening or publication approval",
         "publication_authorized": false,

@@ -104,7 +104,7 @@ for path in ("SKILL.md", "references/style-catalog.md", "references/storyboard-t
              "references/omni-flash-prompt-contract.md"):
     assert "cozy-storytelling.md" in (SKILL / path).read_text(), "Missing style route: " + path
 assert "voice-continuity.md" in REF.read_text()
-assert "Cozy Storytelling / 治愈故事风" in REF.read_text()
+assert "Cozy Storytelling" in REF.read_text()
 assert len(list(SKILL.rglob("SKILL.md"))) == 1, "Unexpected nested skill entry"
 for asset in ("style-4-cozy-station", "style-4-cozy-cafe"):
     gif = ROOT / "assets/readme" / (asset + ".gif")

@@ -1,6 +1,6 @@
-# B9 · 白板图解风 · Whiteboard Animation
+# B9 · Whiteboard Animation
 
-Use for the user's selected B9 / 白板图解风 / Whiteboard Animation. This is one style with native 16:9 and 9:16 layouts, not two styles. Read this guide, [six-part acceptance](b9-live-sketch-acceptance.md) and the [approved reference index](../assets/b9/reference-index.json); inspect the exact V29 landscape and V30 portrait drawing processes before planning. Their accepted effect is the target for capable code agents such as Codex and Claude Code, not merely successful encoding. Genuine tool limitations must be stated; they do not establish sample equivalence or waive a required check.
+Use for the user's selected B9 / Whiteboard Animation. This is one style with native 16:9 and 9:16 layouts, not two styles. Read this guide, [six-part acceptance](b9-live-sketch-acceptance.md) and the [approved reference index](../assets/b9/reference-index.json); inspect the exact V29 landscape and V30 portrait drawing processes before planning. Their accepted effect is the target for capable code agents such as Codex and Claude Code, not merely successful encoding. Genuine tool limitations must be stated; they do not establish sample equivalence or waive a required check.
 
 The two current gallery films demonstrate mouse editing at normal speed. In [Bridging the Gap](../assets/b9/b9-bridge.mp4), follow the copied plank from paste to alignment. In [One Umbrella for Two](../assets/b9/b9-umbrella.mp4), follow the grouped umbrella through dragging and resizing.
 

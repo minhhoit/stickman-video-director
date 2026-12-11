@@ -380,23 +380,23 @@ def deliver(project, output, film=None, review=None):
         _write(temp / 'delivery-manifest.json', manifest)
         def link(path, label):
             return '<a href="' + quote(path, safe='/') + '">' + html.escape(label) + '</a>'
-        links = [link('project/' + filename.name, '工程 project.json'), link('project/', '工程文件夹'),
-                 link('project/b8/run.py', '本地运行入口'), link('delivery-manifest.json', '交付清单与 SHA256')]
+        links = [link('project/' + filename.name, 'Project project.json'), link('project/', 'Project folder'),
+                 link('project/b8/run.py', 'Local run entry'), link('delivery-manifest.json', 'Delivery manifest & SHA256')]
         if film:
-            links.insert(0, link('project/' + film, '影片 MP4'))
+            links.insert(0, link('project/' + film, 'Video MP4'))
         if review:
-            links.append(link('project/' + review, '审片报告'))
-        video = '<video controls preload="metadata" src="' + quote('project/' + film, safe='/') + '"></video>' if film else '<p>未指定影片；此交付不生成新影片。</p>'
-        title = html.escape(data.get('title') or 'B8 工程交付')
+            links.append(link('project/' + review, 'Review report'))
+        video = '<video controls preload="metadata" src="' + quote('project/' + film, safe='/') + '"></video>' if film else '<p>No video specified; this delivery does not generate a new video.</p>'
+        title = html.escape(data.get('title') or 'B8 Project Delivery')
         status = html.escape(json.dumps(review_state, ensure_ascii=False))
-        (temp / 'index.html').write_text('<!doctype html><html lang="zh"><meta charset="utf-8">'
+        (temp / 'index.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1"><title>' + title + '</title>'
             '<style>body{max-width:1000px;margin:40px auto;padding:0 24px;font:16px/1.7 system-ui;color:#35261c;background:#f7f0e4}'
             'a{color:#75501d}li{margin:9px 0}video{width:100%;max-height:70vh;background:#201b17}code{overflow-wrap:anywhere}</style>'
             '<h1>' + title + '</h1>' + video + '<ul>' + ''.join('<li>' + x + '</li>' for x in links) + '</ul>'
-            '<p>审阅记录：<code>' + status + '</code></p><p>复制与哈希验证不代表视觉、听审或用户验收完成。'
-            '工程可整体搬移；需要本机 Python、固定依赖与 FFmpeg。此过程没有联网或生成媒体。</p>'
-            '<p>运行：<code>python3 project/b8/run.py doctor</code>；'
+            '<p>Review status: <code>' + status + '</code></p><p>Copying and hash verification do not represent completion of visual, listening, or user acceptance. '
+            'The project is portable as a whole; requires local Python, pinned dependencies, and FFmpeg. This process made no network calls and generated no media.</p>'
+            '<p>Run: <code>python3 project/b8/run.py doctor</code>; '
             '<code>python3 project/b8/run.py validate project</code></p></html>', encoding='utf-8')
         if destination.exists() or destination.is_symlink():
             raise ValueError('Delivery folder appeared during copy; refusing overwrite')

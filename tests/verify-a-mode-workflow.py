@@ -113,8 +113,8 @@ a8_entry = next(line for line in entry.splitlines() if line.startswith('- **A8 �
 require(a8_entry, ('Start in text-to-video', 'last approved frame', 'Keep programmatic drawings out'),
         'A8 source generation')
 a8_guide = read('a8-production-guide.md')
-require(a8_guide, ('原始素材验收', '身体连接', '穿模与接触', '多人一致性', '画风一致性',
-                   '成片验收'), 'A8 acceptance')
+require(a8_guide, ('Source Footage Acceptance', 'Body Connections', 'Clipping & Contact', 'Multi-Character Consistency', 'Style Consistency',
+                   'Finished Cut Acceptance'), 'A8 acceptance')
 for filename in ('coastal-courier-style.jpg', 'mountain-workshop-style.jpg'):
     assert f'../assets/a8/{filename}' in a8_guide and (skill / 'assets/a8' / filename).is_file()
 if args.scope == 'published':
@@ -141,14 +141,14 @@ for name, digest in expected['files'].items():
 if args.scope == 'published':
     b_intro = [line for line in read('style-selection.md').splitlines()
                if line.startswith('- **B · Code Engine')]
-    assert len(b_intro) == 2, 'B must have both chat introductions'
+    assert len(b_intro) == 1, 'B must have its chat introduction'
     assert hashlib.sha256('\n'.join(b_intro).encode()).hexdigest() == expected['b_engine_intro_sha256'], 'B scope boundary changed: engine introduction'
     assert re.search(r'references/b8[-/.]', entry), 'Published B8 route is missing'
     assert 'references/b9-live-sketch.md' in entry, 'Published B9 route is missing'
     assert 'references/b10-installed-workflow.md' in entry, 'Published B10 route is missing'
 else:
     guide = read('getting-started.md')
-    welcome = guide.split('### 欢迎使用火柴人视频 Skill\n', 1)[1].split('### Adapt instead of replaying the README', 1)[0]
+    welcome = guide.split('### Welcome to the Stickman Video Skill\n', 1)[1].split('### Adapt instead of replaying the README', 1)[0]
     b_welcome = '#### B' + welcome.split('#### B', 1)[1]
     assert hashlib.sha256(b_welcome.encode()).hexdigest() == expected['b_welcome_sha256'], 'B scope boundary changed: welcome'
 if args.scope == 'a':

@@ -1,38 +1,38 @@
-# B10 暖色两片：最终音轨与实际接触同步复核
+# B10 Warm Pair: Final Audio Track and Actual Contact Sync Re-Check
 
-本次没有找到可客观确认、需要修复的音画错位、音效层丢失或数字剪波。建议保留暖色竖屏 warm-v7 与暖色横屏 landscape-warm-v1 的现有音轨，不移位、不重混。本记录不等同于“音效可听见／同步自然／听感已通过”：完整实听仍为 `not_checked`。
+No objectively confirmable audio-visual misalignment, dropped SFX layer, or digital clipping requiring repair was found. Recommend retaining the existing audio tracks for warm portrait `warm-v7` and warm landscape `landscape-warm-v1` with no time-shifting or remixing. This record is not equivalent to "SFX audible / sync natural / listening approved": full actual listening remains `not_checked`.
 
-## 实际来源与文件绑定
+## Actual Sources and File Bindings
 
-读取并核对现有 `audio-sources.json`、`audio-cues.json`、`timeline.json`、`make_audio.py`、已确认 music/effects/ambience 三分轨、premix、master 和两片最终 MP4 中的 AAC。没有调用重新合成、混音或完整响度量测；解码只在内存中分析，未写出新音频。
+Read and verified existing `audio-sources.json`, `audio-cues.json`, `timeline.json`, `make_audio.py`, confirmed music/effects/ambience stems, premix, master, and AAC tracks inside both final MP4s. No re-synthesis, remixing, or full loudness re-measurement was invoked; decoding was performed in memory only with no new audio written out.
 
-- 三分轨 SHA256 全部与原来源清单相符，均为 48 kHz、双声道、768000 个采样（16 s）。相加与现有 premix 的误差为 **−139.53 dBFS RMS**，属于 24-bit 写出量化量级。
-- 两片最终 AAC 解码后的 PCM **逐样本相同**。暖竖 SHA256：`b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507`；暖横 SHA256：`29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649`。
-- 起始刷屏、中段刷屏、触碗、手机接触、端碗及结尾六个局部窗口中，AAC 对现有 master 的相关峰均为 **0 个采样偏移／0 ms**；零偏移波形相关系数为 **0.99985–0.99999**。这排除了这些窗口的导出偏移或明显漂移，不能单独证明画面接触精确同步。
+- All three stem SHA256s match the original source manifest, all at 48 kHz stereo with 768,000 samples (16 s). Their sum matches the existing premix within **-139.53 dBFS RMS**, at 24-bit export quantization scale.
+- Decoded PCM from both final AAC tracks is **sample-for-sample identical**. Warm portrait SHA256: `b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507`; warm landscape SHA256: `29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649`.
+- Across six local windows—opening swipe, mid swipe, bowl touch, phone contact, bowl lift, and ending—correlation of AAC against the existing master peaked at **0 samples offset / 0 ms**; zero-lag waveform correlation ranged from **0.99985 to 0.99999**. This rules out export offset or noticeable drift in those windows, though it cannot independently prove exact visual contact sync.
 
-## 与实际编码帧对照
+## Comparison Against Actual Encoded Frames
 
-沿用当前相同 SHA 绑定的 [暖竖接触精查](historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-exact.jpg) 与 [暖横接触精查](historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-exact.jpg)，时间均为输入帧号 n/60。局部信号来自最终 AAC，与现有 effects 分轨匹配，不只来自预期 cue 名称。
+Reuses the current SHA-bound [Warm Portrait Contact Inspection](historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-exact.jpg) and [Warm Landscape Contact Inspection](historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-exact.jpg), with times given as input frame `n/60`. Local signals come from the final AAC matching the existing effects stem rather than merely expected cue names.
 
-| 事件 | 实际画面锚点 | 现有 FX 总线峰值 | 结论 |
-| --- | --- | --- | --- |
-| 触碗发现冷却 | n530–534，8.8333–8.9000 s 为靠近/接触动作 | 8.8711 s | 落在接触动作段，没有确证的大幅错位；简化手形仍不足以确定到单帧 |
-| 手机面朝下落桌 | n612=10.2000 s 已呈平放贴近桌面；n614–618=10.2333–10.3000 s 确认桌面落点；n630=10.5000 s 手退出 | 10.2418 s | 峰值比已平放的抽样帧约晚 42 ms，仍处同一摆放段；不能据此认定“听起来晚”，也不能写帧级同步通过 |
-| 双手抓碗 | n668–672，11.1333–11.2000 s 双手到达支撑位置 | 11.1810 s | 只取 11.18–11.32 s 分析，排除下一条端碗 cue 的污染；未发现缺层或粗错位 |
-| 碗离盘上举 | n682–684，11.3667–11.4000 s 为起始/支撑；n737=12.2833 s 已明显端起 | 11.3813 s | 信号靠近开始上举，未误放在最后停住时；起步位移微小，首个可见分离帧未精确测定 |
+| Event | Actual Visual Anchor | Existing FX Bus Peak | Verdict |
+|---|---|---|---|
+| Touch bowl, discover cold | n530–534, 8.8333–8.9000 s shows approach/contact motion | 8.8711 s | Falls within the contact motion segment with no confirmed major offset; simplified hand shape still precludes single-frame certainty |
+| Phone placed face-down on table | n612=10.2000 s already flat near tabletop; n614–618=10.2333–10.3000 s confirms table resting; n630=10.5000 s hand exits | 10.2418 s | Peak is ~42 ms after the sampled flat frame, still within the same placement segment; cannot conclude it "sounds late" nor mark frame-level sync passed |
+| Both hands grip bowl | n668–672, 11.1333–11.2000 s both hands reach support position | 11.1810 s | Analyzed 11.18–11.32 s only to exclude contamination from the next bowl-lift cue; no missing layer or coarse offset found |
+| Bowl lifts off plate | n682–684, 11.3667–11.4000 s marks lift onset/support; n737=12.2833 s clearly lifted | 11.3813 s | Signal sits near lift onset rather than mis-placed at the final hold; initial displacement is tiny so first visible separation frame was not precisely measured |
 
-四次滑屏事件窗口 0.50–0.94、4.10–4.62、5.85–6.43、7.60–8.20 s 的最终 AAC 均保留了与当前 FX 总线相符的波形（扣除局部拟合背景后的相关系数约 0.9989–0.9994）。因此没有支持“导出时把刷屏音效轨漏掉”的证据；具体摩擦声是否好听、足够突出仍不能凭波形盖章。
+Final AAC across all four swipe windows (`0.50–0.94`, `4.10–4.62`, `5.85–6.43`, `7.60–8.20 s`) retains waveforms matching the current FX bus (correlation ~`0.9989–0.9994` after subtracting locally fitted background). There is therefore no evidence that the swipe SFX track was dropped on export; whether the friction sound is pleasant or sufficiently prominent still cannot be certified from waveforms.
 
-## 能量、掩蔽与突刺：只陈述数字能支持的范围
+## Energy, Masking, and Transients: Stating Only What Numbers Support
 
-- 滑屏 FX 总线的全带宽 RMS 比音乐＋环境声低约 **3.8–7.2 dB**，但 **1–5 kHz 频带高约 5.1–10.1 dB**。不能只凭全带宽比值说它“被埋了”，也不能据高频比值就说用户一定听得清。该总线还包括刻意叠加的计时 tick 和编辑点缀，并非单个摩擦音的独立分轨。
-- 抓碗 11.18–11.32 s 的 FX/背景约 **−2.72 dB**；端碗早段 11.38–11.46 s 为 **＋7.37 dB**。若把整条 11.38–11.64 s 平均，11.48 s 的新音乐和弦会拉低 FX 比例；不能据此误报端碗漏音或被完全掩蔽。
-- 手机接触 10.24–10.32 s 的最终局部采样峰值约 **−3.99 dBFS**，触碗约 **−20.91 dBFS**，属于明显的动态对比。源音频契约正是要求手机落桌成为前景转折；已检查关键接触窗口没有绝对幅度 ≥0.999 的采样。未发现数字剪波证据，亦未证明这一下主观上不突兀；“是否太响／刺耳”仍需实听。
+- Full-band RMS of the swipe FX bus is roughly **3.8–7.2 dB** below music+ambience, yet **5.1–10.1 dB** higher in the **1–5 kHz band**. One cannot declare it "buried" from the full-band ratio alone, nor conclude the user will definitely hear it from the high-frequency ratio. This bus also contains deliberate timing ticks and edit accents rather than being an isolated friction stem.
+- FX-to-background ratio is about **-2.72 dB** for bowl grip (11.18–11.32 s) and **+7.37 dB** for early bowl lift (11.38–11.46 s). Averaging the entire 11.38–11.64 s span pulls the FX ratio down due to a new music chord at 11.48 s; this should not be misreported as dropped bowl-lift audio or complete masking.
+- Final local sample peak is roughly **-3.99 dBFS** for phone contact (10.24–10.32 s) and **-20.91 dBFS** for bowl touch, showing clear dynamic contrast. The source audio contract explicitly requires the phone-on-table impact to serve as the foreground turning point; inspected key contact windows had no samples with absolute magnitude ≥ 0.999. No digital clipping evidence was found, nor is it proven that this hit is subjectively un-startling; "whether it is too loud or harsh" still requires listening.
 
-上述比值采用现有 pre-master 分轨，AAC 中波形匹配用于确认相关音效层在最终文件保留。局部缩放拟合与相关性不能替代盲听，也不能将 FX 总线中的每个单独层完全分离。本次不新造统一可听阈值或同步容差。
+These ratios use existing pre-master stems, with AAC waveform matching confirming the relevant SFX layers are retained in the final files. Local scaled fitting and correlation cannot substitute for blind listening, nor completely separate each individual layer inside the FX bus. No uniform audibility threshold or sync tolerance is invented here.
 
-## 修复结论与下一步
+## Repair Conclusion and Next Step
 
-**可确认需修缺陷：无。** 不为凑验收项创造缺陷，不根据预期 cue 写 `audible` 或 `passed`。现有配乐、环境声及关键音效层的文件链和最终编码时序有支持证据，足以维持原片；是否悦耳、接触是否自然、手机一下是否显得突刺，须结合两片最终成片的完整正常速度听看再判断。
+**Confirmed defects requiring repair: None.** Do not invent defects to fill acceptance items, and do not mark `audible` or `passed` based on expected cues. Existing evidence for the file chain and final encoded timing of the score, ambience, and key SFX layers is sufficient to keep the original deliverables; whether the audio is pleasant, contact feels natural, or the phone impact feels jarring must be judged together with full normal-speed viewing and listening on both final clips.
 
-完整数据、局部窗口、哈希、方法与限制见 [warm-sync-audit.json](historical-project/work/b10-final-review-20261115/followup/warm-sync-audit.json)。本次只新增本地审查记录，未修改原片、音轨、Skill 或待发布包。
+Complete data, local windows, hashes, methods, and limitations are in [warm-sync-audit.json](historical-project/work/b10-final-review-20261115/followup/warm-sync-audit.json). Only local review records were added; no deliverables, audio tracks, Skills, or pending release packages were modified.

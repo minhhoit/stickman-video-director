@@ -1,4 +1,4 @@
-# B7 · 像素剧场风 / Pixel Theater
+# B7 · Pixel Theater
 
 Style module inside `directing-stickman-videos`, using a verified project-local code production workflow. It is not a separate Skill or a supported `project.json` style in the shared CLI. The package's reference approval and actual GitHub publication are separate states. Follow [Autopilot](autopilot.md), the [common production gates](autopilot-production-qa.md) and [story-led sound system](autopilot-sound-system.md). User choices override defaults; do not restyle accepted work silently.
 

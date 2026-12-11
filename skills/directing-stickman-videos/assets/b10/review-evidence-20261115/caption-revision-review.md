@@ -1,20 +1,20 @@
-# 深色竖屏两行字幕修订：编码局部复核
+# Dark Portrait Two-Line Caption Revision: Local Encoded Re-Check
 
-本次只检查新片实际编码帧与拼接附近连续帧，不代表全片1×视觉/音轨听审通过。
+This check inspects only actual encoded frames and consecutive frames around the join in the new clip; it does not represent a full 1× visual or audio listening pass.
 
-SHA256：`8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4`。
+SHA256: `8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4`.
 
-- 13.70s HUD 正在退出，13.90s 已清空；没有残留旧三行字幕。
-- 14.20、14.50、15.50、15.9833s 均为两行：`A better tomorrow begins` / `with one small choice tonight.`；语义完整、金色重点保留，字幕在天空，不遮人物。
-- 第747–753帧（12.45–12.55s）逐帧观察，人物/手机接触、墙面与镜头边缘连续，未见拼接处突跳；正常速度流畅感仍未据此盖章。
-- 最后一帧文字完整、场景可见，没有黑尾。
+- At 13.70 s the HUD is exiting, and at 13.90 s it is cleared; no residual old three-line caption remains.
+- At 14.20, 14.50, 15.50, and 15.9833 s, all frames show two lines: `A better tomorrow begins` / `with one small choice tonight.`; semantics are intact, gold emphasis is preserved, and the caption sits in the sky without covering the character.
+- Frame-by-frame inspection of frames 747–753 (12.45–12.55 s) shows continuous character/phone contact, wall edges, and framing with no sudden jump at the join; normal-speed smoothness is still not certified from this alone.
+- The final frame retains complete text and visible scene, with no black tail.
 
-编码画面白/金色字形内缘量测（不含柔光/阴影；字母下伸部归入同行）：
-- 14.2000s：2 行；各行左右边距 175/174px、103/122px。
-- 14.5000s：2 行；各行左右边距 175/174px、103/122px。
-- 15.5000s：2 行；各行左右边距 175/174px、103/122px。
-- 15.9833s：2 行；各行左右边距 175/174px、103/122px。
+Encoded white/gold glyph interior edge measurements (excluding bloom/shadow; descenders grouped into the same line):
+- 14.2000 s: 2 lines; left/right margins per line 175/174 px, 103/122 px.
+- 14.5000 s: 2 lines; left/right margins per line 175/174 px, 103/122 px.
+- 15.5000 s: 2 lines; left/right margins per line 175/174 px, 103/122 px.
+- 15.9833 s: 2 lines; left/right margins per line 175/174 px, 103/122 px.
 
-[结尾全幅拼板](historical-project/work/b10-final-review-20261115/dark/revision/ending-board.jpg) · [字幕细节拼板](historical-project/work/b10-final-review-20261115/dark/revision/caption-board.jpg) · [拼接连续帧](historical-project/work/b10-final-review-20261115/dark/revision/join-board.jpg)
+[Ending Full-Frame Board](historical-project/work/b10-final-review-20261115/dark/revision/ending-board.jpg) · [Caption Detail Board](historical-project/work/b10-final-review-20261115/dark/revision/caption-board.jpg) · [Join Consecutive Frames](historical-project/work/b10-final-review-20261115/dark/revision/join-board.jpg)
 
-详细记录见 [review.json](historical-project/work/b10-final-review-20261115/dark/revision/review.json)。此项只确认局部字幕硬伤在所审编码帧中修正，未把其余六项缺证据自动升级为 pass。
+Detailed records are in [review.json](historical-project/work/b10-final-review-20261115/dark/revision/review.json). This check only confirms that the local caption defect was fixed in the examined encoded frames and does not automatically upgrade the other six evidence-lacking items to `pass`.

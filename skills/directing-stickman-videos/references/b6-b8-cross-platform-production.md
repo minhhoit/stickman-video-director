@@ -17,16 +17,16 @@ When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a 
 
 ---
 
-## 2. B6 · `@RicksClips3000` Multi-Plane Accordion Camera (`镜头推拉感`) Contract
+## 2. B6 · `@RicksClips3000` Multi-Plane Accordion Camera (Push-Pull Feel) Contract
 
 Why static single-plane plates fail B6: cutting every 2 seconds to a locked `1.00 -> 1.03x` medium shot feels flat and lifeless. Real `@RicksClips3000` films (`max_zoom_per_s ≈ 0.80/s`) build **2–4 persistent `2K` 2D hand-inked matte gouache stages** and drive a **hyperbolic 3D Z-plane virtual camera (`StageCamera25D`)** *inside* each stage:
 
 1. **Hyperbolic Multi-Plane Depth (`Z_BG = 1850`, `Z_EXTRA = 1420`, `Z_ACTOR = 1000`, `Z_TABLE = 835`, `Z_FG = 450`)**:
    - Parameterize camera depth via `cam_z = Z_ACTOR * (1 - 1 / actor_zoom)` so pushing `actor_zoom` from `1.00x -> 2.20x` scales the `2K` background by `1.42x`, the puppets by `2.20x`, and foreground tables/lamps by `3.3x+` with true spatial parallax.
-2. **Intra-Scene Accordion Camera Grammar (`推-拉-甩` + `swish` Foley)**:
+2. **Intra-Scene Accordion Camera Grammar (Push-Pull-Whip + `swish` Foley)**:
    - **Wide Establish (`0.96x–1.06x`)**: Puppets occupy `30%–38%` of frame height on an open sidewalk/parquet floor with independent miniature background passersby.
-   - **Whip Push-In (`推`, `0.36s–0.58s` `easeOutBack` / `easeInOutCubic` to `1.95x–2.26x`)**: Rocket directly onto a dripping canvas corner, shocked `O`-mouth reaction, or **onto a prop on the foreground table (`wax seal`, `gold coin stacks`) INSIDE the same room** — keeping the puppets' chins and `#2B1D19` stick-arms in frame (**never** cut away to detached photorealistic macro B-roll!).
-   - **Accordion Pull-Back & Whip-Pan (`拉` / `甩`, `0.45s–1.40s`)**: Whip-pan across the table to the partner's reaction (`1.74x`) with `180°` shutter motion blend + subtle `swish` Foley (`gain 0.14–0.16`), or execute a dramatic `1.40s` continuous pull-back (`2.10x -> 1.00x`) from a close-up sign (`POLICE`) out to the full street.
+   - **Whip Push-In (Push, `0.36s–0.58s` `easeOutBack` / `easeInOutCubic` to `1.95x–2.26x`)**: Rocket directly onto a dripping canvas corner, shocked `O`-mouth reaction, or **onto a prop on the foreground table (`wax seal`, `gold coin stacks`) INSIDE the same room** — keeping the puppets' chins and `#2B1D19` stick-arms in frame (**never** cut away to detached photorealistic macro B-roll!).
+   - **Accordion Pull-Back & Whip-Pan (Pull / Whip, `0.45s–1.40s`)**: Whip-pan across the table to the partner's reaction (`1.74x`) with `180°` shutter motion blend + subtle `swish` Foley (`gain 0.14–0.16`), or execute a dramatic `1.40s` continuous pull-back (`2.10x -> 1.00x`) from a close-up sign (`POLICE`) out to the full street.
 3. **Chin-Pivot Rotation Lock & Head-on-Top Layer Order (CRITICAL)**:
    - Use `paste_anchored_sprite(..., anchor_xy=(0.5, 0.96))` which rotates the `(0.5 - ax, 0.5 - ay)` offset vector whenever `angle_deg != 0` — never center-paste rotated heads (which drops heads `90px` onto chests!).
    - **Always composite the neckless meme head AFTER both Sample-1 `#2B1D19` stick-arms** (`legs -> back_arm -> coat_torso -> front_arm -> head`) so gesturing arms never draw black lines across white faces or mustaches.
@@ -38,7 +38,7 @@ Why static single-plane plates fail B6: cutting every 2 seconds to a locked `1.0
 
 *(Bundled references: `assets/b8/olympian-pantheon-v1/` [`zeus-palace-sheet.jpg`, `zeus-action-sheet.jpg`, `poseidon-palace-sheet.jpg`, `poseidon-states-sheet.jpg`, `hades-palace-sheet.jpg`, `hades-turnaround-3view.jpg`, `athena-palace-sheet.jpg`, `prometheus-turnaround-3view.jpg`, `olympian-pantheon-board.jpg`] for Olympian stickman pantheon; `assets/b8/approved-midas-r3-v1/` for Midas R3.)*
 
-1. **Mandatory Character Library Stickman Purity & Reference Isolation Gate (`先审人物素材库，严禁非火柴人混入`)**:
+1. **Mandatory Character Library Stickman Purity & Reference Isolation Gate (Audit Character Asset Library First, Strictly No Non-Stickman Contamination)**:
    - **NEVER** pass external structure-benchmark screenshots (whose characters wear cloth sleeves or have flesh/cartoon arms) into `--reference` when generating ANY B8 character, villager/extra, OTS rear figure, close-up, or macro hand! External videos inform **shot/editing structure ONLY**; character & hand `--reference` inputs MUST come **100% exclusively** from `assets/b8/olympian-pantheon-v1/` (`zeus-palace-sheet.jpg`, `zeus-action-sheet.jpg`, `poseidon-states-sheet.jpg`, `hades-turnaround-3view.jpg`, `athena-palace-sheet.jpg`) or `assets/b8/approved-midas-r3-v1/`.
    - **Before rendering frame 0**, assemble ALL generated cast assets (`protagonist, villagers/extras, OTS backs, waist-up close-ups, and macro prop-hands`) onto a single **Cast Library Audit Board** next to `athena-palace-sheet.jpg` & `hades-turnaround-3view.jpg`, and reject/regenerate any asset that violates ANY of these 5 rules:
      1. **Mature Subtly Longer/Oval Pale-White (`#FFFFFF`) Face (`Athena / Hades` geometry)**: Decisive lower jaw contour with clean angular grey-taupe cel shadow plane on one side — **NEVER a wide inflated round baby/doll pancake ball**! Small horizontal solid black oval/almond eyes with calm focused lids, clear dark eyebrows, no rendered nose, short closed neutral/grim ink mouth (**no comic `[===]` teeth grids, no cute anime `O`-mouths**; Zeus keeps 1 tiny white pinpoint dot inside his dark oval eyes).

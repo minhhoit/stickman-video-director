@@ -1,9 +1,9 @@
 {
   "id": "b5-jensen-v13-local-20261110",
   "status": "user_approved_published_reference",
-  "approval": "先把这版正式纳入本地 B5 的基准素材和验收规则，只本地更新，不发布。",
+  "approval": "Formally include this version into the local B5 baseline assets and acceptance rules first—local update only, do not publish yet.",
   "publication_authorized": true,
-  "publication_approval": "可以先发布吧 — 2026-11-10; B5 quality update only",
+  "publication_approval": "We can publish this first — 2026-11-10; B5 quality update only",
   "public_rights_cleared": false,
   "rights_review_scope": "Finished editorial composite and original code only; no blanket third-party identity, raw audio or provider-rights certification. See README and parent CREDITS.",
   "scope": "Additional published long-form reference; preserve original Spider-Man baseline",

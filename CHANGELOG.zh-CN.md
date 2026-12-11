@@ -1,215 +1,219 @@
-# 更新记录
+# Changelog
 
-[🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
+[🇺🇸 English](CHANGELOG.md) · [**🇨🇳 Simplified Chinese**](CHANGELOG.zh-CN.md)
 
-## 2026-12-06 — B1–B9 跨平台参考锁、西班牙语 README 与 Windows B8 路径修复
+> This is the English translation of [`CHANGELOG.zh-CN.md`](CHANGELOG.zh-CN.md). If the two differ, the Chinese version is authoritative.
+>
+> Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
-- 为 `B1–B9` 各画风文档补齐内置 `--reference` 强制参考锚点，新增跨平台 B6/B8 运镜呈现引擎、奥林匹斯众神火柴人设定包及按需触发的 SJolt 生图适配器（`scripts/sjolt-image.mjs`）。
-- 合入西班牙语 `README.es.md`（由 `@saucedoa633-create` 贡献）与西班牙语旁白指南 `skills/directing-stickman-videos/references/voice-continuity-es.md`，10 份 README 语言导航与目录检查同步覆盖西班牙语。
-- 修复 Windows 环境下 `b8_portable.py` 与 `b6_production.py` 的反斜杠路径兼容问题（`#189`，由 `@dhkhanh84` 报告）。
+## 2026-12-06 — Cross-platform B1–B9 reference locks, Spanish README & Windows B8 fix
 
-## 2026-12-03 — B9 展示样片（v2026.12.03）
+- Added explicit bundled `--reference` locks across `B1–B9` style guides, cross-platform B6/B8 YouTube engines, the Olympian Stickman Pantheon sheets, and optional on-demand SJolt image routing (`scripts/sjolt-image.mjs`).
+- Added `README.es.md` (Spanish README, contributed by `@saucedoa633-create`) and `skills/directing-stickman-videos/references/voice-continuity-es.md`, expanding language navigation and catalog checks across all 10 READMEs.
+- Fixed Windows backslash path normalization in `b8_portable.py` and `b6_production.py` (`#189`, reported by `@dhkhanh84`).
 
-- B9 展示区换为《补上半座桥》和《一把伞，两个人》。两支样片各 20 秒，可点击动图在线播放，也可随技能包下载。
+## 2026-12-03 — B9 showcase films (v2026.12.03)
 
-## 2026-12-02 — B9 白板图解风 (v2026.12.02)
+- The B9 gallery now plays two 20-second films, *Bridging the Gap* and *One Umbrella for Two*. Both are included in the Skill download.
 
-- 新增 B9 制作指南、笔画时序检查和三条已验收样片。README 展示横版《虚假充电》和《人生撤回按钮》，安装包另含《虚假充电》竖版。
+## 2026-12-02 — B9 Whiteboard Animation (v2026.12.02)
 
-## 2026-11-27 — A5 与 A6 制作指引（v2026.11.27.2）
+- Added the B9 production guide, stroke schedule checks, and three approved reference films. The README gallery features the two landscape films, *The Fake Recharge* and *The Ctrl+Z Button*.
 
-- A5 沿用第一支定稿样片的人物画法，按不同朝代调整服饰、道具和场景。
-- A6 用样片参考画风。需要首帧时，按当前脚本制作新的首帧，再据此生成镜头。
-- 聊天中的画风选择支持识别 B5 旧名 Character Explainer 和 B6 旧名 Dynamic Meme Animation。
-- 更新流程与 README 的检查规则，使其与当前公开说明和样片展厅一致。
+## 2026-11-27 — A5 and A6 guidance (v2026.11.27.2)
 
-## 2026-11-22 — 安装修复（v2026.11.22）
+- A5 uses the approved first sample's character design and adapts clothing, props, and settings to each period.
+- A6 uses the showcase as a style reference. Build a new opening frame from the script when needed, then generate the shot from that frame.
+- The chat style picker recognizes the former B5 name Character Explainer and the former B6 name Dynamic Meme Animation.
+- Updated workflow and README checks to match the current public documentation and gallery.
 
-- 代码引擎在首次运行环境诊断时会报告缺少的 `sharp` 与 `canvas` 依赖。
-- 将开发测试样例和音频来源网页存档移出 Skill 安装目录，离线音频库继续随附逐项许可记录和署名。
+## 2026-11-22 — Installation fixes (v2026.11.22)
 
-## 2026-11-21 — A8 吉卜力画风（v2026.11.21）
+- Code Engine diagnostics report missing `sharp` and `canvas` dependencies on a fresh checkout.
+- Moved developer test fixtures and original audio source-page captures out of the Skill install directory. The installed audio library still includes license records and credits for offline use.
 
-- 模型引擎新增 A8，提供制作指引、独立提示词和来自已确认 Flow 片段的参考帧。
-- 补齐新场景文生视频、连贯镜头续接及人物身体完整性、动作和画风一致性检查。
-- 按确认顺序展示两支样片，样片 1 为「山地工坊」，样片 2 为「海边信使」。同步 8 种语言的 9 份 README，公开画风增至 15 种。
+## 2026-11-21 — A8 Studio Ghibli Style (v2026.11.21)
 
-## 2026-11-18 — 代码引擎渲染性能（v2026.11.18）
+- Added A8 to the Model Engine, with production guidance, standalone prompts, and reference frames from the approved Flow clips.
+- Documented text-to-video for new scenes, frame handoffs for continuous shots, and checks for character integrity, motion, and visual consistency.
+- Published two showcase clips in the approved order: Mountain Workshop first, Coastal Courier second. Updated nine README files across eight languages, bringing the public gallery to 15 styles.
 
-- B1–B4 只加载当前镜头需要的画面素材，生成的音效分块写入，降低峰值内存。
-- B1–B7 对大型媒体文件分块计算指纹；B4、B5 在较轻的检查足够时不再保留或读取整张图片；B6 的 Python 工具以流式方式完成额外的媒体检查。
-- 针对性基准测试显示峰值内存降低，测试的输出画面和音频与旧实现一致；整体渲染时间仍取决于项目和工具。
-- 覆盖已公开的 B1–B7，现有画风预设与样片保持不变。
+## 2026-11-18 — Code Engine rendering performance (v2026.11.18)
 
-## 2026-11-17 — 模型引擎流程统一与 B7 像素剧场风（v2026.11.17）
+- B1–B4 load artwork only for the active shot and write generated sound effects in chunks, reducing peak memory.
+- B1–B7 hash large media files in chunks. B4 and B5 avoid retaining or reading full images where lighter checks suffice, and B6's Python tools stream additional media checks.
+- Targeted benchmarks showed lower peak memory, and tested output frames and audio matched the previous implementation. Overall render time still depends on the project and tools.
+- Covers the public B1–B7 styles; existing style presets and samples are unchanged.
 
-- 统一 A1–A7 的制作流程：确认分镜 → 独立提示词 → 可选低分辨率试生成 → 确认最终分辨率与积分预算 → 连续制作。
-- 支持灵活的生成时长和独立的剪辑镜头；旁白、音乐和音效使用各自独立的时间线，并检查动作与镜头的衔接。
-- 发布 B7「像素剧场风」：已确认样片、竖屏布局与短字幕指引、配套代码工具和验收标准。
-- 覆盖 8 种语言的 9 份 README 同步展示 B7，公开画风增至 14 种。发布时补充了音乐署名。同日修复 README 的样片展示图，移除 README 中的音乐署名展示行，并突出样片 2 的配音与打字机结尾。
-- B8–B10 不在本次发布范围；已确认的画风和样片保持不变。
+## 2026-11-17 — Unified Model Engine workflow and B7 Pixel Theater (v2026.11.17)
 
-## 2026-11-16 — README 改版：模型引擎与代码引擎（v2026.11.16.1、v2026.11.16.2）
+- Unified A1–A7 production: approve the storyboard → standalone prompts → optional low-resolution trial → confirm final resolution and credit budget → continuous production.
+- Flexible generation lengths and separate editing shots; narration, music and sound effects each have their own timeline, with action and camera continuity checks.
+- Released B7 "Pixel Theater": approved examples, portrait layout and short-caption guidance, packaged code helpers and acceptance gates.
+- All nine README files, covering eight languages, were updated for B7, bringing the public styles to **14**. The release added music attribution. Later that day, the README showcase images were fixed, the music-credit line was removed from the READMEs, and sample 2’s voiceover and typewriter ending were highlighted.
+- B8–B10 are not included; existing approved styles and samples are preserved.
 
-- README 中两种模式改名为 **A · 模型引擎（Model Engine）** 和 **B · 代码引擎（Code Engine）**，新增对比表，说明用法、产出和成本。
-- 新增三步上手指南，并说明 A 的统一流程：确认分镜、获得独立提示词、可选浏览器试生成，再确认分辨率和积分预算后正式制作。
-- 更新工具建议、画风介绍、FAQ 与社区文案；移除画风数量徽章，公开文案使用实际已发布的数量。
-- v2026.11.16.1 将 A3 第一个样片及动态预览替换为 10 月 12 日确认的版本，并新增 B6 灵感来源署名 [@RicksClips3000](https://www.youtube.com/@RicksClips3000)。
-- 各语言 README 同步更新。v2026.11.16.2 后续更新 README 文案和文档检查脚本。两版的 Skill 制作规则均保持不变。
+## 2026-11-16 — README refresh: Model Engine and Code Engine (v2026.11.16.1, v2026.11.16.2)
 
-## 2026-11-15 — A7 橡皮管动画风与 A/B 样片分列（v2026.11.15.1）
+- Renamed the README modes to **A · Model Engine** and **B · Code Engine**, with a comparison table explaining usage, outputs and cost.
+- Added a three-step getting-started guide and explained A's unified workflow: approve the storyboard, receive standalone prompts, optionally test through a browser, then confirm resolution and credit budget before full production.
+- Refreshed tool guidance, style introductions, FAQ and community copy; removed the style-count badge in favor of the released count in public copy.
+- In v2026.11.16.1, replaced A3's first showcase and animated preview with the approved October 12 sample, and added B6's inspiration credit for [@RicksClips3000](https://www.youtube.com/@RicksClips3000).
+- Synchronized the README updates across languages. The v2026.11.16.2 follow-up updated README copy and documentation checks. Skill production rules stayed unchanged in both versions.
 
-- 新增 A7「橡皮管动画风 · Rubber Hose Animation」导演模式：锁定细线条火柴人、两撮弯发、复古二维绘景与固定提示词，配套参考静帧和制作、验收标准。
-- 保留已确认的两支横屏样片；样片 2 从原文件第 2 秒开始。歌词仅属于该样片的展示，不成为 A7 默认要求。
-- 记录厨房参考素材直出视频的已确认流程和邮局、海边两条新场景复测；明确素材参考与首帧的区别，生成费用和模型选择继续遵循导演模式授权流程。
-- 覆盖 8 种语言的 9 份 README 同步展示 A7 介绍与样片，顶部按左侧 A1–A7、右侧 B1–B6 排列，最后右格留空；总数更新为 13 种，其他已发布画风与正文保持原样。
-- B7–B10 继续保留在本地待发布，不包含在本次发布内容中。
+## 2026-11-15 — A7 Rubber Hose Animation and separate A/B showcases (v2026.11.15.1)
 
-## 2026-11-14 — B 模式音效库、B5/B6 默认流程与多项修复（v2026.11.14 – v2026.11.14.7）
+- Added A7 "Rubber Hose Animation" to Director mode. It locks a thin-line stickman with two curled hair tufts, retro 2D painted scenery and fixed prompts, and ships with reference stills plus production and acceptance standards.
+- Kept the two approved landscape showcase clips; showcase 2 now starts at second 2 of the original file. Its lyrics belong to that showcase only and are not a default A7 requirement.
+- Documented the approved workflow of generating video directly from the kitchen reference material, plus re-tests in two new scenes (a post office and a seaside pier). Clarified the difference between a material reference and a first frame. Generation costs and model choice still follow Director mode's authorization flow.
+- All nine README files, covering eight languages, now introduce A7 with its showcase. The top gallery lists A1–A7 on the left and B1–B6 on the right, leaving the last right-hand cell empty, and the style count is now 13. Other published styles and body text are unchanged.
+- B7–B10 remain unpublished locally and are not part of this release.
 
-- 内置 B 模式音效库：774 个音效/转场、31 首完整背景音乐和 85 段短音乐提示音。可按画风和剧情动作离线搜索、试听和导出，每项附来源、许可证明和必要署名。
-- B1–B6 默认包含符合样片风格的字幕、有意义的音效和合适的背景音乐，自动查找音频、核实授权、混音并准备署名；缺少或未混音的部分不能通过完整验收。用户明确省略的内容和剧情需要的留白会被保留。
-- B5 默认使用已确认的 Mei 图形接力流程：每个新项目自动复制已确认的画稿、完整姿势、整只卡通动物状态和动作衔接工具；普通预览只需审看一次实际候选片，严格验收改为可选或最终验收时使用。
-- B6 新增角色预检、可复用的动作/镜头工具和低分辨率 30fps 草稿；本地测试中草稿渲染约快 3.5 倍。最终渲染和全部验收仍然必须完成。
-- 修复：B4/B6 防止把内置参考图或历史测试表演当作新故事交付；修复 B6 的 Windows 资源路径；修正 B1–B6 安装后的制作流程与横竖屏路由；在不降低验收标准的前提下减少审批摩擦。
-- 已确认样片和各画风标准保持不变；B7–B9 当时未发布。
+## 2026-11-14 — B-mode sound library, B5/B6 defaults and fixes (v2026.11.14 – v2026.11.14.7)
 
-## 2026-11-13 — 维护更新：跨平台校验与 B6 工程修复（v2026.11.13.5）
+- Bundled a B-mode sound library: 774 sound effects/transitions, 31 full background music tracks and 85 short musical stingers. Search, audition and export offline by style and story action, with item-specific source, license evidence and required credits.
+- B1–B6 now include style-appropriate captions, meaningful sound effects and suitable background music by default, automatically sourcing audio, verifying rights, mixing and preparing attribution. Missing or unmixed components block complete acceptance; explicit user omissions and story-motivated silence are preserved.
+- B5 defaults to the approved Mei graphic relay workflow: each new project copies the approved artwork, complete poses, whole cartoon-animal states and motion-handoff kit. Ordinary previews need one review of the actual candidate; strict acceptance is opt-in or used for final acceptance.
+- B6 added character preflight, reusable action/camera helpers and lower-resolution 30fps drafts; drafts rendered about 3.5× faster in a local benchmark. Final rendering and all acceptance checks are still required.
+- Fixes: B4/B6 guard against delivering bundled reference art or historical test performances as new stories; B6 Windows resource paths; B1–B6 installed production workflow and native-format routing; less approval friction without weaker review gates.
+- Approved samples and style standards are unchanged; B7–B9 were not yet published.
 
-- 恢复 A 的原有规则校验，统一 9 份 README 中的待更新与 Stars 文案。
-- 补全 B4 主流程的画面审核参数及命令示例；修复 B5 的 Windows 路径比较。
-- B6 导出工程附带备用字体的 OFL 许可；B6 源码校验覆盖字幕与动态审核入口。
-- 样片、画风、配音和字幕效果保持原样。
+## 2026-11-13 — Maintenance: cross-platform checks and B6 project fixes (v2026.11.13.5)
 
-## 2026-11-13 — B6 动感 Meme 风正式发布（v2026.11.13.4）
+- Restored the original A rule checks and aligned the "coming soon" and Stars wording across all nine READMEs.
+- Completed B4's picture-review parameters and command examples; fixed B5's Windows path comparison.
+- B6 exported projects now include the OFL license for the fallback font, and B6 source verification covers the caption and motion-review entry points.
+- Samples, styles, voices and caption effects are unchanged.
 
-- B6 成为可安装的完整制作流程：包含可编辑工程，以及用于新故事的角色、场景、字幕和审核工具；附完整的香港 V90 工程作为参考。
-- 竖屏（9:16）效果最佳。竖屏埃菲尔铁塔样片 1 是主要验收标准，共 35 项独立检查；横屏和竖屏需要分别设计。
-- 角色绑定更稳定：连续墨线手臂、袖口连接和头颈衔接。
-- 字幕默认使用用户确认的 Archivo Black，保留原有字号、位置、描边和分句切换。
-- 覆盖 8 种语言的 9 份 README 新增 B6 动态展示卡片、两个样片和竖屏建议。本次只发布 B6，不包含 B7/B8。
+## 2026-11-13 — B6 Dynamic Meme Animation released (v2026.11.13.4)
 
-## 2026-11-13 — B3/B4 动画与验收加固（v2026.11.13.3）
+- B6 is now a complete installable production workflow, with an editable project and character, scene, caption and review tools for new stories; the complete Hong Kong V90 project is included as a reference.
+- Portrait (9:16) works best. The portrait Eiffel Tower Sample 1 is the primary acceptance standard, with 35 independent checks; landscape and portrait need separately authored plans.
+- Stronger character binding: continuous-ink arms, sleeve attachment and head/neck continuity.
+- Captions default to the user-approved Archivo Black font, keeping the established size, placement, outline and phrase switching.
+- All nine READMEs add the B6 animated gallery card, two examples and portrait guidance. Only B6 is released; B7/B8 are not included.
 
-- B3 的线条、箭头与下划线须登记用途和对象绑定，核对目标、方向、跟随关系及实际可见区间；动画必须服务当前叙事，CRT、装饰闪动与无效路径参数不计为有效动作。
-- B4 在逐镜规划阶段主动安排与故事相关的局部动画，文字动效和画面动画分别验收，适用于中文及其他语言。单个完整镜头和跨镜头未变化的主体画面状态均不得超过 3 秒，裁切、字幕替换和装饰变化不能重置计时。
-- 样片与完整成片须绑定实际导出的 MP4、当前计划及素材指纹，由独立审片者逐项记录结果；缺少证据时保留待审状态，不能凭技术检查通过宣称效果达标。
-- 补充语义动作、画面动画与验收绕过的回归检查。源码 352 项测试、已安装版本 68 项针对性测试通过；这些结果验证规则与实现，不代表新成片已获视觉认可。
-- 本次不新增媒体素材、不调整 README 展示，也不包含 B6–B8 开发内容。
+## 2026-11-13 — B3/B4 animation and acceptance hardening (v2026.11.13.3)
 
-## 2026-11-13 — B1–B3 原生竖屏样片与验收
+- B3 lines, arrows and underlines must declare their purpose and the object they are bound to, and the target, direction, follow relationship and actual visible interval are checked. Animation must serve the current story; CRT effects, decorative flicker and ineffective path parameters do not count as meaningful action.
+- B4 now plans story-related local animation proactively during shot-by-shot planning, and text effects and picture animation are accepted separately, in Chinese and other languages. No complete shot, and no unchanged principal picture state across shots, may last longer than 3 seconds; crops, subtitle changes and decorative changes do not reset the timer.
+- Samples and full films must be bound to the actually exported MP4, the current plan and asset fingerprints, with an independent reviewer recording each result. When evidence is missing, the status stays pending; passing technical checks cannot be claimed as meeting the visual standard.
+- Added regression checks for semantic action, picture animation and acceptance bypasses. 352 source tests and 68 targeted tests on the installed version pass; these results verify the rules and implementation, not visual approval of new films.
+- This release adds no media assets, does not change the README showcase, and includes no B6–B8 development work.
 
-- 将用户确认的三段 10 秒竖屏视频收录为 Skill 内部正式效果参考，保留原文件和来源指纹；README 展示保持原样。
-- B1 保留纤细手绘、纸面和手写文字，明确按语义依次展开及局部微动画；B2 延续彩色手绘，B3 延续黑底白线与电视质感，不因改为竖屏而更换画风。
-- 竖屏项目加入逐镜原生构图、可读字幕、主体动作可见性和安全区检查；参考验收实际绑定竖屏定稿，并要求完整成片在手机观看尺寸下以原速复核。
-- 技术诊断、独立审片与用户确认分别记录。三段样片的认可不等于未来成片自动合格；工具确有能力限制时明确说明未达项。
+## 2026-11-13 — B1–B3 native portrait samples and acceptance
 
-## 2026-11-13 — B4 竖屏开场与手机尺寸验收（v2026.11.13.1）
+- Added three user-approved 10-second portrait videos to the Skill as official internal quality references, keeping the original files and source fingerprints. The README showcase is unchanged.
+- B1 keeps its thin hand-drawn lines, paper texture and handwritten text, with explicit semantic step-by-step reveals and local micro-animation. B2 keeps its colorful hand-drawn look, and B3 keeps white lines on black with a TV texture. Switching to portrait does not change the style.
+- Portrait projects add per-shot native composition, readable captions, visibility of the main action and safe-area checks. Reference acceptance is bound to the final portrait cut, and full films must be re-reviewed at original speed at phone viewing size.
+- Technical diagnostics, independent review and user confirmation are recorded separately. Approval of the three samples does not make future films pass automatically; where a tool has genuine limits, the unmet items are stated clearly.
 
-- B4 竖屏开场采用用户确认的方案：上方海报标题、下方故事画面，保留奶油白与珊瑚色层级、整块收稳和短强调线微动画。
-- 按画面比例自动选择开场模板；中文及其他语言须使用覆盖对应文字、符合故事画风的字体。
-- 必须提交手机尺寸、正常速度的实际导出视频审看记录；缺审、可读性不合格或缺字都不能通过，缓存预览保持待审。
+## 2026-11-13 — B4 portrait opening and phone-size acceptance (v2026.11.13.1)
 
-## 2026-11-13 — B1–B5 样片效果验收升级（v2026.11.13）
+- The B4 portrait opening uses the user-approved layout: a poster title on top and the story picture below, keeping the cream-white and coral hierarchy, the settle-in of the whole block and the short accent-line micro-animation.
+- The opening template is chosen automatically by aspect ratio; Chinese and other languages must use fonts that cover their script and fit the story's style.
+- A review record of the actual exported video, watched at phone size and normal speed, is required. Missing reviews, failed readability or missing glyphs cannot pass, and cached previews stay pending.
 
-- 技术检查通过不再等同于视觉验收。
-- B1、B2、B3：对照内置参考片独立审看实际样片和完整成片；有能力的环境（包括 Codex 和 Claude Code）须以接近参考片的效果为目标，工具确有限制时如实记录。
-- B4：每种语言都要审看开场、主体文字和字幕的字体设计、层级、强调和可感知的微动画。
-- B5：审看左侧舞台的因果动作、自然的手臂姿势，以及各语言的语义字幕动画。
-- 修正 9 份 README 中相邻画风之间的分隔线。
+## 2026-11-13 — B1–B5 sample-effect acceptance upgrade (v2026.11.13)
 
-## 2026-11-11 — B5 字体自定义与 B 画风校验修复（v2026.11.11.1、v2026.11.11.2）
+- Passing technical checks no longer counts as visual acceptance.
+- B1, B2, B3: the actual sample and complete film are independently reviewed against the bundled reference films. Capable environments, including Codex and Claude Code, must target comparable results; genuine tool limits are recorded honestly.
+- B4: the opening, main typography and captions are reviewed in every language for type design, hierarchy, emphasis and perceptible micro-animation.
+- B5: the causal left-stage action, natural arm poses and semantic caption animation are reviewed in every language.
+- Fixed the separators between neighboring styles in all nine READMEs.
 
-- B5 默认保留已确认的字体，同时允许用户明确指定字体和文字效果，或为其他语言换用支持该文字的字体。
-- B1–B3 按重叠时间窗检查局部画面动作；镜头整体移动和微小的长时间漂移不能代替有意义的局部动画。
-- 静音的环境音不再算作连续底音；有动机的剪切和预混音成品仍然支持。
-- 八种语言 FAQ 同步，不再承诺固定的六场景结构。
+## 2026-11-11 — B5 font customization and B-style validation fixes (v2026.11.11.1, v2026.11.11.2)
 
-## 2026-11-11 — B 系列制作约束与 B4 开场修正
+- B5 keeps its approved typography by default, while allowing explicit user font and text-effect choices, or a font that supports another language's script.
+- B1–B3 check local picture motion in overlapping windows; whole-camera moves and tiny long-span drift no longer substitute for meaningful local animation.
+- Muted ambience no longer counts as a continuous sound bed; motivated cuts and premixed masters are still supported.
+- The FAQ is synchronized across eight languages and no longer promises a fixed six-scene structure.
 
-- B4 固定开场字体、文字分组与重点动效，校验早期旁白及实际局部动画；静图切换、镜头推拉、文字入场不再冒充画面微动画。
-- B1、B2、B3 分别锁定字幕预设，新增局部动作与连续性检查；共用声音流程支持低音量环境底音、独立对白、文件音效与有动机的声音留白。
-- B5 新故事须记录实际素材、字幕、动作与声音证据。真人或复杂角色使用当前 Agent 可用的生图工具或已确认素材图，不再静默退回代码头像；无工具时先配置或导入素材。
-- 配音服务按用户选择配置，案例声线仅作来源参考；B4 已确认的 Brian 默认保持不变。八种语言同步模型与动作说明，补全已核实的 Gemini 案例配音来源。
-- 本地源码及隔离安装各通过 163 项运行测试；这证明技术检查可执行，不代表所有模型输出均能自动达到相同审美效果。无新增付费生成，B6 及之后不在本次范围。
+## 2026-11-11 — B-series production constraints and B4 opening fixes
 
-## 2026-11-10 — B5 动作与表演标准、项目页面更新（v2026.11.10、v2026.11.10-b5）
+- B4 fixes its opening font, text grouping and key effects, and validates early narration and actual local animation. Still-image switches, camera push-ins and text entrances no longer pass as picture micro-animation.
+- B1, B2 and B3 each lock a caption preset and add local-action and continuity checks. The shared sound workflow supports low-volume ambient beds, separate dialogue, file-based sound effects and motivated silence.
+- New B5 stories must record evidence of the actual assets, captions, action and sound. Real people or complex characters use an image-generation tool available to the current agent or an approved supplied image, instead of silently falling back to code-drawn heads. Without such a tool, configure one or import assets first.
+- Voice services are configured according to the user's choice; voices in the examples are source references only. B4's approved default voice, Brian, is unchanged. All eight languages now describe the models and actions consistently, and the verified Gemini voice sources for the examples are filled in.
+- The local source and an isolated installation each pass 163 runtime tests. This shows the technical checks run; it does not mean every model's output will automatically reach the same aesthetic quality. No new paid generation; B6 and later are out of scope.
 
-- B5 加入已确认的 63.53 秒 Jensen V13 完整参考片，并保留之前的蜘蛛侠参考。
-- 要求由故事驱动的连贯动作（接触、受力、次级动作）和多变的轮廓，不再只是在弹出的道具旁重复同一姿势。
-- 明确右下角主持人何时使用生图、何时使用 SVG；动作音效清晰地压在低音量背景音乐之上；默认不加账号水印。
-- 项目页面：新增 Renoise 为第三个 API 合作伙伴，加入项目支持和官方社区链接，简化导航。
+## 2026-11-10 — B5 motion and acting standard, project page update (v2026.11.10, v2026.11.10-b5)
 
-## 2026-11-09 — B5 角色解说风与配音/生图服务路由（v2026.11.9、v2026.11.9-b5）
+- B5 adds the approved 63.53-second Jensen V13 full reference film, keeping the earlier Spider-Man reference.
+- Requires story-led physical action chains (contact, force, secondary motion) and varied silhouettes, instead of repeating the same pose beside popping props.
+- Clarifies when the bottom-right presenter uses image generation versus SVG; action sound effects sit clearly above low background music; no default account watermark.
+- Project page: added Renoise as the third API partner, project support and official community links, and simpler navigation.
 
-- 发布 B5「角色解说风」：头像主持人解说、火柴人场景、超大道具的肢体喜剧、语义字幕和与动作同步的音效；附已确认的完整蜘蛛侠样片和可移植代码框架。
-- 新的知名角色形象须先用参考图生成，确认静帧和一段短配音测试后再制作故事。
-- B 模式按用户选择的生图/配音服务执行：没有内置适配器时先检查并适配，而不是直接替换或放弃；不把 Gemini 专用的凭据或接口用于其他服务。
-- 八种语言 README 新增 B5 介绍和两个样片（包括 Crazy Mei），新增 API 合作伙伴表（SJolt、APIMart），并修复图片加载。
+## 2026-11-09 — B5 Character Explainer and voice/image provider routing (v2026.11.9, v2026.11.9-b5)
 
-安装或更新：`npx skills add kaomei/stickman-video-director --skill directing-stickman-videos`
+- Released B5 "Character Explainer": an avatar host with expressive stickman scenes, oversized-prop physical comedy, semantic captions and action-synced sound, with the approved full Spider-Man example and a portable code scaffold.
+- A new recognizable character is first generated from reference images, and a still plus a short voice test are approved before making the story.
+- B mode follows the user's chosen image and voice providers: when no adapter is bundled, the agent inspects and adapts instead of replacing the provider or giving up, and never reuses Gemini-specific credentials or endpoints for another service.
+- All eight README languages add the B5 introduction and two examples (including Crazy Mei), an API partners table (SJolt, APIMart), and fixed image loading.
 
-## 2026-11-04 — B4 求生短剧风与多语言体验更新
+Install or update: `npx skills add kaomei/stickman-video-director --skill directing-stickman-videos`
 
-- 发布同一个 Skill 内的 B4 求生短剧制作流程：五张锁定画风参考、完整提示词、Brian 默认旁白、首帧声音与早期旁白、分组开场文字、前三秒视觉升级、最长三秒叙事换镜、低音量连续氛围与剧情音效。
-- B4 接入安装包的通用制作入口，支持 `init --style B4` 及校验、样片、确认、整片导出与逐镜缓存；加入独立的环境底音、角色对白、文件音效、剧情留白和开头声音检查。
-- 公开已确认的 911 与死亡倒计时样片，同步八种语言的十种画风介绍、标题、来源、旁白标注、Codex 建议和七项 FAQ；默认首页与英文一致。
-- 修复 A6 可安装参考图与参考提示词流程，保留原有 A1–A5 和 B1–B3 路由。B5 等实验不在本次发布范围；无新增付费生成。
+## 2026-11-04 — B4 Survival Thriller and multilingual experience update
 
-## 2026-10-23 — B1 定稿与独立制作规则
+- Released the B4 Survival Thriller workflow inside the same Skill: five locked style references, complete prompts, Brian as the default narrator, sound and early narration in the first frame, grouped opening text, visual escalation in the first three seconds, story cuts of at most three seconds, a continuous low-volume atmosphere and story-driven sound effects.
+- B4 is wired into the installed package's shared production entry point, supporting `init --style B4` plus validation, samples, confirmation, full export and per-shot caching. Added separate checks for the ambient bed, character dialogue, file sound effects, story silences and the opening sound.
+- Published the approved "911" and "death countdown" showcases. All eight languages now share the ten style introductions, titles, sources, narration credits, Codex recommendation and seven FAQ items; the default README matches the English one.
+- Fixed A6's installable reference images and reference-prompt workflow, keeping the existing A1–A5 and B1–B3 routes. B5 and other experiments are not part of this release; no new paid generation.
 
-- 将已确认的 21 秒 Bodi 有声样片固定为 B1「极简手绘风」标准，同步中文顶部与详情预览；保留旧版样片，第二条案例仍待更新。
-- 明确纤细比例、夸张且多变的表情、按内容新设计的动作与道具、近白极淡网格、局部微动画和克制音效；画面跟随原速旁白，字幕始终配齐。
-- B1 新项目默认 Google Gemini Bodi 原生音色，不叠加声线描述；用户自选配置优先。各 B 画风独立维护配音、字幕与节奏，不继承 A 或其他 B 画风规则。
-- 修正 B 模式的样片范围校验、审批指纹与逐镜缓存；整片仍须通过完整校验及样片确认。A1–A5 已验证规则保持原样，其他语言介绍暂不同步。
+## 2026-10-23 — B1 finalized with its own production rules
 
-## 2026-10-23 — Autopilot 自动成片与 B1 极简手绘风
+- Fixed the approved 21-second "Bodi" sample with sound as the B1 "Minimal Line Art" standard, and updated the Chinese top and detail previews. The previous sample is kept; the second example is still pending an update.
+- Clarified slim proportions; exaggerated, varied expressions; actions and props designed for the content; a near-white, very faint grid; local micro-animation and restrained sound effects. Visuals follow the narration at original speed, and captions are always present.
+- New B1 projects default to Google Gemini's native "Bodi" voice without extra voice descriptions; a user's own configuration takes priority. Each B style maintains its own voice, captions and pacing and does not inherit rules from A or from other B styles.
+- Fixed B-mode sample range validation, approval fingerprints and per-shot caching. Full films must still pass full validation and sample confirmation. The verified A1–A5 rules are unchanged; other language introductions are not yet updated.
 
-- 仍为同一个仓库、同一个 `directing-stickman-videos` Skill：A · Director 生成分镜与视频提示词，B · Autopilot 串起素材生成、配音、字幕、局部动画、音效与本地合成。
-- 新增可安装的本地运行脚本、配置说明、Gemini 可选适配器与离线示例；按实际配音安排画面，支持样片确认后制作整片、镜头缓存和中断续接。
-- 发布 B1「极简手绘风」与已确认的原速 Sadaltager 有声样片。第二条展示样片暂不添加。
-- 沿用反复确认的中文首页与 A/B 画风结构；其他语言介绍暂不同步，A 系列提示词和参考规则保持原样。
+## 2026-10-23 — Autopilot automatic production and B1 Minimal Line Art
 
-已有用户更新同一个 Skill 即可。Autopilot 需要 Node.js 20+、FFmpeg 及可用的生图、配音工具；首次运行会检查配置。[运行说明](skills/directing-stickman-videos/references/autopilot-runtime.md)。
+- Still the same repository and the same `directing-stickman-videos` Skill: A · Director produces storyboards and video prompts, while B · Autopilot chains asset generation, voiceover, captions, local animation, sound effects and local compositing.
+- Added installable local runtime scripts, configuration notes, an optional Gemini adapter and offline examples. Visuals are arranged around the actual voiceover, with full-film production after sample approval, shot caching and resume after interruption.
+- Released B1 "Minimal Line Art" with the approved original-speed "Sadaltager" sample with sound. A second showcase sample has not been added yet.
+- Kept the repeatedly approved Chinese README and A/B style structure; other language introductions are not yet updated, and the A-series prompts and reference rules are unchanged.
 
-## 2026-10-20 — 风格 5：历史卡通风
+Existing users only need to update the same Skill. Autopilot requires Node.js 20+, FFmpeg, and working image-generation and voiceover tools; the first run checks the configuration. See the [runtime guide](skills/directing-stickman-videos/references/autopilot-runtime.md).
 
-- 新增历史卡通风：白色圆头、黑色椭圆眼睛与细线肢体，搭配时代服饰和彩色绘景。
-- 将时代设定、角色卡、道具状态与完整声线纳入风格 5 的分镜流程；风格 1–4 的已验证提示词保持原样。
-- 同步各语言介绍，展示江户日本与古埃及两个样片，日本样片同时作为头部预览。
-- 感谢 [Lawal Ridwan / @leksautomate](https://github.com/leksautomate) 贡献画风、提示词与日本样片。
+## 2026-10-20 — Style 5: Historical Cartoon
 
-想使用风格 5 的用户需要更新 Skill。[对应测试记录](tests/reports/style-5.md)。
+- Added the Historical Cartoon style: round white heads, black oval eyes and thin-line limbs, paired with period costumes and colorful painted scenery.
+- Added period setting, character cards, prop states and a complete voice description to the Style 5 storyboard workflow; the verified prompts for Styles 1–4 are unchanged.
+- Updated all language introductions with two showcases, Edo-period Japan and ancient Egypt; the Japan showcase is also the top preview.
+- Thanks to [Lawal Ridwan / @leksautomate](https://github.com/leksautomate) for contributing the style, prompts and the Japan showcase.
 
-## 2026-10-15 — 中文首页与上手体验
+Users who want Style 5 need to update the Skill. [Test record](tests/reports/style-5.md).
 
-- 中文首页展示四大画风、六种视觉方案与八个样片，各风格说明放在样片前。
-- 安装入口只保留一句安装请求和 GitHub 链接；删除终端步骤、工具专用命令与安装排查说明。
-- 使用入口只需交话题或原文，画幅、画风与导演提案由 Skill 引导确认；不要求用户预填参数或重写流程指令。
-- 合并功能、输出和制作流程中的重复说明，移除首页长篇示例；横竖屏建议集中放在使用小贴士下。
-- 为中文页面制作轻量 GIF 预览，保留原 GIF、MP4 与其他语言页面。
-- 画风征集与作品投稿合并为同一节；补充 Star History 和 MIT 许可说明。
+## 2026-10-15 — Chinese README and onboarding experience
 
-这次是展示与文档更新，已安装用户无需重装。Skill 规则没有变化。
+- The Chinese README shows four major styles, six visual variants and eight showcases, with each style's description placed before its showcase.
+- The install section keeps only a one-sentence install request and the GitHub link; terminal steps, tool-specific commands and install troubleshooting were removed.
+- To get started, users only provide a topic or source text; the Skill guides them through aspect ratio, style and the director's proposal. Users don't need to pre-fill parameters or rewrite the workflow instructions.
+- Merged duplicate descriptions of features, outputs and the production workflow, and removed the long examples from the README. Landscape and portrait tips are grouped under the usage tips.
+- Created lightweight GIF previews for the Chinese page, keeping the original GIFs, MP4s and the other language pages.
+- Merged the style requests and showcase submissions into one section; added Star History and the MIT license note.
 
-## 2026-10-14 — 风格 4：治愈故事风
+This is a showcase and documentation update; installed users don't need to reinstall. The Skill rules are unchanged.
 
-- 新增极简角色与彩色 2D 场景结合的治愈故事风。
-- 明确新片段主动换场、人物与重要道具保持连续性的规则。
-- 发布地铁通勤与露天咖啡座两个用户选定样片。
+## 2026-10-14 — Style 4: Cozy Storytelling
 
-想使用风格 4 的用户需要更新 Skill。[对应测试记录](tests/reports/style-4.md)。
+- Added the Cozy Storytelling style, combining minimal characters with colorful 2D scenes.
+- Clarified the rules for proactively changing scenes in new clips while keeping characters and important props continuous.
+- Released two user-selected showcases: a subway commute and an open-air café.
 
-## 2026-10-13 — 风格 1 人物描述
+Users who want Style 4 need to update the Skill. [Test record](tests/reports/style-4.md).
 
-- 回归简洁的火柴人外观描述，加入当前姿态替换约束。
-- 按用户反馈保留偶尔出现的简单表情。
+## 2026-10-13 — Style 1 character description
 
-早于这次修改安装的用户可更新 Skill。[对应测试记录](tests/reports/classic-character.md#2026-10-13--concise-current-pose-revision)。
+- Returned to a concise stickman appearance description and added a constraint that replaces the current pose.
+- Kept occasional simple facial expressions, based on user feedback.
 
-## 2026-10-12 — 语音一致性与史前风格案例
+Users who installed before this change can update the Skill. [Test record](tests/reports/classic-character.md#2026-10-13--concise-current-pose-revision).
 
-- 全风格共用完整声线描述，同一视频各段重复相同声音设定；不同视频仍可选择不同声音。
-- 补充风格 3 的史前故事与粉丝案例。
+## 2026-10-12 — Voice consistency and Prehistoric style examples
 
-需要这些规则的旧版用户可更新 Skill。[语音测试记录](tests/reports/shared-voice.md) · [风格 3 记录](tests/reports/style-3.md)。
+- All styles share a complete voice description, and every segment of the same video repeats the same voice settings; different videos can still use different voices.
+- Added a prehistoric story and a fan example for Style 3.
+
+Users on older versions who need these rules can update the Skill. [Voice test record](tests/reports/shared-voice.md) · [Style 3 record](tests/reports/style-3.md).

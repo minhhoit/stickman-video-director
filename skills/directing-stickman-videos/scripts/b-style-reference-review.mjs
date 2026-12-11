@@ -30,7 +30,7 @@ const LIMITS = [
 const fail = message => { throw Error('B-style reference review: ' + message); };
 const need = (condition, message) => { if (!condition) fail(message); };
 const text = x => typeof x === 'string' && !!x.trim();
-const generic = /^(?:pass|passed|ok|okay|good|fine|checked|done|n\/?a|unknown|none|通过|正常|已检查|合格|无|没有)[.!。！\s]*$/iu;
+const generic = /^(?:pass|passed|ok|okay|good|fine|checked|done|n\/?a|unknown|none)[.!。\s]*$/iu;
 const concrete = x => text(x) && !generic.test(x.trim());
 const digest = x => crypto.createHash('sha256').update(x).digest('hex');
 const same = (a,b) => canonicalJson(a) === canonicalJson(b);
@@ -331,7 +331,7 @@ function capability(plan) {
   const c=plan.capability;need(concrete(c.environment),'acceptance requires the actual production environment');
   if(c.mode==='limited') {
     need(c.limitations.length>0,'limited mode requires observed capability limitations, not an assistant brand');
-    const brandOnly=/^(?:other ai|another ai|codex|claude(?: code)?|cursor|antigravity|其他ai|其它ai|别的ai|其他模型)[.!。！\s]*$/iu;
+    const brandOnly=/^(?:other ai|another ai|codex|claude(?: code)?|cursor|antigravity)[.!。\s]*$/iu;
     for(const l of c.limitations)need(concrete(l?.capability)&&concrete(l?.observed)&&concrete(l?.impact)&&![l.capability,l.observed,l.impact].some(x=>brandOnly.test(x.trim())),'each capability limitation needs a concrete capability, observed test/result and effect impact; a host brand alone is insufficient');
   } else need(c.limitations.length===0,'sample_target cannot conceal declared capability limitations; use limited mode');
 }

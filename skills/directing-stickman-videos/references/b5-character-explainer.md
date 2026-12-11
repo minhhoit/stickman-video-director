@@ -1,4 +1,4 @@
-# B5 · 角色解说风 / Character Explainer
+# B5 · Character Explainer
 
 **Turn your favorite avatar into a stickman star.** Former local B6 / Animated Meme is now B5. This is a route in the existing Skill, not another installation. Select it explicitly; do not alias it to B1 or B4.
 

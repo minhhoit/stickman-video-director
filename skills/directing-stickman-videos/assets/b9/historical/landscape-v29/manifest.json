@@ -9,7 +9,7 @@
   "created_at": "2026-11-13T05:30:27.228855+00:00",
   "user_acceptance": {
     "status": "approved",
-    "user_quote": "挺好的，很完美很喜欢，下一步怎么做",
+    "user_quote": "Looks great, very clean and I like it—what's the next step?",
     "scope": "Current complete V29 delivery, including preserved V28 drawing/captions/Brian/music and V29 key-action audio.",
     "video_sha256": "fafa6a72c4ee2d8f45a86a536c027b339a0b7f97caf40fd83f75c282aef9e6c2",
     "recorded_at": "2026-11-13T05:35:10.699823+00:00",
@@ -71,8 +71,8 @@
       "bytes": 144972,
       "sha256": "90f7d25b05f20d0bfc9cfcbb28f632e9873f05ed013b94bb1b0e8a580faf4115"
     },
-    "inherited-v28-验收说明.md": {
-      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/inherited-v28-验收说明.md",
+    "inherited-v28-acceptance-notes.md": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/inherited-v28-acceptance-notes.md",
       "bytes": 1413,
       "sha256": "5848c86d72197bc23551851000bafde5cf61070e60e35799b6d3f0a9fd9a6947"
     },
@@ -116,8 +116,8 @@
       "bytes": 31095,
       "sha256": "2935cc14e26c2cb1d661ad2b80a25c32c60281f53a9613916b8558870d70ebc2"
     },
-    "修改说明.md": {
-      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/修改说明.md",
+    "revision-notes.md": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/revision-notes.md",
       "bytes": 724,
       "sha256": "3f044de1c2230dac1bac96666da33854f29774fa8484ec373eafae0becdc42a0"
     }

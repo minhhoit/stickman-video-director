@@ -1,53 +1,53 @@
-# B10 音源、字体与模型分析交叉核对
+# B10 Audio Sources, Fonts, and Model Analysis Cross-Check
 
-结论：当前四条成片沿用两套本项目本地程序合成的声音。未发现需要另找第三方作曲者申请许可的歌曲/采样来源缺口。四条成片的声音文件复用、字体及许可随附情况有证据；最终编码后的真实听感、逐事件声画同步仍未由本审计完成。
+Conclusion: The four current deliverables reuse two sets of audio synthesized procedurally in-house within this project. No gap requiring third-party composer licensing for songs or samples was found. There is evidence supporting the audio file reuse, fonts, and bundled licenses across the four deliverables; actual listening perception after final encoding and per-event audio-visual synchronization remain incomplete under this audit.
 
-范围：只读核对本地源证据、当前候选文件哈希、已有测量和四份 Renoise 分析。没有重测 FFmpeg、重混、重新合成、付费调用、发布、修改 Skill 或待发布包；不声称法定权属、Content ID 或完整听审通过。
+Scope: Read-only verification of local source evidence, current candidate file hashes, existing measurements, and four Renoise analyses. No FFmpeg re-measurement, remixing, re-synthesis, paid API calls, publishing, or modifications to Skills or pending release packages were performed; this makes no claim of legal ownership, Content ID clearance, or full listening approval.
 
-## 当前成片与原 AAC
+## Current Deliverables and Original AAC
 
-| 成片 | 已有测量与当前文件 | 音轨关系 |
+| Deliverable | Existing Measurement vs. Current File | Audio Track Relationship |
 |---|---|---|
-| dark-v18 | SHA-256 一致：`6d932abd0247…` | AAC `SHA256=24242…`；解码 PCM `00d7ba512d87…` |
-| warm-v7 | SHA-256 一致：`b6ca24d8bb2c…` | AAC `SHA256=3ed23…`；解码 PCM `07ca55f90355…` |
-| landscape-dark-v4 | SHA-256 一致：`4c87527aa309…` | AAC `SHA256=24242…`；解码 PCM `00d7ba512d87…` |
-| landscape-warm-v1 | SHA-256 一致：`29a5a9b68411…` | AAC `SHA256=3ed23…`；解码 PCM `07ca55f90355…` |
+| dark-v18 | SHA-256 matches: `6d932abd0247…` | AAC `SHA256=24242…`; decoded PCM `00d7ba512d87…` |
+| warm-v7 | SHA-256 matches: `b6ca24d8bb2c…` | AAC `SHA256=3ed23…`; decoded PCM `07ca55f90355…` |
+| landscape-dark-v4 | SHA-256 matches: `4c87527aa309…` | AAC `SHA256=24242…`; decoded PCM `00d7ba512d87…` |
+| landscape-warm-v1 | SHA-256 matches: `29a5a9b68411…` | AAC `SHA256=3ed23…`; decoded PCM `07ca55f90355…` |
 
-深色 V18 与横屏深色 V4 的 AAC payload、解码 PCM 完全相同；暖色 V7 与横屏暖色 V1 也完全相同。沿用 [audio/summary.json](historical-project/work/b10-final-review-20261115/audio/summary.json) 的现有测量，本次没有重复解码测量。四条当前 MP4 也都与 integration 副本匹配。
+Dark V18 and Landscape Dark V4 have identical AAC payloads and decoded PCM; Warm V7 and Landscape Warm V1 are also identical. Existing measurements from [audio/summary.json](historical-project/work/b10-final-review-20261115/audio/summary.json) are reused without re-running decode measurements. All four current MP4s also match the integration copies.
 
-## 音乐、Foley、环境声来源
+## Music, Foley, and Ambience Sources
 
-深色链：V14 `make_audio.py` 用谐波、噪声、包络等本地合成音乐、滑动/接触/UI 与室内底噪；V15 读取这些本项目分轨并加本地合成结尾和弦；V16 截为 16 秒并做尾部防爆音；V18 保留 AAC，横屏 V4 再 stream-copy。历史 source-audit 对原 AAC 与 PCM 的记录与这条链一致。当前深色源目录只带最终 AAC，编辑配方/分轨在已记录的本地历史链中，不应把“可复用 AAC”说成“当前目录单独即可重新合成分轨”。
+Dark chain: V14 `make_audio.py` locally synthesizes music, swipe/contact/UI sounds, and room noise floor using harmonics, noise, and envelopes; V15 reads these in-house stems and adds a locally synthesized closing chord; V16 trims to 16 s with a tail anti-pop fade; V18 preserves the AAC, which Landscape V4 stream-copies. Historical source-audit records for the original AAC and PCM match this chain. The current dark source directory only includes the final AAC; the editing recipe/stems reside in the recorded local historical chain, so "reusable AAC" should not be conflated with "the current directory alone can re-synthesize the stems."
 
-暖色链：当前 `make_audio.py` 只读故事 `timeline.json` 作为合成计划，使用确定性 numpy 噪声、音色和 scipy 处理，没有外部音频样本输入。音乐是本地合成的弱音键、木拨弦、低音与刷奏；Foley 包括手指玻璃摩擦、时间流逝短滴答、木/空气点缀、衣料、手机触桌、碗的陶瓷共振；环境声为滤波室内底噪。当前暖色源目录有母带及 music/effects/ambience 三轨。横屏 V1 复用已确认相同的 AAC。
+Warm chain: The current `make_audio.py` reads only the story `timeline.json` as a synthesis plan, using deterministic numpy noise, timbres, and scipy processing with no external audio sample inputs. The music consists of locally synthesized muted keys, wooden plucks, bass, and strums; Foley includes finger-on-glass swipes, short time-lapse ticks, wood/air accents, clothing rustle, phone-on-table impact, and ceramic bowl resonance; ambience is filtered room noise floor. The current warm source directory contains the master plus the music/effects/ambience stems. Landscape V1 reuses the verified identical AAC.
 
-source-audit 的 README/manifest 是原竖屏的历史来源审计，不能独立证明后来的横屏听审。当前候选与 integration 的音频、配方、构建器、来源记录、字体及 OFL 逐项哈希相同；完整列表在随附 JSON。
+The source-audit README/manifest is a historical provenance audit for the original portrait versions and cannot independently prove listening review for the later landscape versions. The audio, recipes, builders, provenance records, fonts, and OFL files in the current candidates match the integration copies hash-for-hash; the full list is in the accompanying JSON.
 
-## 许可与字体的实际状态
+## Actual Status of Licenses and Fonts
 
-四套当前源目录都附同一 Poppins Bold 文件及完整 SIL OFL 1.1，版权头为 Poppins Project Authors；其哈希与历史审计一致。分发字体时保留现有版权声明和完整 OFL，不能只留下外层 MIT。其他语言字形覆盖不在本次核验范围。
+All four current source directories bundle the same Poppins Bold font file and the full SIL OFL 1.1 license with the Poppins Project Authors copyright header; their hashes match the historical audit. When distributing the font, preserve the existing copyright notice and full OFL rather than leaving only the outer MIT license. Glyph coverage for other languages is outside the scope of this verification.
 
-候选仓库根目录已有 [MIT LICENSE](historical-project/work/pending-sync-latest-20261114/b10-candidate/LICENSE)。历史“源 ZIP 根无单独 LICENSE”不能直接推出缺一首第三方配乐许可，也不能因此要求用户联系不存在的外部作曲者。若以后单独分发这些源 ZIP，应一起保留适用的项目声明并明确程序合成音频的归属范围；这是发布打包声明的映射项。现有源码/记录支持本地合成来源，没有发现必须让用户补取的第三方音源许可。来源记录本身不证明独占版权、法律权属或 Content ID 保证，本审计也不作这些结论。
+The candidate repository root already has an [MIT LICENSE](historical-project/work/pending-sync-latest-20261114/b10-candidate/LICENSE). The historical note "no separate LICENSE at source ZIP root" does not imply a missing third-party soundtrack license, nor does it justify asking the user to contact nonexistent external composers. If these source ZIPs are distributed separately later, applicable project notices should be included along with clear attribution scope for procedurally synthesized audio; this is a mapping item for release packaging declarations. Existing source code and records support local procedural synthesis, with no third-party audio license gap found that requires interrupting the user. Source records alone do not prove exclusive copyright, legal ownership, or Content ID guarantees, and this audit draws no such conclusions.
 
-## Renoise 四分析的可用边界
+## Usable Boundaries of the Four Renoise Analyses
 
-| 成片 | 模型音乐描述（原记录） | 可采纳程度 |
+| Deliverable | Model Music Description (Original Record) | Adoptability |
 |---|---|---|
-| dark-v18 | 轻柔治愈的氛围电子合成音 | 辅助描述，不作精确混音/来源/许可判断 |
-| warm-v7 | 轻柔低缓的合成器电子乐，伴随着时钟滴答声和舒缓吉他尾音。 | 辅助描述，不作精确混音/来源/许可判断 |
-| landscape-dark-v4 | 轻快且富有戏剧张力的器乐配乐 | 辅助描述，不作精确混音/来源/许可判断 |
-| landscape-warm-v1 | 轻快滑稽的电子低保真合成器节奏乐。 | 辅助描述，不作精确混音/来源/许可判断 |
+| dark-v18 | Soft, soothing ambient electronic synth | Auxiliary description only; not for exact mix/source/license judgment |
+| warm-v7 | Soft, mellow synth electronic music accompanied by clock ticking and soothing guitar tail | Auxiliary description only; not for exact mix/source/license judgment |
+| landscape-dark-v4 | Light and dramatic instrumental score | Auxiliary description only; not for exact mix/source/license judgment |
+| landscape-warm-v1 | Light, comical lo-fi electronic synth rhythm track | Auxiliary description only; not for exact mix/source/license judgment |
 
-同一 AAC 在横竖画面下出现明显不同的曲风/乐器描述，证明这些标签有视觉语境和模型解释影响。暖色“吉他尾音/卡丁车感”、深色“呼噜/时钟”等不应自动写入事实元数据。暖色时间流逝滴答在源码/cue 中有对应；深色未找到专门呼噜或连续钟摆 cue，只有屏灭 tick、接触声和来电/振动等，相关模型细节保留未证实。
+The exact same AAC produced noticeably different genre/instrument descriptions across landscape and portrait visuals, demonstrating that these labels are influenced by visual context and model interpretation. Details such as "guitar tail / go-kart vibe" for warm or "snoring / clock" for dark must not be automatically written into factual metadata. The warm time-lapse ticks correspond to the source code/cues; no dedicated snoring or continuous pendulum cue was found in dark (only screen-off tick, contact sounds, and incoming call/vibration, etc.), so those model details remain unconfirmed.
 
-四分析均未识别对白，与无旁白的源设计一致；均识别音乐和部分效果，可辅助佐证存在性。模型不提低电平环境声不代表没有，源码/分轨已经记录它。模型时长有 15/15.6 秒估算，且自身警告精确时长未知；准确时长用既有 16 秒测量。
+None of the four analyses detected dialogue, which aligns with the no-voiceover source design; all detected music and some effects, serving as auxiliary corroboration of their presence. The model omitting low-level ambience does not mean it is absent—the source code and stems record it. Model duration estimates include 15 s and 15.6 s, with self-warnings that exact duration is unknown; use the existing 16 s measurement for exact duration.
 
-## 可以确认与尚不能确认
+## What Is Confirmed vs. Not Yet Confirmed
 
-可以确认：当前文件未偏离已有测量；两个横竖配对原 AAC 与 PCM 保持一致；音乐/SFX/环境声为有配方及来源记录的本地程序合成；字体许可材料四套齐全。没有发现需要现在打扰用户补授权的外部音乐许可问题。
+Confirmed: Current files do not deviate from existing measurements; both landscape/portrait pairs maintain identical original AAC and PCM; music/SFX/ambience are locally procedurally synthesized with recipes and provenance records; font licensing materials are complete across all four sets. No external music licensing issue requiring user intervention was found.
 
-尚不能确认：最终编码整片在手机外放、耳机等设备的实际音乐/效果平衡和疲劳感，低电平 Foley/底噪是否可感知、是否有突兀截尾；尤其新横屏画面与复用音轨每一个接触点的同步。数值峰值、模型形容、cue 的意图或 AAC 相同均不能代替这些检查。
+Not yet confirmed: Actual music/effects balance and listener fatigue of the full final-encoded clips on phone speakers, headphones, etc., whether low-level Foley/noise floor is perceptible, whether there are abrupt tail cutoffs, and especially the sync of every contact point between the new landscape visuals and the reused audio tracks. Numeric peaks, model descriptions, cue intent, or identical AAC cannot substitute for these checks.
 
-下一步听审只核对实际作品：深色检查滑动/接线、落手机、来电振动、未接提示；暖色检查滑动与时间变化、触冷碗、扣手机及端碗。逐版对画面核实声音是否完成叙事作用、是否抢戏，记录真实设备和观察。暖色既有测量末尾约 0.160 秒低于静音阈值，只能提示听尾音，不能机械判为缺音或自动通过。不给这些 cue 新设通用秒数规则。
+Next listening checks only inspect the actual deliverables: for dark, check swipe/plugging in, phone drop, incoming call vibration, and missed-call cue; for warm, check swiping and time shifts, touching the cold bowl, setting the phone down, and lifting the bowl. Verify against the visuals for each version whether the audio fulfills its narrative role or overpowers the scene, recording actual playback devices and observations. The existing warm measurement showing ~0.160 s below the silence threshold at the end only serves as a prompt to listen to the tail, not a mechanical failure for missing audio or an automatic pass. Do not invent generic second-count rules for these cues.
 
-证据：[结构化报告与完整指纹](skills/directing-stickman-videos/assets/b10/source-audit/README.md)。
+Evidence: [Structured Report and Full Fingerprints](skills/directing-stickman-videos/assets/b10/source-audit/README.md).

@@ -75,7 +75,7 @@ for image_path in image_paths:
     assert dimensions == (1280, 720), (image_path, dimensions)
 
 roadmap_labels = {
-    'en': 'Roadmap', 'zh-CN': '路线图', 'ja': 'ロードマップ', 'ko': '로드맵',
+    'en': 'Roadmap', 'zh-CN': 'Roadmap', 'ja': 'ロードマップ', 'ko': '로드맵',
     'fr': 'Roadmap', 'pt-BR': 'Roadmap',
     'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta',
 }

@@ -1,282 +1,282 @@
-# B10 参考片逐镜 / 语义段对照
+# B10 Reference Clips Shot-by-Shot / Semantic Segment Comparison
 
-本地审片补充，2026-11-15。范围：场景、材质、光照、环境微动、身体动作、镜头与字幕。未修改 Skill、样片或待发布包，未发布。
+Local film-review supplement, 2026-11-15. Scope: scene, material, lighting, ambient micro-motion, body action, camera, and captions. No Skills, deliverables, or pending release packages were modified, and nothing was published.
 
-## 证据与观察边界
+## Evidence and Observation Boundaries
 
-已读取当前 B10 制作标准和完整动作/步态/镜头标准。本表按已有全片拼板定位，再为关键动作补取帧；分段为约略语义范围。**抽帧分析完成不等于全片正常速度审片通过。三条源均无音轨，不能推断原配乐或音效。**
+Read the current B10 production standards and the full motion/gait/camera standards. This table locates segments from existing full-clip contact sheets and pulls supplemental frames for key actions; segment boundaries are approximate semantic ranges. **Completing extracted-frame analysis does not equal passing full normal-speed review. None of the three sources have audio tracks, so original score or SFX cannot be inferred.**
 
-两条最新源的原 Desktop 路径现已不存在；以下同 SHA256 副本已找到并重新核验，无需重下载。另有同名 174 秒横屏片，hash不同，未用于本报告。
+The original Desktop paths for the two newer sources no longer exist; identical-SHA256 copies below were located and re-verified, with no re-download needed. Another 174 s landscape clip with a similar filename has a different hash and was excluded from this report.
 
-| 参考 | 已核验实际来源 | 时长 / 尺寸 | SHA256 |
+| Reference | Verified Actual Source | Duration / Dimensions | SHA256 |
 | --- | --- | --- | --- |
-| 重复训练与不同选择 | [videoplayback (1)_副本.mp4](<historical-references/优质火柴人参考视频/videoplayback (1)_副本.mp4>) | 28.566s / 1080×1920 / 无音轨 | `024d59cbb820144ba514145cd81fc7633e5a0405ec2b7e8cc9d36f5c1fb016cc` |
-| 犹豫与入水 | [videoplayback_副本.mp4](<historical-references/优质火柴人参考视频/videoplayback_副本.mp4>) | 21.500s / 1080×1920 / 无音轨 | `a74e16c74a692cf48db69f14326acb6fa962f3ad65ca1423295e880e935bfa76` |
-| 夜间习惯与次日来电 | [videoplayback (1).mp4](<historical-references/优质火柴人参考视频/videoplayback (1).mp4>) | 17.966s / 1080×1920 / 无音轨 | `7c2819e25591a23a1dd6d6719dd1682950de70f6e13a0320c1191f786b5ec370` |
+| Repeated Training and Different Choices | [videoplayback (1)_copy.mp4](<historical-references/quality-stickman-reference-videos/videoplayback (1)_copy.mp4>) | 28.566 s / 1080×1920 / no audio track | `024d59cbb820144ba514145cd81fc7633e5a0405ec2b7e8cc9d36f5c1fb016cc` |
+| Hesitation and Water Entry | [videoplayback_copy.mp4](<historical-references/quality-stickman-reference-videos/videoplayback_copy.mp4>) | 21.500 s / 1080×1920 / no audio track | `a74e16c74a692cf48db69f14326acb6fa962f3ad65ca1423295e880e935bfa76` |
+| Nighttime Habit and Morning Call | [videoplayback (1).mp4](<historical-references/quality-stickman-reference-videos/videoplayback (1).mp4>) | 17.966 s / 1080×1920 / no audio track | `7c2819e25591a23a1dd6d6719dd1682950de70f6e13a0320c1191f786b5ec370` |
 
-原有拼板与每张JPEG指纹、补帧时刻和文件指纹保存在同目录 JSON 中。补帧拼板：
-- [重复训练与不同选择](historical-project/work/b10-final-review-20261115/reference/exercise/targeted-contact.jpg)
-- [犹豫与入水](historical-project/work/b10-final-review-20261115/reference/lake/targeted-contact.jpg)
-- [夜间习惯与次日来电](historical-project/work/b10-final-review-20261115/reference/phone/targeted-contact.jpg)
+Original contact sheets, per-JPEG fingerprints, supplemental frame timestamps, and file fingerprints are stored in the same-directory JSON. Supplemental frame boards:
+- [Repeated Training and Different Choices](historical-project/work/b10-final-review-20261115/reference/exercise/targeted-contact.jpg)
+- [Hesitation and Water Entry](historical-project/work/b10-final-review-20261115/reference/lake/targeted-contact.jpg)
+- [Nighttime Habit and Morning Call](historical-project/work/b10-final-review-20261115/reference/phone/targeted-contact.jpg)
 
-## 可迁移结论
+## Transferable Conclusions
 
-三条片的共同质量来自：先建立完整的行动空间，用真实的身体/道具事件改变状态，再让字幕、计数、局部线条与环境光强化后果。相当多的段落可以保持固定视角；不能把“镜头感”误解为不停推拉或全局漂移。
+The shared quality of the three clips comes from: establishing a complete action space first, using real physical/prop events to change state, and then letting captions, counters, local lines, and ambient light reinforce consequences. Many segments can hold a fixed camera angle; "cinematic camera feel" must not be misunderstood as nonstop push/pull or global drift.
 
-场景质感也不是多堆家具：夕照训练站用金属杆、地面与远楼，湖面用木桥、反光与远林，卧室用床、插座、窗光与地板；每种材质都支持当前动作。B10应保留自身柔白实心人物与已确认自然步态，重新设计各故事的场景，不能复制参考黑色人物、双房间、跳水或台词。
+Scene texture is not piling in more furniture either: the sunset workout station uses metal bars, ground, and distant buildings; the lakeside uses a wooden dock, reflections, and distant woods; the bedroom uses bed, outlet, window light, and floorboards—every material supports the current action. B10 should retain its own soft-white solid characters and verified natural gait, redesigning each story's setting rather than copying the reference black characters, dual rooms, diving, or dialogue lines.
 
-## 重复训练与不同选择
+## Repeated Training and Different Choices
 
-### 0–5.60s（约略语义段）
+### 0–5.60 s (Approximate Semantic Segment)
 
-采样证据：0.1s、2.57s、5.14s。
+Sampled evidence: 0.1 s, 2.57 s, 5.14 s.
 
-- **构图：** 正面平视三座训练站，人物、横杆、计数一一对齐；大天空和暗地面把活动集中在中带。
-- **材质 / 光照：** 金属横杆浅亮、立柱较暗；远处楼窗、树形剪影、低位橙色日光与紫色天空形成近中远层。黑色人物由亮背景衬出。
-- **环境微动：** 后续采样可见鸟形与天空斑块位置不同；不能据拼板判定其速度、循环质量或每帧粒子。
-- **身体 / 道具动作：** 站立→抬手握杆→双脚离地→屈肘抬身；三个角色同一动作、不同相位，完成重复后计数变化。
-- **镜头：** 建立镜头以完整支撑关系为主；早段总体稳定，尚未连续核对微量变焦。
-- **字幕：** 角色标签和计数对应各站位，颜色建立身份；字幕不遮横杆与身体。完整入场/退出曲线未审。
-- **可迁移方法：** 先建立可比较条件，再通过姿态与完成动作区分角色；数值只记录可见动作。
-- **不照搬内容：** 不复制三个人格标签、训练剧情、黑色角色或相同天空/站台；B10仍使用已确认的柔白人物。
-- **本片可执行核验：** 新故事首个事件须能指出正在做什么、接触什么、处于哪一空间；隐藏计数与字幕后仍读得出行为。
+- **Composition:** Front-on eye-level view of three workout stations, with characters, pull-up bars, and counters aligned one-to-one; wide sky and dark ground focus activity in the middle band.
+- **Material / Lighting:** Light-toned metal bars with darker uprights; distant building windows, tree silhouettes, low orange sunlight, and purple sky create near/mid/far depth layers. Black figures stand out against the bright background.
+- **Environment Motion:** Later samples show bird shapes and sky patches shifting positions; speed, loop quality, or per-frame particles cannot be judged from contact sheets.
+- **Body / Prop Action:** Standing -> raising hands to grip bar -> feet leaving ground -> bending elbows to pull up; three characters perform the same action out of phase, with counters updating upon rep completion.
+- **Camera:** Establishing shot prioritizes full support relationships; early segment is generally stable, with continuous micro-zoom not yet checked.
+- **Captions:** Role labels and counters align with each station, using color to establish identity; captions do not occlude bars or bodies. Full entry/exit easing curves not reviewed.
+- **Transferable Method:** Establish comparable starting conditions first, then differentiate characters through posture and completed actions; numbers record only visible actions.
+- **Do Not Copy:** Do not copy the three personality labels, workout plot, black figures, or identical sky/platforms; B10 continues using its confirmed soft-white characters.
+- **Actionable Verification for B10:** The first event of a new story must make clear what is being done, what is contacted, and what space it occurs in; the action must still read even with counters and captions hidden.
 
-### 5.6–8.20s（约略语义段）
+### 5.6–8.20 s (Approximate Semantic Segment)
 
-采样证据：5.8s、6.2s、6.6s、7s、7.71s。
+Sampled evidence: 5.8 s, 6.2 s, 6.6 s, 7 s, 7.71 s.
 
-- **构图：** 退出者在左，继续者仍在中右；退出后形成横向、低位的身体对照。
-- **材质 / 光照：** 环境光与站位连续，退出不是换底图；人物黑轮廓在亮天空和地面上都可辨。
-- **环境微动：** 环境退居背景，没有用全屏粒子解释退出。背景动态的实际幅度待1×检查。
-- **身体 / 道具动作：** 左侧先下落回到地面、手臂放下，再在后续帧倒卧；另两人仍握杆重复。停止有真实身体状态，计数停在3。
-- **镜头：** 保持三者关系，先让观众看见退出的后果。
-- **字幕：** 退出提示与左侧角色同色，出现时能看到角色落地和停止；不是只有文字宣告。
-- **可迁移方法：** 一次行为中断必须改变支撑、身体高度与后续状态；其他角色/道具保持连续。
-- **不照搬内容：** 不强制新故事出现倒地、对比人物或同样次数。
-- **本片可执行核验：** 对每次放弃/暂停列出动作前、接触/落地、稳定结果帧；复核双脚/身体支撑与空闲手回位。
+- **Composition:** Quitter on the left, continuing characters in center-right; dropping out creates a horizontal, low-profile physical contrast.
+- **Material / Lighting:** Ambient lighting and station positions remain continuous—quitting is not a background swap; black silhouettes remain legible against both bright sky and ground.
+- **Environment Motion:** Environment recedes to background without full-screen particles explaining the quit. Actual amplitude of background motion awaits 1× inspection.
+- **Body / Prop Action:** Left character drops back to the ground, lowers arms, and lies down in subsequent frames; the other two stay on the bars repeating reps. Stopping has a real physical state, with the counter halting at 3.
+- **Camera:** Maintains the three-way relationship, letting viewers see the consequence of quitting first.
+- **Captions:** Quit prompt shares the left character's color and appears alongside visible landing and stopping—not text-only announcement.
+- **Transferable Method:** An interrupted action must alter support, body height, and subsequent state; other characters and props stay continuous.
+- **Do Not Copy:** Do not force collapsing to the ground, foil characters, or identical rep counts in new stories.
+- **Actionable Verification for B10:** List pre-action, contact/landing, and settled result frames for every abandon/pause beat; check dual-foot/body support and free-hand return.
 
-### 8.2–16.50s（约略语义段）
+### 8.2–16.50 s (Approximate Semantic Segment)
 
-采样证据：10.28s、12.85s、14.2s、14.6s、15s、15.42s。
+Sampled evidence: 10.28 s, 12.85 s, 14.2 s, 14.6 s, 15 s, 15.42 s.
 
-- **构图：** 左侧休息、中间达到目标、右侧继续，三种状态留在同一空间；画幅逐渐偏重中右。
-- **材质 / 光照：** 同一金属杆、地面和夕照持续存在；场景完成度来自空间层次，不新增抢眼装饰。
-- **环境微动：** 背景鸟形/天空点状元素可见变化；并无证据要求所有家具或树木持续晃动。
-- **身体 / 道具动作：** 左侧持续躺卧，中间到达计数10后停止，右侧继续至11、12；停与动不再同相。中间最终落地后手臂回位。
-- **镜头：** 中后段采样中左侧内容逐渐出画，后续角色变大；可确认取景重心变化，精确起止与缓动待1×核对。
-- **字幕：** 计数与当前动作一致；同一画面内用少量提示说明选择差异。
-- **可迁移方法：** 重复中保留可见的累计差异和有理由的停顿；取景随剩余冲突收束。
-- **不照搬内容：** 不把三路计数、多角色或逐渐放大变成所有B10的固定模板。
-- **本片可执行核验：** 重复段逐项记录本次新增的代价/状态；没有新后果的循环不能靠换字幕认定为新事件。
+- **Composition:** Left resting, middle reaching target, right continuing—all three states remain in the same space, with framing gradually weighting toward center-right.
+- **Material / Lighting:** Same metal bars, ground, and sunset persist; scene polish comes from spatial layering without adding distracting props.
+- **Environment Motion:** Background birds/sky dots show visible change; there is no evidence requiring all furniture or trees to sway constantly.
+- **Body / Prop Action:** Left remains lying down, middle stops after reaching count 10, right continues to 11 and 12; stillness and motion fall out of phase. Middle character lowers arms after landing.
+- **Camera:** Mid-to-late samples gradually crop out the left side while scaling up remaining characters; framing center shift is confirmed, with exact start/stop and easing awaiting 1× check.
+- **Captions:** Counters match current action; sparse prompts within the same frame explain choice differences.
+- **Transferable Method:** Preserve visible cumulative divergence and motivated pauses across repetitions; tighten framing around the remaining conflict.
+- **Do Not Copy:** Do not turn three-way counters, multi-character casts, or gradual zoom-ins into a fixed template for every B10 piece.
+- **Actionable Verification for B10:** Log the newly added cost/state per repetition segment; loops with no new consequence cannot pass merely by changing caption text.
 
-### 16.5–18.50s（约略语义段）
+### 16.5–18.50 s (Approximate Semantic Segment)
 
-采样证据：16.8s、17.2s、17.6s、18s、18.4s。
+Sampled evidence: 16.8 s, 17.2 s, 17.6 s, 18 s, 18.4 s.
 
-- **构图：** 右侧身体和红色手臂成为局部焦点；中间停止者保留作参照。
-- **材质 / 光照：** 局部红光和线条短时强调手臂，原场景仍可见；没有把画面全部改成红色背景。
-- **环境微动：** 冲击线服务手臂受力，随后减弱；其逐帧消失时刻未核对。
-- **身体 / 道具动作：** 握杆悬挂→手臂红色强调/身体失衡→落到地面→受伤手臂下垂，另一手与躯干调整；受伤后姿态保留。
-- **镜头：** 事件本身承担转折；无证据需要通过突然切镜掩盖接触。
-- **字幕：** 受伤词着红色，出现与手臂高亮同一语义段；较暗到较亮的采样证实可见文字状态变化。
-- **可迁移方法：** 将代价画在身体与后续行动中；接触、局部线、颜色和文字共用同一个事件节点。
-- **不照搬内容：** 不抄断臂情节、红色解剖表现或夸张关节；来源不构成B10放宽自然肢体要求的理由。
-- **本片可执行核验：** 检查受力是否传到肩、骨盆和支撑腿；转折后不能立刻回到完全无伤的循环；提示线须有明确对象。
+- **Composition:** Right-side body and red arm become the local focal point; middle stopper remains as reference.
+- **Material / Lighting:** Local red glow and lines briefly emphasize the arm while the original scene remains visible; the screen does not turn completely red.
+- **Environment Motion:** Impact lines serve arm strain and then fade; frame-by-frame disappearance timing was not checked.
+- **Body / Prop Action:** Hanging on bar -> red arm highlight / body off-balance -> drop to ground -> injured arm hangs down while other hand and torso adjust; injured posture persists.
+- **Camera:** The event itself carries the turning point; there is no evidence needing a sudden cut to hide contact.
+- **Captions:** Injury words colored red appear in the same semantic segment as the arm highlight; dark-to-bright samples confirm visible text state transition.
+- **Transferable Method:** Draw the cost directly into the body and subsequent action; contact, local lines, color, and text share one event node.
+- **Do Not Copy:** Do not copy broken-arm plots, red anatomical highlights, or exaggerated joints; source clips do not justify relaxing B10 natural limb standards.
+- **Actionable Verification for B10:** Check whether force transfers through shoulders, pelvis, and support leg; after a turning point, character cannot snap back to an uninjured loop; cue lines must point to a clear target.
 
-### 18.5–28.57s（约略语义段）
+### 18.5–28.57 s (Approximate Semantic Segment)
 
-采样证据：20.56s、21s、23.13s、24s、25.7s、28.27s。
+Sampled evidence: 20.56 s, 21 s, 23.13 s, 24 s, 25.7 s, 28.27 s.
 
-- **构图：** 最终聚焦停止者和继续者，退出者逐步被取景边界省略；身体状态对比比背景更醒目。
-- **材质 / 光照：** 夕照和地面延续，受伤手臂红色在暗轮廓中保留。
-- **环境微动：** 环境变化非结论主要载体；无需为收尾新增更多粒子。
-- **身体 / 道具动作：** 受伤后仍继续训练，计数继续增加；停止者手臂下落、身体站稳，形成结果对照。
-- **镜头：** 后段主体更大、画幅更紧；仅确认采样边界变化，未评估推进的正常速度舒适度。
-- **字幕：** 结论词与角色/代价配色呼应；结束仍留人物与训练装置。读速与完整淡出需1×复核。
-- **可迁移方法：** 结尾回收前面建立的选择和代价，人物状态仍是答案；字幕负责提炼。
-- **不照搬内容：** 不复制人格价值判断、结尾句、训练次数与具体推镜轨迹。
-- **本片可执行核验：** 结尾拿掉总结句仍看得出谁/什么变了；最后人物轮廓、动作对象与环境层次可读，不能黑尾。
+- **Composition:** Final focus narrows onto stopper and continuer while the quitter gradually exits the crop; physical state contrast stands out more than background.
+- **Material / Lighting:** Sunset and ground continue, with the injured arm's red preserved against the dark silhouette.
+- **Environment Motion:** Environmental change is not the main carrier of the conclusion; no extra ending particles are needed.
+- **Body / Prop Action:** Character continues working out despite injury as counter rises; stopper drops arms and stands steady, forming a clear outcome contrast.
+- **Camera:** Later subjects are larger and tighter in frame; only boundary changes across samples are confirmed, without judging normal-speed push-in comfort.
+- **Captions:** Conclusion words echo character/cost colors; ending keeps characters and workout rig onscreen. Reading speed and full fade-out require 1× review.
+- **Transferable Method:** Ending pays off earlier choices and costs with character state as the answer; captions distill the takeaway.
+- **Do Not Copy:** Do not copy character value judgments, closing lines, rep counts, or exact push-in curves.
+- **Actionable Verification for B10:** Even with the summary line removed, viewers must see who/what changed; final character silhouette, action prop, and depth layers must remain readable with no black tail.
 
-## 犹豫与入水
+## Hesitation and Water Entry
 
-### 0–3.50s（约略语义段）
+### 0–3.50 s (Approximate Semantic Segment)
 
-采样证据：0s、1.93s、3.5s。
+Sampled evidence: 0 s, 1.93 s, 3.5 s.
 
-- **构图：** 人物在左岸栈桥，水域为可行动空间，右侧小浮标交代水面位置；人物与水沿分离清楚。
-- **材质 / 光照：** 深蓝天空、低对比山/林剪影、木桥顶面与支柱、暖色岸灯；月亮与水面倒影形成远近层次。
-- **环境微动：** 水面细线纹理与反射可见；拼板不足以评价水纹的连续运动和循环接缝。
-- **身体 / 道具动作：** 两人走到水边，站位、脚与桥面关系清楚；没有先用一张海报解释全部故事。
-- **镜头：** 先交代桥、水、岸的完整关系，主要视角保持稳定。
-- **字幕：** 角色标签/主题置于空天空，避免压到脚与水边；颜色区分两种态度。
-- **可迁移方法：** 行动前先把可去哪里、障碍是什么画清楚；背景与道具提供空间事实。
-- **不照搬内容：** 不要求新B10有湖、月亮、双人对照或浮标；本风格角色仍遵照自身完整白色轮廓。
-- **本片可执行核验：** 按实际播放尺寸检查人物、支撑面、目标、可通行路线；环境不能挤掉核心动作面积。
+- **Composition:** Characters stand on the left-bank dock, water forms the open action space, and a small right buoy marks water position; characters and shoreline are cleanly separated.
+- **Material / Lighting:** Deep blue sky, low-contrast mountain/forest silhouettes, wooden dock deck and pilings, warm shore lights; moon and water reflections build foreground/background depth.
+- **Environment Motion:** Fine water-line textures and reflections are visible; contact sheets cannot evaluate continuous ripple motion or loop seams.
+- **Body / Prop Action:** Two characters walk to the water's edge with clear stance and foot-to-dock contact; the story does not open with an explanatory poster.
+- **Camera:** Establishes the complete dock-water-shore relationship first, with the main viewpoint held steady.
+- **Captions:** Role labels/theme sit in open sky, avoiding feet and shoreline; color distinguishes the two attitudes.
+- **Transferable Method:** Before action begins, clearly draw where one can go and what the obstacle is; background and props supply spatial facts.
+- **Do Not Copy:** Do not require lakes, moons, two-person foils, or buoys in new B10 stories; B10 characters still adhere to full solid white silhouettes.
+- **Actionable Verification for B10:** Check characters, support surfaces, targets, and walkable routes at actual playback size; environment must not crowd out core action area.
 
-### 3.5–7.50s（约略语义段）
+### 3.5–7.50 s (Approximate Semantic Segment)
 
-采样证据：3.5s、3.85s、4.5s、5.5s、6s、6.5s、7s、7.5s。
+Sampled evidence: 3.5 s, 3.85 s, 4.5 s, 5.5 s, 6 s, 6.5 s, 7 s, 7.5 s.
 
-- **构图：** 两人分占桥的内侧与外沿，水面留出下一动作的落点空间；温度提示靠近取样位置。
-- **材质 / 光照：** 桥缘、反射和暖灯维持固定定位；夜景并非纯渐变空背景。
-- **环境微动：** 水纹/反光持续提供水面；没有可据此量化的风/树摇摆结论。
-- **身体 / 道具动作：** 一人俯身/试水、缩身后退或思考；另一人回到桥沿下蹲准备。可见弯膝、躯干倾斜和身体高度变化。
-- **镜头：** 保持完整行动区；节奏来自两人不同反应，不依赖持续漂移镜头。
-- **字幕：** 冷感词、思考泡与温度辅助身体反应；泡透明度在采样中变化，不能据此认定所有字幕阶段已合格。
-- **可迁移方法：** 同一刺激用身体反应区分人物；准备动作预告下一事件，字幕只补动机。
-- **不照搬内容：** 不照搬温度、思考次数或跳水情节；不为了微动画强加无目标的摆手。
-- **本片可执行核验：** 停顿须指向具体对象；手臂起止、重心与膝的改变讲得出犹豫/准备，而不是仅头上出现文字。
+- **Composition:** The two occupy inner dock vs. outer edge, leaving water space for the next landing spot; temperature cue sits near the sampling point.
+- **Material / Lighting:** Dock edge, reflections, and warm lights stay anchored; night scene is not a flat gradient void.
+- **Environment Motion:** Ripples/reflections continuously define the water surface; no quantifiable wind/tree-sway conclusion can be drawn here.
+- **Body / Prop Action:** One bends/tests water, pulls back, or ponders; the other returns to the dock edge and crouches to prepare. Knee bend, torso lean, and body height changes are visible.
+- **Camera:** Preserves the full action zone; pacing comes from contrasting reactions rather than continuous camera drift.
+- **Captions:** Coldness words, thought bubbles, and temperature support physical reactions; bubble opacity changes across samples, which alone cannot certify all caption phases.
+- **Transferable Method:** Differentiate characters via physical reactions to the same stimulus; anticipation pose previews the next event while captions only supplement motive.
+- **Do Not Copy:** Do not copy temperature, thought counts, or diving plots; do not add aimless hand-waving just for micro-motion.
+- **Actionable Verification for B10:** Pauses must point toward a concrete object; arm start/stop, center of gravity, and knee changes must communicate hesitation/preparation without relying solely on overhead text.
 
-### 7.5–9.50s（约略语义段）
+### 7.5–9.50 s (Approximate Semantic Segment)
 
-采样证据：7.5s、7.71s、8s、8.5s、9s、9.5s。
+Sampled evidence: 7.5 s, 7.71 s, 8 s, 8.5 s, 9 s, 9.5 s.
 
-- **构图：** 人物从桥沿进入预留的水域，空中轮廓与水面分开；入水后水面遮挡身体下部。
-- **材质 / 光照：** 深水上的白色人物、浅色浪花有清楚对比；桥和岸灯保持原位置。
-- **环境微动：** 落水引起局部浪花/水滴，之后收为角色周边水圈；环境反馈有物理事件来源。
-- **身体 / 道具动作：** 蹲身准备→离桥→空中翻转→直立入水→水花→头部回到水面；跳跃计数在实际入水后变为1。
-- **镜头：** 保留出发点到落点的空间连续性；不靠切换构图补掉中间动作。
-- **字幕：** 动作词在空中、入水等节点出现，颜色和位置指向正在发生的动作。没有音轨，屏幕拟声词不能当作实有SFX。
-- **可迁移方法：** 一个关键动作必须有可读准备、接触和环境后果；计数/特效服从实际事件。
-- **不照搬内容：** 不复制翻跟斗、拟声词或高难动作；B10普通走路不能模仿来源的夸张腾空。
-- **本片可执行核验：** 核对身体路径、支撑释放、落点与遮挡连续；Foley应在本片真实接触上对齐，不能从无声参考推定已有音效。
+- **Composition:** Character leaves dock edge into reserved water space, airborne silhouette separating from surface; after entry, water occludes the lower body.
+- **Material / Lighting:** White figure and pale splash contrast cleanly against dark water; dock and shore lights hold their positions.
+- **Environment Motion:** Entry triggers local splash/droplets that settle into rings around the character; ambient feedback has a physical event source.
+- **Body / Prop Action:** Crouch prep -> leave dock -> midair flip -> vertical entry -> splash -> head resurfacing; jump counter increments to 1 only after actual entry.
+- **Camera:** Preserves spatial continuity from takeoff to landing; does not cut framing to skip intermediate motion.
+- **Captions:** Action words appear at midair and splash nodes, with color and placement pointing to the active beat. Without an audio track, onscreen onomatopoeia cannot be treated as actual SFX.
+- **Transferable Method:** A key action must have readable preparation, contact, and environmental consequence; counters and FX obey actual events.
+- **Do Not Copy:** Do not copy somersaults, onomatopoeia, or acrobatic stunts; normal B10 walking must not imitate exaggerated leaps from sources.
+- **Actionable Verification for B10:** Verify body trajectory, support release, landing spot, and occlusion continuity; Foley must align to real contacts in our own clip rather than assuming audio from silent references.
 
-### 9.5–17.00s（约略语义段）
+### 9.5–17.00 s (Approximate Semantic Segment)
 
-采样证据：9.5s、10s、10.5s、11s、11.56s、12s、13.49s、15.42s。
+Sampled evidence: 9.5 s, 10 s, 10.5 s, 11 s, 11.56 s, 12 s, 13.49 s, 15.42 s.
 
-- **构图：** 一人留在桥上，一人在水中；同一空间里位置、身体高度和道具形成持续对照。
-- **材质 / 光照：** 暗水纹、月光、木桥与远林保持材质差异；身体附近水圈退居次要层。
-- **环境微动：** 水圈跟随入水者位置，后续恢复较平静状态；连续半径/速度仍未审。
-- **身体 / 道具动作：** 入水者先冷缩后放松、展开手臂，随后在水面活动；岸上人物继续顾虑并改变姿态，后续出现坐下/书本等状态。
-- **镜头：** 总体静镜头让两个结果同时可见；镜头存在与否不等于故事进展。
-- **字幕：** 短泡/短句对应冷→适应与继续犹豫，思考计数增加但跳跃仍为0。
-- **可迁移方法：** 后果应经历身体反应与适应，不能接触后立刻跳到总结；同一空间支持时间流逝。
-- **不照搬内容：** 不套每个故事都放两条计数器、每段都说一句或同款泡泡。
-- **本片可执行核验：** 重复/等待段必须有不同的身体、道具或关系状态；水/雨/蒸汽等微动需有来源、状态和消失原因。
+- **Composition:** One stays on the dock while one is in the water; position, body height, and props create sustained contrast in the same space.
+- **Material / Lighting:** Dark ripples, moonlight, wooden dock, and distant woods maintain material differentiation; water rings around the swimmer recede into a secondary layer.
+- **Environment Motion:** Ripples follow the swimmer's position and later settle calmer; continuous radius/speed remains unreviewed.
+- **Body / Prop Action:** Swimmer shivers first then relaxes, spreads arms, and moves across the water; dock character remains hesitant, shifts posture, and later sits/reads a book.
+- **Camera:** Mostly static camera keeps both outcomes visible simultaneously; camera movement or lack thereof does not equal story progression.
+- **Captions:** Short bubbles/lines track cold -> adaptation vs. ongoing hesitation; thought count rises while jump count stays 0.
+- **Transferable Method:** Consequences should unfold through physical reaction and adaptation rather than jumping straight from contact to summary; one space supports elapsed time.
+- **Do Not Copy:** Do not put two counters, per-beat remarks, or identical thought bubbles into every story.
+- **Actionable Verification for B10:** Repeat/wait segments must show distinct body, prop, or relationship states; micro-motions like water/rain/steam need a source, state progression, and dissipation reason.
 
-### 17–21.50s（约略语义段）
+### 17–21.50 s (Approximate Semantic Segment)
 
-采样证据：17.35s、19.27s、21.2s。
+Sampled evidence: 17.35 s, 19.27 s, 21.2 s.
 
-- **构图：** 人物和水边关系留到总结，文字占天空安全区；结果仍在画面里。
-- **材质 / 光照：** 尾段环境压暗，但月亮、水面和人物仍可辨；不是纯黑字幕页。
-- **环境微动：** 未根据低频抽帧评价最后水纹是否自然收住。
-- **身体 / 道具动作：** 一人已享受水中活动，另一人仍未行动；结论由前面的身体位置和状态兑现。
-- **镜头：** 取景关系保留，无需为收尾强制加推镜。
-- **字幕：** 总结分阶段出现，语义关键词着色；全文读速和结束前实际停留尚需正常播放。
-- **可迁移方法：** 总结不清空场景，保留已发生的结果；结尾阅读服从实际文案。
-- **不照搬内容：** 不照搬结论、角色价值判断、字幕原文与湖畔构图。
-- **本片可执行核验：** 尾段正常速度检查字幕进出可见、读完后有落点，同时人物/空间未被遮罩吞没。
+- **Composition:** Character-and-water relationship stays through the summary, with text occupying the sky safe zone; outcome remains onscreen.
+- **Material / Lighting:** Ending dims the environment while keeping moon, water surface, and figures legible—not a solid black title card.
+- **Environment Motion:** Whether final water ripples settle naturally was not judged from low-frequency samples.
+- **Body / Prop Action:** One enjoys the water while the other still has not acted; the conclusion is paid off by prior positions and states.
+- **Camera:** Framing relationships are preserved without forcing an ending push-in.
+- **Captions:** Summary enters in phases with semantic keywords colored; full reading speed and final hold time still require normal playback.
+- **Transferable Method:** Summaries should not clear the scene—retain the realized outcome and let closing readability follow actual copy.
+- **Do Not Copy:** Do not copy the conclusion text, value judgments, verbatim captions, or lakeside layout.
+- **Actionable Verification for B10:** Inspect tail at normal speed to confirm captions enter/exit cleanly and settle after reading without masks swallowing characters or space.
 
-## 夜间习惯与次日来电
+## Nighttime Habit and Morning Call
 
-### 0–2.50s（约略语义段）
+### 0–2.50 s (Approximate Semantic Segment)
 
-采样证据：0s、1s、2.5s。
+Sampled evidence: 0 s, 1 s, 2.5 s.
 
-- **构图：** 双卧室剖面、共同屋顶，人物在各自床上；上方共同时间与两侧电量建立公平对照。
-- **材质 / 光照：** 夜空、屋顶、室内墙/窗/床/木地板分层；插座和充电线是因果道具而非摆设。
-- **环境微动：** 外部夜景状态可辨，精细云/烟运动不据静帧推断。
-- **身体 / 道具动作：** 两人同时使用相似手机、相同起点；床面支撑和手机屏幕朝向建立动作意图。
-- **镜头：** 完整剖面固定视点先建立可比较空间。
-- **字幕：** 时间、电量和短句位置清晰；信息面板与相应房间对齐。
-- **可迁移方法：** 用相同起点衬出后续选择；重要道具先建立可见位置和可达关系。
-- **不照搬内容：** 不把双卧室、刷手机、同一屋顶作为新B10默认；横屏尤其不得为填空多造房间。
-- **本片可执行核验：** 若采用对比，起点与规则须可见；若单人故事，仍优先人物与关键道具，不套双房间。
+- **Composition:** Dual-bedroom cross-section under a shared roof with characters in their own beds; shared top clock and dual battery meters establish fair comparison.
+- **Material / Lighting:** Layered night sky, roof, interior walls/windows/beds/wood floors; outlets and charging cables act as causal props rather than decoration.
+- **Environment Motion:** Exterior night state is clear; fine cloud/smoke motion is not inferred from still frames.
+- **Body / Prop Action:** Both use similar phones from identical starting points; bed support and phone screen orientation establish action intent.
+- **Camera:** Full cross-section static viewpoint establishes the comparable space first.
+- **Captions:** Time, battery, and short lines are cleanly positioned; info panels align with their respective rooms.
+- **Transferable Method:** Use an identical starting point to spotlight diverging choices; key props establish visible locations and reachability early.
+- **Do Not Copy:** Do not treat dual bedrooms, phone scrolling, or a shared roof as B10 defaults; landscape especially must not invent extra rooms just to fill width.
+- **Actionable Verification for B10:** If using comparison, starting state and rules must be visible; for single-character stories, prioritize character and key props rather than forcing dual rooms.
 
-### 2.5–6.50s（约略语义段）
+### 2.5–6.50 s (Approximate Semantic Segment)
 
-采样证据：2.5s、3.5s、4.5s、5.5s、6.5s。
+Sampled evidence: 2.5 s, 3.5 s, 4.5 s, 5.5 s, 6.5 s.
 
-- **构图：** 两边人物占位保持不变，手机、插座和床提供足够的因果链；环境未靠换房间制造进展。
-- **材质 / 光照：** 一侧手机屏幕光，另一侧充电绿光/睡眠状态；夜色逐步向清晨变化，窗外与室内光响应。
-- **环境微动：** 天空和窗外亮度改变，天色承担时间后果；云/烟逐帧质量尚未审。
-- **身体 / 道具动作：** 一人继续刷屏，一人连接电源后入睡；手机电量开始分岔，睡姿与手持姿态不同。
-- **镜头：** 稳定视点中用状态累积推进；没有证据要求每个语义段换镜。
-- **字幕：** 时间、电量随选择发展；简短强调跟随当前状态。
-- **可迁移方法：** 时间推进应让环境、身体/道具共同改变，不能只修改时钟数字。
-- **不照搬内容：** 不抄电量数据或相同日夜速度；日出不是所有B10必须有的效果。
-- **本片可执行核验：** 时间流逝有剧情作用时，至少能指出相关环境和行为状态的真实变化；所有变化仍服从主视觉。
+- **Composition:** Both characters hold their spatial slots while phones, outlets, and beds supply a sufficient causal chain; progress does not rely on changing rooms.
+- **Material / Lighting:** Phone screen glow on one side vs. charging green light/sleeping state on the other; night gradually shifts toward dawn with exterior and interior lighting responding.
+- **Environment Motion:** Sky and window brightness shift so sky color carries the consequence of elapsed time; per-frame cloud/smoke quality not yet reviewed.
+- **Body / Prop Action:** One keeps scrolling while the other plugs in and sleeps; battery levels diverge alongside different sleeping vs. phone-holding postures.
+- **Camera:** State accumulates within a steady viewpoint; no evidence requires cutting every semantic segment.
+- **Captions:** Clock and battery advance with choices; brief emphasis follows current state.
+- **Transferable Method:** Time progression should alter environment, body, and props together rather than changing clock digits alone.
+- **Do Not Copy:** Do not copy exact battery percentages or day/night speed; sunrise is not mandatory for every B10 piece.
+- **Actionable Verification for B10:** Whenever elapsed time matters to the plot, point to real changes in environment and behavior; all changes remain subordinate to the main visual subject.
 
-### 6.5–9.20s（约略语义段）
+### 6.5–9.20 s (Approximate Semantic Segment)
 
-采样证据：6.5s、7.5s、8.5s、8.8s、9.2s。
+Sampled evidence: 6.5 s, 7.5 s, 8.5 s, 8.8 s, 9.2 s.
 
-- **构图：** 日光窗和人物保持左右对应，床和地面提供将要起床的可走空间。
-- **材质 / 光照：** 室外转为亮蓝/暖色天际、太阳光晕；窗内地面出现方向明确的光区，而非全图统一调亮。
-- **环境微动：** 夜→晨明确可见；不把它误标为听到清晨环境声。
-- **身体 / 道具动作：** 持续刷屏者有疲惫/手机碰脸等小后果，休息者仍睡；电量一侧接近耗尽，另一侧充满。
-- **镜头：** 空间锚点固定，让观众比较整晚的状态差。
-- **字幕：** 清晨/电量等提示在天空留白处，对照色与角色所属侧一致。
-- **可迁移方法：** 用小后果铺垫大转折；环境光必须来自真实窗户/灯源，并和时间状态相符。
-- **不照搬内容：** 不复制手机砸脸或每次字幕都变色；不要用猛烈全屏闪光替代疲惫表演。
-- **本片可执行核验：** 暗部/亮部均能看见人物动作；新状态要在灯光与身体中可读，而非靠说明补全。
+- **Composition:** Daylight windows and characters stay aligned left/right; beds and floors provide walkable space for getting up.
+- **Material / Lighting:** Exterior turns bright blue/warm horizon with sun glow; directional light pools hit interior floors instead of uniform whole-frame brightening.
+- **Environment Motion:** Night-to-morning shift is clearly visible; do not mislabel this as hearing morning ambience.
+- **Body / Prop Action:** Continuous scroller suffers fatigue/phone-to-face consequences while sleeper rests; one battery nears empty while the other hits full.
+- **Camera:** Anchored spatial framing lets viewers compare the overnight state gap.
+- **Captions:** Morning/battery prompts sit in open sky, color-coded to each character's side.
+- **Transferable Method:** Foreshadow major turns with small consequences; ambient light must originate from real windows/lamps and match time state.
+- **Do Not Copy:** Do not copy phone-dropping-on-face gags or recoloring every caption; do not replace fatigue acting with harsh full-screen flashes.
+- **Actionable Verification for B10:** Character actions remain readable in both shadow and highlight; new states must read through lighting and posture rather than explanatory text alone.
 
-### 9.2–10.80s（约略语义段）
+### 9.2–10.80 s (Approximate Semantic Segment)
 
-采样证据：9.2s、9.6s、10s、10.4s、10.8s。
+Sampled evidence: 9.2 s, 9.6 s, 10 s, 10.4 s, 10.8 s.
 
-- **构图：** 来电触发两侧反应；人物从床上伸手、起身，保持各自房间边界。
-- **材质 / 光照：** 手机附近局部光与小震动线强调触发，窗光持续，不重新布置整个环境。
-- **环境微动：** 震动线是事件标记；有无真实手机震动/铃声不可从无音轨文件推断。
-- **身体 / 道具动作：** 同一来电，一人立即回应并离床，另一人迟滞/慌张；从躺姿到坐/站姿身体高度和脚的支撑都改变。来源包含夸张跃身，不能直接视作自然步态范本。
-- **镜头：** 仍保留双方全身反应；没有靠单一手腕摆动独立完成起床。
-- **字幕：** 来电语义句与局部短词分层，字幕与人物反应处于同一语义段；完整入场、强调与退出过程未审。
-- **可迁移方法：** 同一刺激造成不同全身反应；先设计完整关键姿态，再解算接触/握持。
-- **不照搬内容：** 不复制抛身、跳跃式起床或不合物理的快移；B10以已确认雨站V3自然动作标准复核。
-- **本片可执行核验：** 对起身记录支撑变化、脚落地、重心移交与手持一致；连续看动作，不以固定骨长通过代替自然度。
+- **Composition:** Incoming call triggers reactions on both sides; characters reach and get out of bed within their room boundaries.
+- **Material / Lighting:** Local phone glow and small vibration lines emphasize the trigger while window light continues without re-staging the scene.
+- **Environment Motion:** Vibration lines act as event markers; actual phone buzz or ringtone cannot be inferred from a trackless file.
+- **Body / Prop Action:** On the same call, one responds immediately and leaves bed while the other lags/panics; body height and foot support change from lying to sitting/standing. Source contains exaggerated leaping-up motion and cannot serve directly as a natural gait exemplar.
+- **Camera:** Keeps full-body reactions for both sides visible; getting up is not faked by waving a single wrist.
+- **Captions:** Call semantic line and local short words are layered within the same segment as character reactions; full entry, emphasis, and exit curves were not reviewed.
+- **Transferable Method:** One stimulus produces contrasting full-body reactions; design complete key poses before solving contacts/grips.
+- **Do Not Copy:** Do not copy body-flinging, leaping get-ups, or unphysical fast moves; re-verify B10 against the confirmed Rain Station V3 natural motion standard.
+- **Actionable Verification for B10:** Log support changes, foot landing, weight transfer, and consistent grip for get-ups; inspect motion continuously rather than substituting fixed bone-length checks for naturalness.
 
-### 10.8–14.00s（约略语义段）
+### 10.8–14.00 s (Approximate Semantic Segment)
 
-采样证据：10.8s、11.2s、11.6s、12s、12.4s、12.8s、13s、13.5s、14s。
+Sampled evidence: 10.8 s, 11.2 s, 11.6 s, 12 s, 12.4 s, 12.8 s, 13 s, 13.5 s, 14 s.
 
-- **构图：** 一人从床移向插座，另一人拿手机走动/回应；行动路线与充电目标都在已建立的屋内。
-- **材质 / 光照：** 地板、床沿、墙上插座与窗光做接触/遮挡参照；道具是可用空间的一部分。
-- **环境微动：** 提示线/短词随事件退去；其精确尾音不存在，只有文字。
-- **身体 / 道具动作：** 低电一侧手机熄灭，慌张下床/找插座，之后插上；另一侧顺利接听。失败真正改变道具状态与路线。
-- **镜头：** 完整路线优先；参考中夸张跨步/腾空只说明动作意图，不作为B10足底验收豁免。
-- **字幕：** 状态词与手机耗电、接通、补救结果对应；不会单靠一条旁白讲失败。
-- **可迁移方法：** 后果必须改变动作决策；把失败→补救落实到身体路径、物体状态和接触节点。
-- **不照搬内容：** 不照搬错过来电、插座位置和对话；不把拟声文字当已有动作声。
-- **本片可执行核验：** 核对所有真实行走区间的连续root轨迹、支撑脚/脚掌滚动、起步收步，以及手持物实际变换。
+- **Composition:** One moves from bed toward the outlet while the other walks/responds with phone in hand; both travel paths and charging target sit inside established rooms.
+- **Material / Lighting:** Floor, bed edge, wall outlet, and window light serve as contact/occlusion references; props are functional parts of the usable space.
+- **Environment Motion:** Cue lines/short words recede after the event; no exact sound tail exists—only text.
+- **Body / Prop Action:** Low-battery phone dies, forcing a frantic trip off bed to find the outlet and plug in; the other answers smoothly. Failure genuinely alters prop state and travel path.
+- **Camera:** Full path priority; exaggerated strides/airtime in the reference only illustrate action intent and do not exempt B10 foot-contact checks.
+- **Captions:** Status words map to battery death, call connection, and recovery outcome rather than narrating failure with a single voiceover line.
+- **Transferable Method:** Consequences must alter action decisions; ground failure -> recovery in physical travel paths, object states, and contact nodes.
+- **Do Not Copy:** Do not copy missed-call plots, outlet placements, or dialogue; do not treat onomatopoeia text as existing action audio.
+- **Actionable Verification for B10:** Verify continuous root trajectories, support-foot/foot-roll, start/stop steps, and actual held-object transitions across all genuine walking segments.
 
-### 14–17.97s（约略语义段）
+### 14–17.97 s (Approximate Semantic Segment)
 
-采样证据：14s、15s、16s、17s。
+Sampled evidence: 14 s, 15 s, 16 s, 17 s.
 
-- **构图：** 结尾仍保留两个房间、人物与结果，摘要进入画面上部；空间没有突然消失。
-- **材质 / 光照：** 结尾压暗对比，但亮窗、白色角色和关键家具可识别；环境继续承接早晚选择。
-- **环境微动：** 静态样本不能证明末尾微动收束、尾帧是否有瞬跳。
-- **身体 / 道具动作：** 两边不同结局成为总结依据；人物结果先于金句。
-- **镜头：** 固定构图可以完成结尾，镜头感来自明确的信息层级与状态推进。
-- **字幕：** 收尾文字叠在已完成结果上，语义关键词有强调；完整阅读时间需实际1×回放。
-- **可迁移方法：** 保留结果画面，让最后一句提炼因果；不把结尾改成脱离故事的片名页。
-- **不照搬内容：** 不复制结尾原文、左右价值判断或固定时长。
-- **本片可执行核验：** 逐句核对语义、实际安全区与读速；最后一帧仍有可读角色/空间，不以黑场遮未收好的姿态。
+- **Composition:** Ending retains both rooms, characters, and outcomes while summary enters upper frame; space does not abruptly vanish.
+- **Material / Lighting:** Ending lowers contrast slightly while keeping bright windows, white figures, and key furniture legible; environment continues carrying morning vs. night choices.
+- **Environment Motion:** Static samples cannot prove how ending micro-motion settles or whether the final frame jumps.
+- **Body / Prop Action:** Contrasting outcomes on both sides anchor the takeaway; character results precede the closing maxim.
+- **Camera:** Static framing can carry an ending; camera feel comes from clear information hierarchy and state progression.
+- **Captions:** Closing text overlays the realized outcome with semantic keywords highlighted; full reading time requires actual 1× playback.
+- **Transferable Method:** Keep the outcome scene visible and let the final line distill causality; do not turn the ending into a story-detached title card.
+- **Do Not Copy:** Do not copy verbatim ending lines, left/right value judgments, or fixed duration.
+- **Actionable Verification for B10:** Check semantics, actual safe zone, and reading speed line by line; final frame still shows readable character/space rather than hiding an unfinished pose behind a black screen.
 
-## 对当前 B10 的核验口径
+## Verification Criteria Applied to Current B10
 
-以下复用已存B10标准，给出可执行观察问题；不新增通用机械时长、次数或运镜数量。
+Reuses existing B10 standards to supply actionable observation questions without inventing generic rules for duration, rep counts, or camera moves.
 
-| 方面 | 必须在画面 / 声音中实现的效果 | 如何核验 |
-| --- | --- | --- | --- |
-| 事件与因果 | 每个本片语义段对应一条可见身体/道具事件，覆盖准备、动作/接触、后果、反应与回位或有理由停顿；去掉字幕仍能辨认主事件。 | 沿时间线逐条登记实际成片区间并正常速度观察；没有新状态的重复不得仅凭字幕/计数/缩放算通过。 |
-| 空间与材质 | 先让人找到人物、目标和支撑面；背景以低对比材质、局部来源光、前中后景完成生活空间。 | 在实际播放尺寸核对首中尾及关键接触；无关房间/家具不得抢主视觉，也不能退成空渐变。 |
-| 光照与环境微动 | 每个变化有来源和剧情理由；时光推进若重要，环境状态与信息面板互相印证。 | 记清哪一盏灯/哪一扇窗/哪次接触驱动变化；检查停顿与循环，不要求所有段落持续运动。 |
-| 肢体与支撑 | 完整姿态先于IK；手臂有合理起止，握持点、可达性、身体承重与遮挡一致。 | 正常速度全事件观察，辅助接触帧定位；姿态通过不能由骨长数值或用户对旧片的认可代替。 |
-| 步态 | 有走路就逐段检查连续身体轨迹、支撑转移、足底滚动、摆动脚净空、自然膝肘与完整起停。 | 从实际MP4确认所有行走区间；画面脚固定但世界坐标滑动、走一步停一下、root停而腿继续均不得通过。 |
-| 镜头 | 先维持行动空间；新信息/后果/选择需要时才推进、跟随、插入或重构图，静镜头可以合格。 | 检查镜头是否增加理解，是否切断动作或让背景成为主视觉；不以运镜数量评分，也不强制不断漂移。 |
-| 字幕与细节提示 | 按语义断句与本片阅读时间排版；每次实际换句有可见入场/强调/退出后稳定阅读，最多两行，关键动作不被遮。 | 在实际编码上逐条检查字形、安全区、关键词与动作一致；逐笔/文字参数存在不等于成片可见。 |
-| 最终声音 | B10无旁白默认不等于静音；BGM、动作Foley、环境声按本片共用事件节点齐备。 | 这些参考均无音轨，只能研究画面；本片另做最终编码音轨听审，不能拿屏幕拟声词当实有声音。 |
+| Area | Required Effect in Picture / Audio | How to Verify |
+| --- | --- | --- |
+| Events & Causality | Each semantic segment maps to a visible body/prop event covering prep, action/contact, consequence, reaction, and return or motivated pause; main event stays readable with captions hidden. | Register actual deliverable intervals along the timeline and watch at normal speed; repetitions with no new state cannot pass via captions, counters, or scaling alone. |
+| Space & Materials | Viewers immediately locate character, target, and support surfaces; background forms a lived-in space using low-contrast textures, local source lights, and foreground/midground/background depth. | Inspect start, middle, end, and key contacts at actual playback size; irrelevant rooms/furniture must not steal primary focus, nor degrade into empty gradients. |
+| Lighting & Ambient Motion | Every change has a source and narrative reason; when time passage matters, environmental state and info panels corroborate each other. | Track which lamp, window, or contact drives each change; check pauses and loops without demanding constant motion in every segment. |
+| Limbs & Support | Full pose precedes IK; arms have plausible starts and stops; grip points, reachability, body weight support, and occlusion stay consistent. | Observe all events at normal speed supplemented by contact-frame pinning; pose approval cannot be substituted by bone-length numbers or user approval of older clips. |
+| Gait | Wherever walking occurs, check continuous body trajectory, weight transfer, foot roll, swing-foot clearance, natural knees/elbows, and complete starts/stops segment by segment. | Confirm all walking intervals from the actual MP4; screen-pinned feet with world-space sliding, walk-one-step-and-stop, or legs moving while root stalls all fail. |
+| Camera | Preserve action space first; push in, follow, insert, or reframe only when new info, consequences, or choices demand it—static shots can pass. | Check whether camera moves aid comprehension rather than severing actions or making background the main subject; never score by move count or force constant drift. |
+| Captions & Detail Prompts | Break lines by semantics and format for clip reading time; each real line change shows visible entry/emphasis/exit plus steady read window, max two lines, never occluding key action. | Inspect glyph rendering, safe zones, keywords, and action alignment directly on actual encodes; existing stroke/text parameters do not guarantee onscreen legibility. |
+| Final Audio | B10 having no voiceover does not default to silence; BGM, action Foley, and ambience must align with shared clip event nodes. | These references lack audio tracks and inform visuals only; run dedicated listening on our final encoded audio tracks and never treat onscreen onomatopoeia as real sound. |
 
-## 尚未覆盖，不能写成通过
+## Uncovered Scope (Cannot Be Marked Pass)
 
-- 本报告是覆盖语义段的抽帧/动作关键帧对照。未声称在播放器中完成三条参考全片1×连续审看；不能据此评价全部动作速度、镜头缓动、字幕完整进出、循环接缝或逐帧稳定性。
-- 三条参考已核验的实际MP4均只有视频流。音轨听审不适用于这些来源；其配乐、音色、Foley与环境声均未知。屏幕上的拟声词仅为视觉文字。
-- 表内时间边界是语义分析分段，不是精确剪辑点；没有将参考动作时长、循环次数、镜头数量或停顿长度新增为B10通用硬阈值。
-- 旧抽帧按原目录复用并保存当前文件哈希；新关键帧由已核对同hash的源副本提取。没有宣称逐一再生成/逐像素验证全部历史JPEG。
-- 本报告只提供B10已存制作/动作标准的参考依据与审片问题，不为四条B10候选成片填pass，不代替六项验收、最终编码听审、许可核验或用户发布批准。
-- 部分来源有夸张腾空、急速变姿等表现；本报告提取意图/因果方法，不把这些动作原样复制，也不以来源为由降低B10已确认的自然肢体和步态要求。
+- This report compares extracted frames and key action frames across semantic segments. It does not claim full 1× continuous playback review of the three references in a player; full motion speed, camera easing, complete caption entry/exit, loop seams, and frame-by-frame stability cannot be judged from this alone.
+- All three verified reference MP4s contain video streams only. Audio listening checks do not apply to these sources; their music, timbres, Foley, and ambience are unknown. Onscreen onomatopoeia is visual text only.
+- Time boundaries in the tables are semantic analysis segments, not exact edit points; reference action durations, rep counts, shot counts, or pause lengths are not added as generic hard thresholds for B10.
+- Older extracted frames were reused from their original directories with current file hashes saved; new keyframes were extracted from hash-verified source copies. No claim is made of regenerating or pixel-verifying every historical JPEG individually.
+- This report provides reference rationale and review questions grounded in existing B10 production/motion standards; it does not fill `pass` for the four B10 candidate deliverables, nor replace the six acceptance gates, final encoded listening, license verification, or user release approval.
+- Some sources exhibit exaggerated airtime and rapid pose snaps; this report extracts intent and causal methods without copying those motions verbatim or relaxing B10's confirmed natural limb and gait requirements.
 
-独立成片审片须绑定其实际MP4 SHA256，逐事件记录全片1×覆盖与结论；最终声音听审独立记录。以上证据只能支持参考研究完成。
+Independent deliverable reviews must bind to each clip's actual MP4 SHA256 and log full 1× coverage and verdicts per event; final audio listening is recorded separately. This evidence supports completion of reference research only.

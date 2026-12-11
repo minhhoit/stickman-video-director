@@ -2,7 +2,7 @@
   "version": "V30",
   "status": "approved",
   "created_at": "2026-11-13T05:49:15.638148+00:00",
-  "request": "看看竖版的效果",
+  "request": "Let's see how the portrait version looks",
   "video": "source-project/outputs/battery-recharge/portrait-v30/battery-recharge-portrait-v30.mp4",
   "sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50",
   "folder": "source-project/outputs/battery-recharge/portrait-v30",
@@ -47,7 +47,7 @@
   "review_artifacts": "source-project/work/battery-portrait-v30/encoded-process/manifest.json",
   "user_acceptance": {
     "status": "approved",
-    "user_quote": "可以的",
+    "user_quote": "This works",
     "scope": "V30 complete native 9:16 video as delivered, including portrait composition, subtitle reflow and preserved approved audio.",
     "video_sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50",
     "recorded_at": "2026-11-13T05:50:31.604008+00:00"

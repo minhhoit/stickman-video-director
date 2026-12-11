@@ -1,29 +1,29 @@
 # Warm Dinner V7 — no voice-over, sound and picture together
 
-16秒，9:16，1080×1920，60fps。V7仅按确认预览减轻顶部遮罩：峰值透明度171→90，范围286→220逻辑单位，并改为暖褐色渐变。没有配音；成片含原创背景乐、同步音效及低电平室内环境声。
+16 seconds, 9:16, 1080×1920, 60fps. V7 only lightens the top shade per the confirmed preview: peak alpha 171→90, range 286→220 logical units, and switched to a warm brown gradient. No voice-over; the final film includes original background music, synchronized sound effects, and low-level room ambience.
 
-叙事沿用“再看一条 → 三次滑动，饭菜变凉 → 放下手机 → 收尾文案”。人物保留柔白色、固定躯干/手臂比例和坐姿支撑；增加了看向碗的反应及滑动时的点头。局部动作线、钟表提示、信息框和字幕强调共用声音的时间节点。
+The narrative follows "Just one more → three swipes, dinner cools down → set the phone down → closing copy." The character keeps soft white tones, fixed torso/arm proportions, and seated posture support, with added reaction glances toward the bowl and nods while scrolling. Local motion lines, clock prompts, info boxes, and caption highlights share the exact sound cue timestamps.
 
-音乐使用本项目既有的原创代码乐器音色，按本片动作重新编排。三次递进滑动相隔一个音乐小节；饭凉时收掉节奏，扣手机时突出塑料/玻璃与木桌的接触，随后用温和和弦支持结尾。所有音效在本地合成，无外部录音、歌曲采样或云端调用。
+The music uses the project's existing original code-synthesized instrument timbres, rearranged around this film's actions. Three progressive swipes are spaced one musical bar apart; the rhythm drops out when dinner goes cold, the plastic/glass-on-wood contact stands out when the phone is placed down, and a warm chord supports the ending. All sound effects are synthesized locally with no external recordings, song samples, or cloud calls.
 
-- `warm-dinner-no-vo-16s.mp4`：带音乐和音效的成片
-- `audio.wav`：48kHz/24-bit立体声母带
-- `audio/music.wav`、`effects.wav`、`ambience.wav`：对齐的混音前分轨
-- `script.md`、`storyboard.jpg`：脚本和实际视频抽帧
-- `timeline.json`：字幕、动作、音乐及接触点的公共时间线
-- `audio-cues.json`、`audio-contract.json`、`audio-sources.json`：音效点、混音约定和素材来源
-- `validation.json`、`audio/audio-report.json`：画面及音频测量记录
-- `sound-captions.srt`：可选音效字幕，不烧入画面
-- `source.zip`：源码、字体、时间线及文档
+- `warm-dinner-no-vo-16s.mp4`: Final film with music and sound effects
+- `audio.wav`: 48kHz / 24-bit stereo master
+- `audio/music.wav`, `effects.wav`, `ambience.wav`: Aligned pre-mix stems
+- `script.md`, `storyboard.jpg`: Script and actual video frame grabs
+- `timeline.json`: Shared timeline for captions, actions, music, and contact points
+- `audio-cues.json`, `audio-contract.json`, `audio-sources.json`: Sound cue points, mix contract, and audio provenance
+- `validation.json`, `audio/audio-report.json`: Visual and audio measurement records
+- `sound-captions.srt`: Optional SFX captions, not burned into the video
+- `source.zip`: Source code, font, timeline, and documentation
 
-重建需要Python 3、FFmpeg，以及Python依赖：
+Rebuilding requires Python 3, FFmpeg, and Python dependencies:
 
 ```sh
 python3 -m pip install -r requirements.txt
 python3 build_video.py
 ```
 
-视频绘制和声音可单独生成：
+Picture and audio can also be generated separately:
 
 ```sh
 python3 animation/render.py --output picture.mp4
@@ -31,6 +31,6 @@ python3 make_audio.py
 python3 build_video.py --reuse-picture --reuse-audio
 ```
 
-混音前分轨从零秒开始，长度一致，求和得到 `audio/mix-unmastered.wav`。母带另外做响度归一化；这些分轨可用于继续调整音乐和音效的比例。V7逐字节复用V6的音乐、音效、环境声和母带；音频测量记录沿用这些相同素材的V6结果，成片会核对AAC音频包指纹一致。项目采用约-16 LUFS、峰值低于-2 dBTP的工作目标，不宣称是平台强制标准。测量和同步检查可自动完成，手机外放或耳机的实际听感仍需人工审片。
+Pre-mix stems start at 0s, match in length, and sum to `audio/mix-unmastered.wav`. The master applies separate loudness normalization; these stems can be used to further adjust music and SFX balance. V7 reuses V6's music, SFX, ambience, and master byte-for-byte; audio measurement records retain the V6 results for these identical assets, and the final film verifies matching AAC packet fingerprints. The project uses a working target around -16 LUFS and below -2 dBTP without claiming any mandatory platform standard. Measurements and sync checks run automatically, while actual listening on phone speakers or headphones still requires human review.
 
-Poppins字体授权见 `animation/assets/fonts/OFL-Poppins.txt`。
+Poppins font license is in `animation/assets/fonts/OFL-Poppins.txt`.

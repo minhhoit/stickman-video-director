@@ -1,11 +1,11 @@
-# 雨站 V3 · B10 补充动作参考
+# Rain Stop V3 · B10 Supplemental Motion Reference
 
-用户已确认本版动作与步态效果。此参考补充完整姿态、可见因果、连续步行、足底滚动、持伞接触与稳定收步；不限定新故事颜色或场景，也不替换主页及原四条样片。
+The user confirmed the acting and gait results of this version. This reference supplements full-body posture, visible cause-and-effect, continuous walking, heel-to-toe foot roll, umbrella-holding contact, and steady step recovery; it does not lock new stories to a specific palette or scene, nor does it replace the homepage or the four primary reference films.
 
-- `reference.mp4`：已确认的10秒 9:16 成片，1080×1920、60fps，保留原声音。
-- `source/`：实际画面源码与 Poppins 字体/OFL；`01-rain/stems/` 保留 music/sfx/ambience/mix、来源与原测量记录。随包分轨有相对路径与指纹，可直接编辑/混音；原音频合成配方未随此画面回放目录归档，不宣称配方级重生成。
-- `review/user-acceptance.json`：与本次 MP4 指纹绑定的用户反馈。其他 review 文件是历史技术定位资料，可能包含原工程路径，不能充当完整感官验收。
+- `reference.mp4`: Confirmed 10-second 9:16 final film, 1080×1920, 60fps, retaining original audio.
+- `source/`: Actual visual source code and Poppins font/OFL; `01-rain/stems/` preserves `music`/`sfx`/`ambience`/`mix`, provenance, and original measurement records. Bundled stems include relative paths and fingerprints and can be edited/remixed directly; the original audio synthesis recipe is not archived in this visual replay directory, so recipe-level regeneration is not claimed.
+- `review/user-acceptance.json`: User feedback bound to this MP4's fingerprint. Other review files are historical technical locating records that may contain original project paths and cannot serve as complete sensory acceptance.
 
-复制本目录到已安装 Skill 以外的工程后，可用 Python3、Pillow、NumPy、FFmpeg/FFprobe 运行 `python3 source/render.py 01-rain --width 1080 --fps 60`。输出为工程内 `01-rain/preview.mp4`，使用随包的 mix.wav。此命令只复现雨站参考，不是任意新故事生成器；其他场景定义仅供代码研究，未附其音轨或新的验收。重新编码的文件须重新绑定审核指纹，不承诺二进制完全相同。
+After copying this directory outside the installed Skill into a separate project, you can run `python3 source/render.py 01-rain --width 1080 --fps 60` using Python 3, Pillow, NumPy, and FFmpeg/FFprobe. It outputs `01-rain/preview.mp4` inside that project using the bundled `mix.wav`. This command reproduces only the Rain Stop reference and is not an arbitrary new-story generator; other scene definitions are for code study only and include neither their audio tracks nor new acceptance. Re-encoded files must have their review fingerprints rebound and are not guaranteed binary-identical.
 
-回放前先检查源码；制作新故事按动作标准重新设计。认可范围不包含其他测试片、原四片全部六项记录、最终音轨实听或发布授权。
+Inspect the source code before playback; design new stories fresh per the performance standard. This acceptance scope does not cover other test clips, the full six-gate records of the primary four films, final encoded audio listening, or publication authorization.

@@ -12,7 +12,7 @@ root = Path(__file__).resolve().parents[1]
 cn = (root / "README.zh-CN.md").read_text()
 source = (root / "README.md").read_text()
 navigation = (
-    ("en", "🇺🇸 EN"), ("zh-CN", "🇨🇳 简中"), ("ja", "🇯🇵 日本語"),
+    ("en", "🇺🇸 EN"), ("zh-CN", "🇨🇳 Simplified Chinese"), ("ja", "🇯🇵 日本語"),
     ("ko", "🇰🇷 한국어"), ("fr", "🇫🇷 FR"), ("pt-BR", "🇧🇷 PT-BR"),
     ("tr", "🇹🇷 TR"), ("id", "🇮🇩 ID"), ("es", "🇪🇸 ES"),
 )
@@ -38,12 +38,12 @@ assert "For your first video, see the [detailed tutorial on X](https://x.com/Ave
 
 # User-approved hero copy; publication and integration use their actual style counts.
 approved_localized_hero = {
-    'zh-CN': ('**用全自动火柴人动画，规模化量产你的无人出镜频道。**',
-        '**发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>\n脚本、配音、字幕与音效全包 · 20 款实操验证的画风 · 支持 Claude Code、Codex 等',
-        '💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片',
-        '**告别繁琐动效手搓，不交每月几十刀的软件订阅税。日更内容，轻松无压力。**',
-        '[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)',
-        '*⭐ 欢迎点亮 Star，第一时间解锁最新画风与功能更新！*'),
+    'zh-CN': ('**Scale your faceless channel with automated stickman animations.**',
+        '**Send your AI agent one message — get back a finished stickman video.**<br>\nScript, voiceover, captions & sound · 20 battle-tested styles · For Claude Code, Codex & more',
+        '💬 One message → ✅ Approve script & preview → 🎬 Finished video',
+        '**No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**',
+        '[Quick Start](#quick-start) · [X Tutorial](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)',
+        '*⭐ Star this repo to unlock new styles & features as they drop!*'),
     'ja': ('**自動化された棒人間アニメーションで、顔出しなしチャンネルを規模化・量産へ。**',
         '**AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>\n台本・音声・字幕・効果音までおまかせ · 実戦検証済みの20画風 · Claude Code・Codex 対応',
         '💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画',
@@ -225,7 +225,7 @@ for name in selected:
     assert "- [ ] **🔥 20,000 Stars**" in roadmap, (name, "current highlighted 20,000-Star milestone")
     milestone_blocks = re.split(r"(?=^- \[[x ]\] \*\*)", roadmap, flags=re.M)[1:]
     assert [len(re.findall(r"^  - ", block, re.M)) for block in milestone_blocks] == [0, 0, 0, 2, 3], (name, "two 10,000-Star and three 20,000-Star deliverables")
-    mode_names = ("模型引擎", "代码引擎") if active == "zh-CN" else ("Model Engine", "Code Engine")
+    mode_names = ("Model Engine", "Code Engine")
     for token in mode_names:
         assert token in roadmap, (name, "roadmap deliverable", token)
     for token in ("1,000", "774", "31", "85"):
@@ -236,8 +236,8 @@ for name in selected:
     assert "](skills/directing-stickman-videos/references/b-audio-library.md)" in shared_deliverables[1], (name, "bundled sound library guide")
     assert not re.match(r"\[[xX ]\]\s", shared_deliverables[1]), (name, "no redundant nested sound-library checkbox")
     assert "Content" not in shared_deliverables[1], (name, "no unconditional Content ID guarantee")
-    studio_name = "Stickman AI 视频工作台" if name == "README.zh-CN.md" else "Stickman AI Studio"
-    autopilot_name = "频道自动驾驶" if name == "README.zh-CN.md" else "Channel Autopilot"
+    studio_name = "Stickman AI Studio"
+    autopilot_name = "Channel Autopilot"
     assert autopilot_name in milestone_blocks[4], (name, "20,000-Star batch production deliverable")
     assert studio_name in milestone_blocks[4], (name, "20,000-Star studio deliverable")
     assert "api.star-history.com/svg" in roadmap, (name, "chart after roadmap and before styles")
@@ -250,7 +250,7 @@ for name in selected:
     assert "https://telegram.me/CrazyKaomei" not in community, (name, "personal contact belongs in project support")
     invitations = {
         "en": "Got a style idea or want to get featured? Join our [Telegram Community](https://telegram.me/stickmanskill):",
-        "zh-CN": "想推荐画风，或让你的频道获得展示？欢迎加入[官方 Telegram 交流群](https://telegram.me/stickmanskill)。",
+        "zh-CN": "Got a style idea or want to get featured? Join our [Telegram Community](https://telegram.me/stickmanskill):",
         "ja": "スタイルのアイデアや、作品紹介のご希望はありますか？[Telegram コミュニティ](https://telegram.me/stickmanskill)にご参加ください：",
         "ko": "스타일 아이디어가 있거나 작품을 소개하고 싶으신가요? [Telegram 커뮤니티](https://telegram.me/stickmanskill)에 참여하세요:",
         "fr": "Une idée de style ou envie d’être mis à l’honneur ? Rejoignez notre [communauté Telegram](https://telegram.me/stickmanskill) :",
@@ -294,7 +294,7 @@ for name in selected:
         for number in range(1, sum(style.startswith(series.lower()) for style in card_ids) + (2 if series == "B" else 1))
     ]
     assert style_ids == expected_style_ids, (name, "published style catalog and B teaser")
-    teaser_labels = {"en": "Coming soon…", "zh-CN": "待更新…", "ja": "近日公開…", "ko": "곧 공개…", "fr": "Bientôt disponible…", "pt-BR": "Em breve…", "tr": "Yakında…", "id": "Segera hadir…", "es": "Próximamente…"}
+    teaser_labels = {"en": "Coming soon…", "zh-CN": "Coming soon…", "ja": "近日公開…", "ko": "곧 공개…", "fr": "Bientôt disponible…", "pt-BR": "Em breve…", "tr": "Yakında…", "id": "Segera hadir…", "es": "Próximamente…"}
     verify_next_style_teasers(text, name, gallery_styles, teaser_labels[active])
     a7 = section(text, "a7", '<a id="a8"></a>')
     assert len(re.findall(r"^- \*\*", a7, re.M)) == 2, (name, "A7 highlights and use cases")
@@ -400,8 +400,8 @@ for name in selected:
     assert len(re.findall(r"^- \*\*", b5, re.M)) == 3, name
     assert all(token in b5 for token in ("The Pharaoh 3", "Claire", "Crazy Mei")), name
     assert b5.count('<th width="50%"') == 2 and b5.count('width="360"') == 2, name
-    host_terms = {"en": "Animated presenter", "zh-CN": "动画主讲", "ja": "アニメの語り手", "ko": "애니메이션 진행자", "fr": "Présentateur animé", "pt-BR": "Apresentador animado", "tr": "Animasyonlu sunucu", "id": "Pembawa acara animasi", "es": "Presentador animado"}
-    rights_terms = {"en": "Using a well-known character requires permission", "zh-CN": "使用知名角色需获得授权", "ja": "有名なキャラクターを使う場合は許諾が必要", "ko": "유명 캐릭터를 사용하려면 허가가 필요", "fr": "l’utilisation de personnages connus nécessite une autorisation", "pt-BR": "o uso de personagens conhecidos exige autorização", "tr": "tanınmış karakterleri kullanmak için izin gerekir", "id": "penggunaan karakter terkenal memerlukan izin", "es": "El uso de personajes conocidos requiere autorización"}
+    host_terms = {"en": "Animated presenter", "zh-CN": "Animated presenter", "ja": "アニメの語り手", "ko": "애니메이션 진행자", "fr": "Présentateur animé", "pt-BR": "Apresentador animado", "tr": "Animasyonlu sunucu", "id": "Pembawa acara animasi", "es": "Presentador animado"}
+    rights_terms = {"en": "Using a well-known character requires permission", "zh-CN": "Using a well-known character requires permission", "ja": "有名なキャラクターを使う場合は許諾が必要", "ko": "유명 캐릭터를 사용하려면 허가가 필요", "fr": "l’utilisation de personnages connus nécessite une autorisation", "pt-BR": "o uso de personagens conhecidos exige autorização", "tr": "tanınmış karakterleri kullanmak için izin gerekir", "id": "penggunaan karakter terkenal memerlukan izin", "es": "El uso de personajes conocidos requiere autorización"}
     assert host_terms[active] in b5, (name, "localized animated host caption")
     introduction = b5.split('<table', 1)[0]
     assert rights_terms[active] in introduction, (name, "inline localized rights reminder")
@@ -418,7 +418,7 @@ for name in selected:
     # The approved gallery uses story titles instead of duration/ratio labels.
     sample_titles = {
         "en": ["Example 1: The Man Who Sold the Eiffel Tower", "Example 2: 1990s Hong Kong · Buns and Arcades"],
-        "zh-CN": ["样片 1：卖掉埃菲尔铁塔的人", "样片 2：90 年代香港 · 菠萝包与街机"],
+        "zh-CN": ["Example 1: The Man Who Sold the Eiffel Tower", "Example 2: 1990s Hong Kong · Buns and Arcades"],
         "ja": ["作例1：エッフェル塔を売った男", "作例2：90年代の香港 · パイナップルパンとゲームセンター"],
         "ko": ["예시 1: 에펠탑을 판 남자", "예시 2: 1990년대 홍콩 · 파인애플번과 오락실"],
         "fr": ["Exemple 1 : L’homme qui a vendu la tour Eiffel", "Exemple 2 : Hong Kong des années 1990 · Brioches et arcade"],
@@ -432,7 +432,7 @@ for name in selected:
     # The portrait preference now lives in the visuals bullet, with approved localized wording.
     portrait_terms = {
         "en": "with better results in portrait",
-        "zh-CN": "竖屏效果更好",
+        "zh-CN": "with better results in portrait",
         "ja": "縦型でよりよい仕上がりに",
         "ko": "세로형에서 효과가 더 좋습니다",
         "fr": "pour un meilleur rendu en format vertical",
@@ -497,7 +497,7 @@ for name in selected:
     assert [len(re.findall(r"^- ", answer, re.M)) for answer in faq_answers] == [0, 0, 0, 0, 3, 0, 0], (name, "localized FAQ bullet parity")
     image_model_choice = {
         "en": "**You can choose your own image generation model.**",
-        "zh-CN": "**生图模型可以自行选择。**",
+        "zh-CN": "**Bring your own image-generation model.**",
         "ja": "**画像生成モデルは自由に選べます。**",
         "ko": "**이미지 생성 모델은 자유롭게 선택할 수 있습니다.**",
         "fr": "**Vous pouvez choisir votre modèle de génération d’images.**",
@@ -512,7 +512,7 @@ for name in selected:
         assert re.search(r'<td align="center">Google Gemini · [^<]*' + voice, style_section), (name, style_id, "verified sample platform and voice")
     story_plan_copy = {
         "en": ("story and shots", "topic", "target length", "chosen style"),
-        "zh-CN": ("故事与分镜", "主题", "目标时长", "所选画风"),
+        "zh-CN": ("story and shots", "topic", "target length", "chosen style"),
         "ja": ("物語とカット", "題材", "目標の長さ", "選んだスタイル"),
         "ko": ("이야기와 장면", "주제", "목표 길이", "선택한 스타일"),
         "fr": ("récit et les plans", "sujet", "durée visée", "style choisi"),
@@ -535,7 +535,7 @@ for name in selected:
     modes = section(text, "creation-modes", '<a id="quick-start"></a>')
     assert text.count('<!-- project-sponsor:start -->') == text.count('<!-- project-sponsor:end -->') == 1, name
     partner_block = text.split('<!-- project-sponsor:start -->', 1)[1].split('<!-- project-sponsor:end -->', 1)[0]
-    headings = {"en": "API Partners", "zh-CN": "API 合作伙伴", "ja": "API パートナー", "ko": "API 파트너", "fr": "Partenaires API", "pt-BR": "Parceiros de API", "tr": "API İş Ortakları", "id": "Mitra API", "es": "Socios de API"}
+    headings = {"en": "API Partners", "zh-CN": "API Partners", "ja": "API パートナー", "ko": "API 파트너", "fr": "Partenaires API", "pt-BR": "Parceiros de API", "tr": "API İş Ortakları", "id": "Mitra API", "es": "Socios de API"}
     assert f'#### {headings[active]}' in partner_block, (name, "localized partner heading")
     assert re.search(r'^#### [^\n]+ · \[[^\]]+ ↗\]\(https://telegram\.me/CrazyKaomei\)$', partner_block, re.M), (name, "project support links to personal Telegram")
     assert partner_block.count('<tr>') == 4 and len(re.findall(r'<td\b', partner_block)) == 8, name
@@ -578,10 +578,8 @@ for name in selected:
     assert all(tag == "td" and 'align="left"' in attrs for row in cells[1:] for tag, attrs, _ in row[1:]), (name, "left-aligned comparison text")
     row_labels = [re.sub(r"<[^>]+>", "", row[0][2]).strip() for row in cells[1:]]
     assert len(set(row_labels)) == 6 and all(row_labels), (name, "six distinct comparison dimensions")
-    if is_english:
+    if is_english or active == "zh-CN":
         assert row_labels == ["Concept", "Features", "Best for", "Workflow", "Output", "Cost"], (name, "approved English dimensions")
-    if active == "zh-CN":
-        assert row_labels == ["原理", "特点", "适合", "使用", "产出", "成本"], (name, "approved two-character Chinese dimensions")
     assert all(token in cells[3][2][2] for token in ("Codex", "Claude Code")), (name, "B suitable coding-agent resources")
     assert "20" in cells[4][2][2], (name, "B workflow retains sample approval")
     assert all("•" not in row[1][2] for row in cells[1:]), (name, "concise comparison cells")

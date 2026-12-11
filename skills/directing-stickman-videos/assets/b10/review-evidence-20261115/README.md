@@ -1,7 +1,7 @@
-# B10 本轮部分审查证据 · 2026-11-15
+# B10 Partial Review Evidence · 2026-11-15
 
-保存实际编码抽帧、原参考拉片、Renoise整文件视听与声音分析原文、最终AAC/PCM和真实分轨的客观对齐、完整解码和PTS核验。所有观察按原文件与范围记录；历史报告中的绝对工程路径是来源定位资料，不保证外部机器存在。
+Stores actual encoded frame extractions, original reference shot-by-shot comparisons, verbatim Renoise full-file audiovisual and audio analyses, objective alignment of final AAC/PCM and real stems, full decodes, and PTS verification. All observations are recorded against the original files and scope; absolute project paths in historical reports serve as source-location references and are not guaranteed to exist on external machines.
 
-四条现用主片为dark-v19、warm-v7、landscape-dark-v4、landscape-warm-v1。Renoise上传和分析对象是原dark-v18及其他三片；V19没有重新上传，只有结尾字幕改动，声音编码负载和前750帧由本地验证证实不变。音频模型分析复用每色调完全一致的最终AAC，不推断横竖所有画面接触点因此自动一致。
+The four active main deliverables are `dark-v19`, `warm-v7`, `landscape-dark-v4`, and `landscape-warm-v1`. The Renoise uploads and analyses targeted the original `dark-v18` and the other three clips; `dark-v19` was not re-uploaded and only changes the closing caption, with local verification confirming that the audio encoded payload and the first 750 frames remain unchanged. Audio model analysis is shared across each palette's identical final AAC, without inferring that all visual contact points across landscape and portrait versions automatically match.
 
-模型摘要可能误判手势、乐器和时点。只有经实际编码帧、来源或量测交叉核实的结论可采纳。完整1倍速连续感官审看和最终编码音轨实听没有可核验执行记录，字段继续not_checked，不得据本目录材料自动写成pass。当前包未达到正式发布条件，亦未获发布授权。
+Model summaries may misjudge hand gestures, instruments, and timestamps. Only conclusions cross-verified by actual encoded frames, source records, or measurements may be adopted. There is no verifiable execution record for continuous 1× full-speed sensory viewing or actual listening to the final encoded audio track; those fields remain `not_checked` and must not be automatically marked `pass` based on materials in this directory. The current package has not met formal release conditions and has not been authorized for release.

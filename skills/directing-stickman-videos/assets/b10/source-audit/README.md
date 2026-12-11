@@ -1,58 +1,58 @@
 # B10 source audit — local only
 
-B10：生活哲思风有两套平等的场景变体：冷色夜景 / 室内与暖色日常 / 室内。**本 source-audit 是原竖屏源工程的历史审计**：冷色 V18、暖色 V7 均为9:16、1080×1920、60fps、16秒、无旁白。此后的原生16:9深色V3、暖色V1也已存在，尺寸为1920×1080、60fps、16秒；它们仍待完整视听验收和用户审片，见[当前参考索引](../reference-index.json)。这里的 manifest、PCM 对比和归档配置保留其原始取证范围，不将其扩写成新横屏或整片验收通过。
+B10: Slice-of-Life has two equal scene variants: Cool Night / Indoor and Warm Everyday / Indoor. **This source audit is a historical audit of the original portrait source projects**: Cool V18 and Warm V7 are both 9:16, 1080×1920, 60fps, 16 seconds, with no voice-over. Subsequent native 16:9 candidates Dark V3 and Warm V1 also exist at 1920×1080, 60fps, 16 seconds; they still await full audiovisual acceptance and user review—see the [current reference index](../reference-index.json). The manifest, PCM comparison, and archival configurations here retain their original evidentiary scope and are not expanded to claim acceptance for the new landscape or full films.
 
-机器入口：`asset-manifest.json`。它包含 123 个原始文件的绝对路径、SHA256、大小、媒体参数、ZIP 成员核对、批准范围和五种归档配置。保留 `archive_path` 的相对布局即可将工程搬到其他位置；绝对路径只标识本机原件。
+Machine entry point: `asset-manifest.json`. It contains absolute paths, SHA-256 hashes, sizes, media parameters, ZIP member verification, approval scopes, and five archival profiles for 123 original files. Keeping the relative layout of `archive_path` lets you relocate the project anywhere; absolute paths only identify the originals on the local machine.
 
-## 当前工程能否离线重现
+## Can the Current Projects Be Reproduced Offline?
 
-- **冷色 V18：源输入自包含，静态检查通过。** `two-room-glow-v18/source.zip` 的 22 个文件逐项匹配目录原件，包含全部画面代码、Poppins 字体与完整 OFL、`build_video.py` 和原始 `audio.m4a`。构建器只渲染本目录动画并 stream-copy 本目录 AAC，不需要 V14/V15/V16 兄弟工程。
-- **暖色 V7：画面与音频配方自包含，静态检查通过。** `warm-dinner-story-v7/source.zip` 的 26 项逐项匹配。代码本地绘图并本地合成音乐、Foley、室内底噪，无在线图片或采样输入依赖。ZIP 没有 WAV，但目录原始 PCM / 三轨均在，推荐额外归档以复用原声音。
-- 两套源包均未锁定全部软件版本，也没有离线安装包。离线运行前需要安装 Python、Pillow、numpy、FFmpeg，暖色及旧音频编辑链还需要 scipy。本次仅核查代码依赖与文件完整性，**未运行完整重建，不能宣称新机器按字节重建通过**。
+- **Cool V18: Self-contained source inputs, static checks passed.** All 22 files in `two-room-glow-v18/source.zip` match the directory originals item by item, including all visual code, Poppins font with full OFL, `build_video.py`, and original `audio.m4a`. The builder only renders this directory's animation and stream-copies its `audio.m4a`, without needing V14/V15/V16 sibling projects.
+- **Warm V7: Self-contained visual and audio recipes, static checks passed.** All 26 items in `warm-dinner-story-v7/source.zip` match item by item. The code draws visuals locally and synthesizes music, Foley, and room ambience locally, with no online image or sample input dependencies. The ZIP does not contain WAVs, though the original PCM / three stems are present in the directory and recommended for additional archiving to reuse original audio.
+- Neither source package pins all software versions or bundles offline installer packages. Running offline requires installing Python, Pillow, NumPy, and FFmpeg, plus SciPy for Warm and the legacy audio-editing chain. This audit only checked code dependencies and file integrity; **no full rebuild was executed, so byte-identical rebuild on a new machine cannot be claimed**.
 
-## 冷色原声音与可编辑性
+## Cool Original Audio & Editability
 
-V18 的原 `audio.m4a` 保持不动。对 V16 成片、V18 成片和 V18 独立 M4A 的压缩 AAC payload 做只读 hash，三者相同：
+V18's original `audio.m4a` remains untouched. Read-only hashing of the compressed AAC payload across the V16 final video, V18 final video, and V18 standalone M4A yielded identical results for all three:
 
 `2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a`
 
-实际编码前 PCM 位于：
+The pre-encoding PCM is located at:
 
 `historical-project/work/v16-build/mix.wav`
 
-它是 48kHz、双声道、24-bit、16 秒；SHA256：
+It is 48 kHz, stereo, 24-bit, 16 seconds; SHA-256:
 
 `17ed205006f46d6ca042ab04419855173ac68615ce73d551486515b0c520239e`
 
-- V14 `make_audio.py` 与 V15 `audio_base_v14.py` 哈希一致。原始程序合成音乐、滑动/接触/UI 等效果、室内底噪，未发现外部录音读取。
-- V15 `finish_video.py` 读取 V14 三轨，补尾部和声并延长到 17 秒。V15 三轨原件仍在；分别量化后的三轨之和与 V15 原 master 最大相差 3 个 24-bit 最低位，符合独立量化 / dither 的细小差异。
-- V16 `trim_at_16.py` 从 V15 master 取前 16 秒，末尾仅加 20ms 防爆音坡度。现存 `mix.wav` 与这段配方在 1 个 24-bit 量化步以内一致。
-- V18 ZIP 只保存最终 AAC，**没有**分轨或生成声音的程序。需要声音编辑时，必须额外归档 V15 三轨、V16 PCM 与 V14/V15/V16 程序/音频记录；manifest 的 `dark_editable_original_audio_minimal` 已列出 16 个文件（约 25.1MB，含最终成片与当前源 ZIP）。不能把归档分轨理解成授权更换已认可样片的配乐。
-- 更大的 `dark_legacy_chain_reexecution` 配置保留 V14/V15 ZIP、输入三轨、V15 master 和历史 V15 视频等 15 项（约 49.5MB），供旧命令依赖完整归档。V14 旧 CLI 默认去找 V13 视频，使用时须显式给 `--picture`；该视频只用于 mux，不是音频合成输入。V15/V16 按原兄弟目录布局工作。这条旧链无需为当前 V18 复用原 AAC 而重跑。
+- V14 `make_audio.py` and V15 `audio_base_v14.py` share identical hashes. The original program synthesizes music, swipe/contact/UI effects, and room ambience; no external audio file reads were found.
+- V15 `finish_video.py` reads the three V14 stems, appends ending harmony, and extends to 17 seconds. The original three V15 stems are present; the sum of the separately quantized stems differs from the original V15 master by at most 3 least-significant 24-bit steps, consistent with minor independent quantization/dither differences.
+- V16 `trim_at_16.py` takes the first 16 seconds of the V15 master and adds only a 20ms anti-pop fade ramp at the end. The existing `mix.wav` matches this recipe within 1 24-bit quantization step.
+- The V18 ZIP stores only the final AAC and **contains no** stems or audio-generation code. If audio editing is needed, you must additionally archive the three V15 stems, V16 PCM, and V14/V15/V16 scripts/audio records; `dark_editable_original_audio_minimal` in the manifest lists 16 files (~25.1 MB, including the final film and current source ZIP). Archiving stems must not be interpreted as authorization to replace the music of an already approved reference film.
+- The larger `dark_legacy_chain_reexecution` profile keeps 15 items (~49.5 MB) including V14/V15 ZIPs, input stems, V15 master, and historical V15 video for legacy commands that rely on a complete archive. The old V14 CLI defaults to looking for the V13 video, so pass `--picture` explicitly when using it; that video is only for muxing, not an audio synthesis input. V15/V16 operate with the original sibling-directory layout. This legacy chain does not need to be re-run just to reuse the original AAC in V18.
 
-`pcm-integrity.json` 保存上述 PCM 只读比较；它不等于听觉验收，未把任何数字检查记成人耳试听。
+`pcm-integrity.json` stores the read-only PCM comparisons above; it does not equal listening acceptance, and no numerical check is recorded as human listening.
 
-## 最少要归档什么
+## Minimum Files to Archive
 
-| 目的 | Manifest 配置 | 文件数量 / 总大小 |
+| Purpose | Manifest Profile | File Count / Total Size |
 |---|---|---|
-| 冷色当前成片 + 自包含画面工程 + 原 AAC | `dark_current_minimal` | 2 / 5.73MB |
-| 暖色当前成片 + 画面 / 音频源代码 | `warm_current_minimal` | 2 / 5.80MB |
-| 暖色成片 + 源包 + 原 PCM master 与三轨 | `warm_editable_original_audio` | 6 / 24.23MB |
-| 冷色成片 + 源包 + 最少声音编辑源 | `dark_editable_original_audio_minimal` | 16 / 25.08MB |
-| 冷色完整旧音频命令依赖留档 | `dark_legacy_chain_reexecution` | 15 / 49.49MB |
+| Cool current final film + self-contained visual project + original AAC | `dark_current_minimal` | 2 / 5.73MB |
+| Warm current final film + visual/audio source code | `warm_current_minimal` | 2 / 5.80MB |
+| Warm final film + source bundle + original PCM master & 3 stems | `warm_editable_original_audio` | 6 / 24.23MB |
+| Cool final film + source bundle + minimal audio-editing sources | `dark_editable_original_audio_minimal` | 16 / 25.08MB |
+| Cool complete legacy audio CLI dependency archive | `dark_legacy_chain_reexecution` | 15 / 49.49MB |
 
-这些是清单而非新 ZIP；本次未复制、重打包或覆盖原样片。源包已含的成员不需要再重复作为散文件复制。
+These are manifest listings, not new ZIP archives; no original samples were copied, repackaged, or overwritten here. Members already inside source bundles do not need to be duplicated as loose files.
 
-## 许可证据与批准范围
+## Licensing Evidence & Approval Scope
 
-两套当前源包均包含相同的 `Poppins-Bold.ttf` 和完整 `OFL-Poppins.txt`（SIL OFL 1.1，含版权声明、各条款和免责声明），分发字体时保留它们。音频来源记录的“本地程序合成”与读过的源代码一致，但不是作者权属证明、独占版权授予、Content ID 保证或公开分发授权。源 ZIP 根目录未见单独项目 LICENSE，不能把生成器写的“原创”转换为法定许可。
+Both current source packages contain the identical `Poppins-Bold.ttf` and full `OFL-Poppins.txt` (SIL OFL 1.1, including copyright notice, terms, and disclaimer); retain them when distributing the font. The "local procedural synthesis" audio provenance matches the reviewed source code, but is not proof of authorship title, exclusive copyright grant, Content ID guarantee, or public distribution license. No standalone project `LICENSE` was found at the source ZIP root, so "original" notes in generator scripts cannot be converted into a legal license.
 
-冷色 V18 的下一条原对话有用户“我觉得不错……”的画风认可，限这版竖屏效果。暖色较淡顶部的静帧获“可以的”，并获准应用全片；V7 全片是已交待审，不能写成整片用户审过。当前也没有能替代完整连续看片与最终编码文件试听的证据。
+The original conversation immediately following Cool V18 contains the user's style endorsement ("I think this looks good..."), scoped to that portrait version's look. A still frame of Warm's lighter top shade received "This works" and approval to apply across the film; Warm V7 as a whole was delivered for review and cannot be recorded as full-film user approval. Currently there is also no evidence substituting for continuous full-film viewing and final encoded audio listening.
 
-## 尚缺的可移植 / 验收项
+## Remaining Portability / Acceptance Gaps
 
-- 已有当前原生 **16:9** 深色V3、暖色V1候选，尚无已认可且完整视听验收通过的双变体横屏基准。旧V11、过杂的深色横屏V1和背景单调的V2保留原评价，不当成通过样片；本历史manifest不代替后续候选的实际文件索引。
-- 只有 Poppins Bold。其他语言须选支持该文字的字体，检查 glyph、语义换行、安全区与实际动效；不能拿英文通过替代多语言通过。
-- 精确软件版本锁定与离线依赖包未准备。未在干净环境运行全渲染，不填“离线整片重建测试已通过”。
-- 全片连续视觉回放、最终编码音频试听的证据不全，保持 `not_checked` 并阻挡完成态；用户确认与 agent 检查分别记录。
+- Native **16:9** Dark V3 and Warm V1 candidates now exist, while an approved and fully audiovisually accepted dual-variant landscape baseline does not yet exist. Older V11, the overly cluttered Landscape Dark V1, and the plain-background V2 retain their original evaluations and are not treated as passing samples; this historical manifest does not replace the actual file index of subsequent candidates.
+- Only Poppins Bold is included. Other languages require choosing a font supporting their script and checking glyphs, semantic line breaks, safe zones, and actual motion; passing in English cannot substitute for multilingual acceptance.
+- Exact software version pinning and offline dependency packages are not prepared. Full rendering has not been run in a clean environment, so "offline full-film rebuild test passed" must not be marked.
+- Evidence for continuous full-film visual playback and final encoded audio listening is incomplete, remaining `not_checked` and blocking completion; user confirmations and agent checks are recorded separately.

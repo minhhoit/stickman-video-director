@@ -41,7 +41,7 @@ def umbrella(p,g):
     for dx in (-55,0,55):p.path([('M',x,tip+2),('Q',x+dx*.6,tip+27,x+dx,edge+3)],stroke='#8c7563',width=.8)
 
 class Rain:
-    key='01-rain';title='错过的车 · The Bus Didn’t Wait'
+    key='01-rain';title='The Missed Bus · The Bus Didn’t Wait'
     captions=[(0,2.1,["Can't get my shoes wet."],'shoes wet.'),(2.5,4.8,["The bus didn't wait."],"didn't wait."),(5.5,7.25,['Twenty more minutes.'],'Twenty'),(7.6,9.95,['Or one wet step.'],'one wet step.')]
     cues=[(.95,'test_step'),(1.57,'back_step'),(2.32,'bus_departure'),(4.30,'display_beep'),(6.62,'wet_step'),(7.48,'wet_step'),(8.32,'wet_step'),(9.12,'wet_step')]
     beats=[(0,1.9,'Sheltered actor tests a wet step, then pulls the foot back under the roof.'),(1.9,4.4,'Bus pulls away while the actor hesitates; empty road reveals NEXT 20 MIN.'),(4.4,6.0,'Actor looks toward the stop display, then slumps briefly.'),(6,10,'Weight moves before the first committed step; four planted wet contacts carry the actor out of the shelter.')]
@@ -98,7 +98,7 @@ class Rain:
         im=camera(im,z,cx=285,cy=565);captions(Painter(im),t,Rain.captions,'#f2cf99');return im
 
 class Park:
-    key='02-park';title='错过的瞬间 · Look Up'
+    key='02-park';title='The Missed Moment · Look Up'
     captions=[(0,2.05,['One more picture.'],'picture.'),(2.5,4.05,['One missed moment.'],'missed moment.'),(4.35,6.3,['Put it down.'],'down.'),(7.1,9.95,['Be here for this one.'],'Be here')]
     cues=[(.62,'phone_raise'),(2.28,'bird_takeoff'),(2.55,'shutter'),(4.82,'phone_set_down'),(6.20,'bird_landing'),(8.38,'bird_hop')]
     beats=[(0,2.15,'A perched bird is visible; actor raises a phone toward it.'),(2.15,3.5,'Bird leaves just before the shutter. Phone remains aimed at an empty perch.'),(3.5,5.3,'Actor lowers the phone and sets it on the bench before releasing it.'),(5.3,7.2,'Bird returns onto the bench while actor turns toward the real encounter.'),(7.2,10,'Actor offers a still palm; bird hops onto it, then both settle.')]
@@ -149,7 +149,7 @@ class Park:
         im=camera(im,z,cx=297,cy=565);captions(Painter(im),t,Park.captions,'#ebcd84');return im
 
 class Laundry:
-    key='03-laundry';title='提前结束 · Stopped Isn’t Finished'
+    key='03-laundry';title='Stopped Early · Stopped Isn’t Finished'
     captions=[(0,1.75,['Close enough.'],'enough.'),(2.05,4.0,['It stopped.'],'stopped.'),(4.6,6.7,["It wasn't finished."],"wasn't finished."),(7.35,9.95,['Some things take time.'],'take time.')]
     cues=[(1.0,'cancel_button'),(1.85,'unlock'),(2.62,'latch'),(2.8,'hinge'),(3.72,'cloth_grip'),(4.45,'cloth_pull'),(4.75,'recovery_step'),(5.1,'recovery_step'),(5.12,'first_drip'),(5.55,'wet_shoe'),(8.55,'basket_set_down')]
     beats=[(0,1.5,'Actor reaches and cancels a remaining eight-minute cycle; drum stops.'),(1.5,3.3,'Hand contacts latch, pulls briefly, releases; door continues to its hinge stop.'),(3.3,5.0,'Whole body leans with both grips, then weight shifts back while extracting a wet garment.'),(5,7.3,'Garment drips onto shoe and floor; head and shoulders respond to the growing wet patch.'),(7.3,10,'Actor bends knees and lowers the garment into the basket before releasing both hands. A wet garment remains unfinished.')]

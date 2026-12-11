@@ -258,7 +258,7 @@ test('unknown, failed, blank, unrelated, incomplete and non-independent records 
     [r=>r.shots[0].checks.semantic_acting.status='unknown',/unknown, failed/],
     [r=>r.shots[0].checks.semantic_acting.status='unmet',/unknown, failed/],
     [r=>r.shots[0].checks.semantic_acting.observations=[],/concrete timed/],
-    [r=>r.shots[0].checks.semantic_acting.observations[0].detail='通过',/concrete detail/],
+    [r=>r.shots[0].checks.semantic_acting.observations[0].detail='pass',/concrete detail/],
     [r=>r.shots[0].checks.semantic_acting.observations[0].evidence_ids=['shot-1-continuous'],/unrelated evidence/],
     [r=>r.shots[0].checks.semantic_acting.observations[0].evidence_ids=['shot-0-mid'],/continuous/],
     [r=>r.shots[0].checks.semantic_acting.observations[0].time=.7,/in-range time/],

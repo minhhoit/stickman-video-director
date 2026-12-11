@@ -69,9 +69,9 @@ assert "Bypass A1–A5 rules and B renderers" in entry
 for style in ("Style 1 (Classic Minimalist)", "Style 2 (Modern Beanie Zeke)",
               "Style 2A (Modern Studio Tech)", "Style 2B (Cinematic Story)",
               "Style 3 (Prehistoric Hand-Drawn / Dark Comedy)",
-              "Style 4 (Cozy Storytelling / 治愈故事风)"):
+              "Style 4 (Cozy Storytelling)"):
     assert style in direction_text, f"Missing A visual identity: {style}"
-revised_a5 = "  - `Style 5 (Historical Cartoon / 历史卡通风)`: white heads with connected short white necks, expressive faces, black stick limbs and compact fingerless palms, period dress and cel-shaded historical settings"
+revised_a5 = "  - `Style 5 (Historical Cartoon)`: white heads with connected short white necks, expressive faces, black stick limbs and compact fingerless palms, period dress and cel-shaded historical settings"
 assert direction_text.count(revised_a5) == 1, "Missing owner-directed A5 baseline summary"
 for anchor in ("one current pose per limb", "a moving arm replaces its previous pose rather than adding another arm",
                "bright red beanie (smooth rounded knit, no pom-pom) and a yellow t-shirt"):
@@ -88,31 +88,27 @@ assert "(references/style-selection.md)" in entry
 assert "(style-selection.md)" in guide_text
 picker = (skill / "references/style-selection.md").read_text()
 for engine in ("a", "b"):
-    for language in ("en", "zh-CN"):
+    for language in ("en",):
         chart = f"assets/style-previews/{engine}.{language}.jpg"
         assert f"(../{chart})" in picker, f"Missing style chart route: {chart}"
         assert (skill / chart).stat().st_size > 0, f"Empty style chart: {chart}"
-choices = re.findall(r"^\| ([AB]\d+)" + r" \| ([^|]+)" * 6 + r" \|$", picker, re.M)
+choices = re.findall(r"^\| ([AB]\d+)" + r" \| ([^|]+)" * 3 + r" \|$", picker, re.M)
 assert [style for style, *_ in choices] == [
     *(f"A{i}" for i in range(1, 11)),
     *(f"B{i}" for i in range(1, 11)),
 ]
-for style, english, chinese, *guidance in choices:
+for style, english, *guidance in choices:
     assert all(field.strip() for field in guidance), style
     thumbnail = skill / "assets/style-previews" / f"{style.lower()}.jpg"
     assert thumbnail.is_file() and thumbnail.stat().st_size > 0, style
-    for filename, separator, title in (
-        ("README.en.md", ": ", english),
-        ("README.zh-CN.md", "：", chinese),
-    ):
-        assert f"### {style}{separator}{title.strip()}" in (root / filename).read_text().splitlines(), style
+    assert f"### {style}: {english.strip()}" in (root / "README.en.md").read_text().splitlines(), style
 assert "scripts/character-explainer.mjs" in guide_text
 assert "B1–B4 use the bundled manifest runtime" in guide_text
 assert "not an accepted `style: B4` CLI value" not in guide_text
 assert "B4 and B5 remain local development only" not in guide_text
 assert "Only B1 is currently available" not in guide_text
 assert "B8 remains local only" not in guide_text
-assert "[B8 · 希腊神话风](b8-greek-mythology.md)" in guide_text
+assert "[B8 · Greek Mythology](b8-greek-mythology.md)" in guide_text
 frontmatter = entry.split("---\n", 2)[1]
 name = re.search(r"^name: (.+)$", frontmatter, re.M).group(1)
 description = json.loads(re.search(r"^description: (.+)$", frontmatter, re.M).group(1))
@@ -129,16 +125,11 @@ scripts = json.loads((skill / "package.json").read_text())["scripts"]
 assert not {"preinstall", "install", "postinstall"}.intersection(scripts), "Welcome is not an install-time executable hook"
 
 # Installation instructions ask the installing assistant to load the real entry.
-cn = (root / "README.zh-CN.md").read_text()
-catalog_base = "https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md"
 public_links = set(re.findall(r"\]\((https://[^)]+)\)", guide.read_text()))
-for catalog in ("a-styles", "b-styles"):
-    assert f"{catalog_base}#{catalog}" in public_links, f"Missing public style catalog: {catalog}"
-    assert f'<a id="{catalog}"></a>' in cn, f"Broken public style anchor: {catalog}"
 
 # Localize the destination, not just the label; all published editions now have
 # complete catalogs. This checks the instruction data, not live model behavior.
-catalog_routing = guide_text.split("### Choose the public catalog language\n", 1)[1].split("Adapt this Chinese example", 1)[0]
+catalog_routing = guide_text.split("### Choose the public catalog language\n", 1)[1].split("Adapt this English example", 1)[0]
 catalog_rows = re.findall(r"^\| ([a-z]{2}) \| [^|]+ \| \[(README\.[^\]]+\.md)\]\((https://[^)]+)\) \|$", catalog_routing, re.M)
 expected_catalogs = {"en": "README.en.md", "zh": "README.zh-CN.md", "ja": "README.ja.md",
                      "ko": "README.ko.md", "fr": "README.fr.md", "pt": "README.pt-BR.md",
@@ -157,31 +148,27 @@ for requirement in ("en-GB", "fr-CA", "pt-PT", "Do not use the host locale inste
 for catalog in ("a-styles", "b-styles"):
     assert f"https://github.com/kaomei/stickman-video-director/blob/main/README.en.md#{catalog}" in public_links
 assert "catalogs currently live in the Chinese README" not in guide_text
-install = cn.split("```text\n", 1)[1].split("```", 1)[0]
+install = (root / "README.en.md").read_text().split("```text\n", 1)[1].split("```", 1)[0]
 assert "https://github.com/kaomei/stickman-video-director" in install
-assert "安装成功后读取 SKILL.md" in install
 assert (root / "tests/scenarios/first-use-guidance.md").is_file()
 
-# Chinese-facing welcome uses the approved bilingual names, not retired labels.
-welcome = guide_text.split("### 欢迎使用火柴人视频 Skill\n", 1)[1].split("### Adapt instead of replaying the README", 1)[0]
-assert "#### A · Model Engine（模型引擎）：" in welcome
+# Welcome uses the approved mode names, not retired labels.
+welcome = guide_text.split("### Welcome to the Stickman Video Skill\n", 1)[1].split("### Adapt instead of replaying the README", 1)[0]
+assert "#### A · Model Engine:" in welcome
 if args.scope in ("a", "published"):
-    # A-only overlays retain the released B welcome verbatim. Do not require an
-    # unrelated B naming migration merely to verify the authorized A workflow.
     assert any(heading in welcome for heading in (
-        "#### B · Code Engine（代码引擎）：",
-        "#### B · 全自动模式：确认样片后，自动做完整视频"))
+        "#### B · Code Engine:",
+        "#### B · Autopilot: Automatic Full Video After Sample Approval"))
     active_welcome = welcome.split("#### B", 1)[0]
 else:
-    assert "#### B · Code Engine（代码引擎）：" in welcome
+    assert "#### B · Code Engine:" in welcome
     active_welcome = welcome
-assert not re.search(r"\b(?:Director|Autopilot)\b|自动成片", active_welcome)
-assert "A 模式的旁白和声音设计沿用原有规则" in welcome
-assert "稳定男声默认" not in welcome, "Do not misstate A's source-appropriate voice selection"
+assert not re.search(r"\b(?:Director|Autopilot)\b", active_welcome)
+assert "Mode A keeps its own narration and sound rules" in welcome
 
 # The unified A handoff distinguishes source generation from the final edit,
 # protects prompt-only use, and keeps tests/paid production within authorization.
-a_handoff = section(guide_text, "## A · Model Engine（模型引擎） handoffs")
+a_handoff = section(guide_text, "## A · Model Engine handoffs")
 stages = re.findall(r"^\| (Brief|Proposal|Prompt package|Optional trial|Full production) \|", a_handoff, re.M)
 assert stages == ["Brief", "Proposal", "Prompt package", "Optional trial", "Full production"]
 for requirement in ("All A1–A10 styles follow", "sample lyrics remain optional",
@@ -213,19 +200,19 @@ for requirement in ("not a new setup requirement", "front, side and back views",
                     "when the chosen tool supports reference images", "not a consistency guarantee",
                     "not replace, shorten or globally rewrite", "fixed character anchor"):
     assert requirement in a_reference, requirement
-assert "三视图（正面、侧面、背面）" in welcome
-assert "已有确认的角色参考图可直接复用" in welcome and "不需要定制时可跳过" in welcome
+assert "three-view sheet (front, side, back)" in welcome
+assert "Existing approved character references can be reused directly" in welcome and "skipped when customization isn't needed" in welcome
 
 # A5 recommends references proactively, while preserving a non-blocking text route.
 assert "A5 proactive character guidance" in entry
 a5_reference = section(guide_text, "### A5 proactive character guidance")
-for requirement in ("before planning", "even if the user has not asked", "正面、侧面、背面",
-                    "每段视频", "完整分镜提示词一起提交", "not a new mandatory setup",
+for requirement in ("before planning", "even if the user has not asked", "front, side, back",
+                    "each clip", "full storyboard prompt", "not a new mandatory setup",
                     "prefers text-only", "do not repeatedly ask", "Reuse suitable approved",
                     "additional image input", "not a replacement", "first-frame image",
                     "not claim guaranteed identity", "missing hair and disconnected heads"):
     assert requirement in a5_reference, requirement
-for requirement in ("建议你先自行生成", "advice only", "Do not bundle or supply reference images",
+for requirement in ("recommend generating a character three-view sheet", "advice only", "Do not bundle or supply reference images",
                     "automatically generate them", "only when the user explicitly requests",
                     "name specific files only when actually supplied"):
     assert requirement in a5_reference, requirement

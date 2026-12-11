@@ -13,8 +13,8 @@
         "back",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -69,8 +69,8 @@
         "back",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -125,8 +125,8 @@
         "back",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -181,8 +181,8 @@
         "back",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -237,8 +237,8 @@
         "bong",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -293,8 +293,8 @@
         "click",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -349,8 +349,8 @@
         "click",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -405,8 +405,8 @@
         "click",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -461,8 +461,8 @@
         "click",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -517,8 +517,8 @@
         "click",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -573,8 +573,8 @@
         "close",
         "diagram",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -629,8 +629,8 @@
         "close",
         "diagram",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -685,8 +685,8 @@
         "close",
         "diagram",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -741,8 +741,8 @@
         "close",
         "diagram",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -797,8 +797,8 @@
         "confirmation",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -853,8 +853,8 @@
         "confirmation",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -909,8 +909,8 @@
         "confirmation",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -965,8 +965,8 @@
         "confirmation",
         "diagram",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1021,8 +1021,8 @@
         "diagram",
         "drop",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1077,8 +1077,8 @@
         "diagram",
         "drop",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1133,8 +1133,8 @@
         "diagram",
         "drop",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1189,8 +1189,8 @@
         "diagram",
         "drop",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1245,8 +1245,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1301,8 +1301,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1357,8 +1357,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1413,8 +1413,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1469,8 +1469,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1525,8 +1525,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1581,8 +1581,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1637,8 +1637,8 @@
         "diagram",
         "error",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1693,8 +1693,8 @@
         "diagram",
         "glass",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1749,8 +1749,8 @@
         "diagram",
         "glass",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1805,8 +1805,8 @@
         "diagram",
         "glass",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1861,8 +1861,8 @@
         "diagram",
         "glass",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1917,8 +1917,8 @@
         "diagram",
         "glass",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -1973,8 +1973,8 @@
         "diagram",
         "glass",
         "interface",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2029,8 +2029,8 @@
         "diagram",
         "glitch",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2085,8 +2085,8 @@
         "diagram",
         "glitch",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2141,8 +2141,8 @@
         "diagram",
         "glitch",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2197,8 +2197,8 @@
         "diagram",
         "glitch",
         "interface",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2253,8 +2253,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2309,8 +2309,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2365,8 +2365,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2421,8 +2421,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2477,8 +2477,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2533,8 +2533,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2589,8 +2589,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2645,8 +2645,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2701,8 +2701,8 @@
         "diagram",
         "interface",
         "maximize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2757,8 +2757,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2813,8 +2813,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2869,8 +2869,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2925,8 +2925,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -2981,8 +2981,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3037,8 +3037,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3093,8 +3093,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3149,8 +3149,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3205,8 +3205,8 @@
         "diagram",
         "interface",
         "minimize",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3261,8 +3261,8 @@
         "diagram",
         "interface",
         "open",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3317,8 +3317,8 @@
         "diagram",
         "interface",
         "open",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3373,8 +3373,8 @@
         "diagram",
         "interface",
         "open",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3429,8 +3429,8 @@
         "diagram",
         "interface",
         "open",
-        "切换",
-        "界面"
+        "switch",
+        "ui"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3485,8 +3485,8 @@
         "diagram",
         "interface",
         "pluck",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3541,8 +3541,8 @@
         "diagram",
         "interface",
         "pluck",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3597,8 +3597,8 @@
         "diagram",
         "interface",
         "question",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3653,8 +3653,8 @@
         "diagram",
         "interface",
         "question",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3709,8 +3709,8 @@
         "diagram",
         "interface",
         "question",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3765,8 +3765,8 @@
         "diagram",
         "interface",
         "question",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3821,8 +3821,8 @@
         "diagram",
         "interface",
         "scratch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3877,8 +3877,8 @@
         "diagram",
         "interface",
         "scratch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3933,8 +3933,8 @@
         "diagram",
         "interface",
         "scratch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -3989,8 +3989,8 @@
         "diagram",
         "interface",
         "scratch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4045,8 +4045,8 @@
         "diagram",
         "interface",
         "scratch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4101,8 +4101,8 @@
         "diagram",
         "interface",
         "scroll",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4157,8 +4157,8 @@
         "diagram",
         "interface",
         "scroll",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4213,8 +4213,8 @@
         "diagram",
         "interface",
         "scroll",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4269,8 +4269,8 @@
         "diagram",
         "interface",
         "scroll",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4325,8 +4325,8 @@
         "diagram",
         "interface",
         "scroll",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4381,8 +4381,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4437,8 +4437,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4493,8 +4493,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4549,8 +4549,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4605,8 +4605,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4661,8 +4661,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4717,8 +4717,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4773,8 +4773,8 @@
         "diagram",
         "interface",
         "select",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4829,8 +4829,8 @@
         "diagram",
         "interface",
         "switch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4885,8 +4885,8 @@
         "diagram",
         "interface",
         "switch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4941,8 +4941,8 @@
         "diagram",
         "interface",
         "switch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -4997,8 +4997,8 @@
         "diagram",
         "interface",
         "switch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5053,8 +5053,8 @@
         "diagram",
         "interface",
         "switch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5109,8 +5109,8 @@
         "diagram",
         "interface",
         "switch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5165,8 +5165,8 @@
         "diagram",
         "interface",
         "switch",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5221,8 +5221,8 @@
         "diagram",
         "interface",
         "tick",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5277,8 +5277,8 @@
         "diagram",
         "interface",
         "tick",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5333,8 +5333,8 @@
         "diagram",
         "interface",
         "tick",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5389,8 +5389,8 @@
         "diagram",
         "interface",
         "toggle",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5445,8 +5445,8 @@
         "diagram",
         "interface",
         "toggle",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5501,8 +5501,8 @@
         "diagram",
         "interface",
         "toggle",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5557,8 +5557,8 @@
         "diagram",
         "interface",
         "toggle",
-        "反馈",
-        "提示音"
+        "feedback",
+        "chime"
       ],
       "author": "Kenney",
       "source_id": "kenney-interface",
@@ -5613,7 +5613,7 @@
         "carpet",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -5671,7 +5671,7 @@
         "carpet",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -5729,7 +5729,7 @@
         "carpet",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -5787,7 +5787,7 @@
         "concrete",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -5845,7 +5845,7 @@
         "concrete",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -5903,7 +5903,7 @@
         "concrete",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -5961,7 +5961,7 @@
         "concrete",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6019,7 +6019,7 @@
         "concrete",
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6077,7 +6077,7 @@
         "contact",
         "grass",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6135,7 +6135,7 @@
         "contact",
         "grass",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6193,7 +6193,7 @@
         "contact",
         "grass",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6251,7 +6251,7 @@
         "contact",
         "grass",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6309,7 +6309,7 @@
         "contact",
         "grass",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6367,7 +6367,7 @@
         "contact",
         "snow",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6425,7 +6425,7 @@
         "contact",
         "snow",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6483,7 +6483,7 @@
         "contact",
         "snow",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6541,7 +6541,7 @@
         "contact",
         "snow",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6599,7 +6599,7 @@
         "contact",
         "snow",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6657,7 +6657,7 @@
         "contact",
         "walk",
         "wood",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6715,7 +6715,7 @@
         "contact",
         "walk",
         "wood",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6773,7 +6773,7 @@
         "contact",
         "walk",
         "wood",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6831,7 +6831,7 @@
         "contact",
         "walk",
         "wood",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6889,7 +6889,7 @@
         "contact",
         "walk",
         "wood",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6948,7 +6948,7 @@
         "contact",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -6997,7 +6997,7 @@
         "contact",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7046,7 +7046,7 @@
         "contact",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7095,7 +7095,7 @@
         "contact",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7144,7 +7144,7 @@
         "contact",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7193,7 +7193,7 @@
         "generic",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7242,7 +7242,7 @@
         "generic",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7291,7 +7291,7 @@
         "generic",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7340,7 +7340,7 @@
         "generic",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7389,7 +7389,7 @@
         "generic",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7438,7 +7438,7 @@
         "glass",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7487,7 +7487,7 @@
         "glass",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7536,7 +7536,7 @@
         "glass",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7585,7 +7585,7 @@
         "glass",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7634,7 +7634,7 @@
         "glass",
         "heavy",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7683,7 +7683,7 @@
         "glass",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7732,7 +7732,7 @@
         "glass",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7781,7 +7781,7 @@
         "glass",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7830,7 +7830,7 @@
         "glass",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7879,7 +7879,7 @@
         "glass",
         "light",
         "material",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7928,7 +7928,7 @@
         "glass",
         "material",
         "medium",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -7977,7 +7977,7 @@
         "glass",
         "material",
         "medium",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8026,7 +8026,7 @@
         "glass",
         "material",
         "medium",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8075,7 +8075,7 @@
         "glass",
         "material",
         "medium",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8124,7 +8124,7 @@
         "glass",
         "material",
         "medium",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8173,7 +8173,7 @@
         "heavy",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8222,7 +8222,7 @@
         "heavy",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8271,7 +8271,7 @@
         "heavy",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8320,7 +8320,7 @@
         "heavy",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8369,7 +8369,7 @@
         "heavy",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8418,7 +8418,7 @@
         "light",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8467,7 +8467,7 @@
         "light",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8516,7 +8516,7 @@
         "light",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8565,7 +8565,7 @@
         "light",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8614,7 +8614,7 @@
         "light",
         "material",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8663,7 +8663,7 @@
         "material",
         "medium",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8712,7 +8712,7 @@
         "material",
         "medium",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8761,7 +8761,7 @@
         "material",
         "medium",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8810,7 +8810,7 @@
         "material",
         "medium",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8859,7 +8859,7 @@
         "material",
         "medium",
         "metal",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8907,7 +8907,7 @@
         "contact",
         "material",
         "mining",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -8955,7 +8955,7 @@
         "contact",
         "material",
         "mining",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9003,7 +9003,7 @@
         "contact",
         "material",
         "mining",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9051,7 +9051,7 @@
         "contact",
         "material",
         "mining",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9099,7 +9099,7 @@
         "contact",
         "material",
         "mining",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9148,7 +9148,7 @@
         "material",
         "medium",
         "plank",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9197,7 +9197,7 @@
         "material",
         "medium",
         "plank",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9246,7 +9246,7 @@
         "material",
         "medium",
         "plank",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9295,7 +9295,7 @@
         "material",
         "medium",
         "plank",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9344,7 +9344,7 @@
         "material",
         "medium",
         "plank",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9393,7 +9393,7 @@
         "heavy",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9442,7 +9442,7 @@
         "heavy",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9491,7 +9491,7 @@
         "heavy",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9540,7 +9540,7 @@
         "heavy",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9589,7 +9589,7 @@
         "heavy",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9638,7 +9638,7 @@
         "light",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9687,7 +9687,7 @@
         "light",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9736,7 +9736,7 @@
         "light",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9785,7 +9785,7 @@
         "light",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9834,7 +9834,7 @@
         "light",
         "material",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9883,7 +9883,7 @@
         "material",
         "medium",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9932,7 +9932,7 @@
         "material",
         "medium",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -9981,7 +9981,7 @@
         "material",
         "medium",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10030,7 +10030,7 @@
         "material",
         "medium",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10079,7 +10079,7 @@
         "material",
         "medium",
         "plate",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10128,7 +10128,7 @@
         "heavy",
         "material",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10177,7 +10177,7 @@
         "heavy",
         "material",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10226,7 +10226,7 @@
         "heavy",
         "material",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10275,7 +10275,7 @@
         "heavy",
         "material",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10324,7 +10324,7 @@
         "heavy",
         "material",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10373,7 +10373,7 @@
         "material",
         "medium",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10422,7 +10422,7 @@
         "material",
         "medium",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10471,7 +10471,7 @@
         "material",
         "medium",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10520,7 +10520,7 @@
         "material",
         "medium",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10569,7 +10569,7 @@
         "material",
         "medium",
         "punch",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10618,7 +10618,7 @@
         "heavy",
         "material",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10667,7 +10667,7 @@
         "heavy",
         "material",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10716,7 +10716,7 @@
         "heavy",
         "material",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10765,7 +10765,7 @@
         "heavy",
         "material",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10814,7 +10814,7 @@
         "heavy",
         "material",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10863,7 +10863,7 @@
         "material",
         "medium",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10912,7 +10912,7 @@
         "material",
         "medium",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -10961,7 +10961,7 @@
         "material",
         "medium",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11010,7 +11010,7 @@
         "material",
         "medium",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11059,7 +11059,7 @@
         "material",
         "medium",
         "soft",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11108,7 +11108,7 @@
         "material",
         "medium",
         "tin",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11157,7 +11157,7 @@
         "material",
         "medium",
         "tin",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11206,7 +11206,7 @@
         "material",
         "medium",
         "tin",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11255,7 +11255,7 @@
         "material",
         "medium",
         "tin",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11304,7 +11304,7 @@
         "material",
         "medium",
         "tin",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11353,7 +11353,7 @@
         "heavy",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11402,7 +11402,7 @@
         "heavy",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11451,7 +11451,7 @@
         "heavy",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11500,7 +11500,7 @@
         "heavy",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11549,7 +11549,7 @@
         "heavy",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11598,7 +11598,7 @@
         "light",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11647,7 +11647,7 @@
         "light",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11696,7 +11696,7 @@
         "light",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11745,7 +11745,7 @@
         "light",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11794,7 +11794,7 @@
         "light",
         "material",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11843,7 +11843,7 @@
         "material",
         "medium",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11892,7 +11892,7 @@
         "material",
         "medium",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11941,7 +11941,7 @@
         "material",
         "medium",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -11990,7 +11990,7 @@
         "material",
         "medium",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -12039,7 +12039,7 @@
         "material",
         "medium",
         "wood",
-        "碰撞"
+        "impact"
       ],
       "author": "Kenney",
       "source_id": "kenney-impact",
@@ -12086,8 +12086,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12145,8 +12145,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12205,8 +12205,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12266,8 +12266,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12327,8 +12327,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12388,8 +12388,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12449,8 +12449,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12510,8 +12510,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12571,8 +12571,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12632,8 +12632,8 @@
         "book",
         "page",
         "paper",
-        "纸张",
-        "翻书"
+        "paper",
+        "page-turn"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12692,8 +12692,8 @@
       "tags": [
         "action",
         "blade",
-        "刀",
-        "切割"
+        "blade",
+        "slice"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12740,8 +12740,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12799,8 +12799,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12858,8 +12858,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12917,8 +12917,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -12976,8 +12976,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13035,8 +13035,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13094,8 +13094,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13152,8 +13152,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13210,8 +13210,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13268,8 +13268,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13326,8 +13326,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13384,8 +13384,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13442,8 +13442,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13500,8 +13500,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13558,8 +13558,8 @@
       "tags": [
         "creak",
         "door",
-        "木头",
-        "门"
+        "wood",
+        "door"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13616,8 +13616,8 @@
       "tags": [
         "action",
         "blade",
-        "刀",
-        "切割"
+        "blade",
+        "slice"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13664,8 +13664,8 @@
       "tags": [
         "action",
         "blade",
-        "刀",
-        "切割"
+        "blade",
+        "slice"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13712,8 +13712,8 @@
       "tags": [
         "action",
         "blade",
-        "刀",
-        "切割"
+        "blade",
+        "slice"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13760,8 +13760,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13819,7 +13819,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13876,7 +13876,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13933,7 +13933,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -13990,7 +13990,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14047,7 +14047,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14104,7 +14104,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14161,7 +14161,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14218,7 +14218,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14275,7 +14275,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14332,7 +14332,7 @@
       "tags": [
         "contact",
         "walk",
-        "脚步"
+        "footstep"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14389,7 +14389,7 @@
       "tags": [
         "coin",
         "money",
-        "钱币"
+        "coin"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14447,7 +14447,7 @@
       "tags": [
         "coin",
         "money",
-        "钱币"
+        "coin"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14505,8 +14505,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14564,8 +14564,8 @@
       "tags": [
         "cloth",
         "leather",
-        "皮革",
-        "衣料"
+        "leather",
+        "cloth"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14623,8 +14623,8 @@
       "tags": [
         "action",
         "blade",
-        "刀",
-        "切割"
+        "blade",
+        "slice"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14671,8 +14671,8 @@
       "tags": [
         "action",
         "blade",
-        "刀",
-        "切割"
+        "blade",
+        "slice"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14719,8 +14719,8 @@
       "tags": [
         "metal",
         "prop",
-        "道具",
-        "金属"
+        "prop",
+        "metal"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14769,8 +14769,8 @@
       "tags": [
         "metal",
         "prop",
-        "道具",
-        "金属"
+        "prop",
+        "metal"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14819,8 +14819,8 @@
       "tags": [
         "metal",
         "prop",
-        "道具",
-        "金属"
+        "prop",
+        "metal"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14869,8 +14869,8 @@
       "tags": [
         "metal",
         "prop",
-        "道具",
-        "金属"
+        "prop",
+        "metal"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14919,8 +14919,8 @@
       "tags": [
         "metal",
         "prop",
-        "道具",
-        "金属"
+        "prop",
+        "metal"
       ],
       "author": "Kenney",
       "source_id": "kenney-rpg",
@@ -14971,8 +14971,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15022,8 +15022,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15073,8 +15073,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15124,8 +15124,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15175,8 +15175,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15226,8 +15226,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15277,8 +15277,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15328,8 +15328,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15379,8 +15379,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15430,8 +15430,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15481,8 +15481,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15532,8 +15532,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15583,8 +15583,8 @@
         "swish",
         "whip",
         "whoosh",
-        "掠过",
-        "转场"
+        "pass-by",
+        "transition"
       ],
       "author": "artisticdude",
       "source_id": "artisticdude-swishes",
@@ -15634,8 +15634,8 @@
         "disappear",
         "erase",
         "escape",
-        "擦除",
-        "转场"
+        "erase",
+        "transition"
       ],
       "author": "Fupi",
       "source_id": "fupi-erase",
@@ -15686,8 +15686,8 @@
         "environment",
         "loop-candidate",
         "outdoor",
-        "室外",
-        "环境"
+        "outdoor",
+        "ambience"
       ],
       "author": "Kresiek The Furry",
       "source_id": "kresiek-amb-outside",
@@ -15745,7 +15745,7 @@
         "friendly",
         "light"
       ],
-      "recommended_use_zh": "日常说明、友善开场、积极结尾",
+      "recommended_use_zh": "Everyday explainer, friendly intro, positive ending",
       "author": "Kevin MacLeod",
       "source_id": "bgm-carefree",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
@@ -15806,7 +15806,7 @@
         "eerie",
         "piano"
       ],
-      "recommended_use_zh": "诡异线索、悬念转折、低密度紧张感",
+      "recommended_use_zh": "Eerie clues, suspenseful turns, low-density tension",
       "author": "Kevin MacLeod",
       "source_id": "bgm-classic-horror-1",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100471",
@@ -15861,7 +15861,7 @@
         "comedy",
         "bouncy"
       ],
-      "recommended_use_zh": "卡通失误、快速动作喜剧；原文件含两个小版本",
+      "recommended_use_zh": "Cartoon blunders, fast physical comedy; original file includes two short versions",
       "author": "Kevin MacLeod",
       "source_id": "bgm-fluffing-a-duck",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
@@ -15918,7 +15918,7 @@
         "disappointment",
         "piano"
       ],
-      "recommended_use_zh": "落空、失落、短暂情绪回落",
+      "recommended_use_zh": "Disappointment, loss, brief emotional dip",
       "author": "Kevin MacLeod",
       "source_id": "bgm-heartbreaking",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100208",
@@ -15971,7 +15971,7 @@
         "investigation",
         "mysterious"
       ],
-      "recommended_use_zh": "疑点揭示、搞怪侦查、对白下的好奇感",
+      "recommended_use_zh": "Clue reveals, quirky sleuthing, curiosity under dialogue",
       "author": "Kevin MacLeod",
       "source_id": "bgm-investigations",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100646",
@@ -16029,7 +16029,7 @@
         "ironic",
         "jazzy"
       ],
-      "recommended_use_zh": "尴尬等待、冷面反转；源文件刻意做成劣质电梯广播音色",
+      "recommended_use_zh": "Awkward waiting, deadpan twist; source intentionally styled as lo-fi elevator PA",
       "author": "Kevin MacLeod",
       "source_id": "bgm-local-forecast-elevator",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012",
@@ -16085,7 +16085,7 @@
         "comedy",
         "pizzicato"
       ],
-      "recommended_use_zh": "小聪明计划、铺垫到揭晓的动作喜剧",
+      "recommended_use_zh": "Clever schemes, setup-to-reveal action comedy",
       "author": "Kevin MacLeod",
       "source_id": "bgm-marty-gots-a-plan",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500015",
@@ -16142,7 +16142,7 @@
         "comedy",
         "bouncy"
       ],
-      "recommended_use_zh": "荒诞日常、轻喜剧动作、轻松反转",
+      "recommended_use_zh": "Absurd everyday life, light comedy action, playful twists",
       "author": "Kevin MacLeod",
       "source_id": "bgm-monkeys-spinning-monkeys",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
@@ -16199,7 +16199,7 @@
         "calm",
         "hopeful"
       ],
-      "recommended_use_zh": "温暖落点、平静叙述、安静晨间",
+      "recommended_use_zh": "Warm landing, calm narration, quiet morning",
       "author": "Kevin MacLeod",
       "source_id": "bgm-morning",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300003",
@@ -16258,7 +16258,7 @@
         "scheming",
         "fast"
       ],
-      "recommended_use_zh": "加速计划、快速蒙太奇、狡黠预备动作",
+      "recommended_use_zh": "Accelerating scheme, fast montage, sly wind-up",
       "author": "Kevin MacLeod",
       "source_id": "bgm-scheming-weasel-faster",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100085",
@@ -16316,7 +16316,7 @@
         "sneaking",
         "mysterious"
       ],
-      "recommended_use_zh": "鬼祟计划、偷看、调查中的笑点",
+      "recommended_use_zh": "Sneaky plan, peeking, comedic investigation",
       "author": "Kevin MacLeod",
       "source_id": "bgm-sneaky-snitch",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
@@ -16374,7 +16374,7 @@
         "action",
         "intense"
       ],
-      "recommended_use_zh": "史诗冲突、紧张升级、短促战斗；旁白时需降音量",
+      "recommended_use_zh": "Epic clash, rising tension, brief combat; duck volume during narration",
       "author": "Kevin MacLeod",
       "source_id": "bgm-volatile-reaction",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400039",
@@ -24588,7 +24588,7 @@
         "action",
         "dark-comedy"
       ],
-      "recommended_use_zh": "像素战斗、关底对决、游戏失误笑点",
+      "recommended_use_zh": "Pixel battle, boss showdown, game-over comedy",
       "author": "Kevin MacLeod",
       "source_id": "bgm-8bit-dungeon-boss",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200067",
@@ -24643,7 +24643,7 @@
         "comedy",
         "short"
       ],
-      "recommended_use_zh": "短段落切换、轻快任务、90年代游戏式铺垫",
+      "recommended_use_zh": "Short segment transitions, brisk tasks, 90s game-style setup",
       "author": "Kevin MacLeod",
       "source_id": "bgm-ambler",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300019",
@@ -24701,7 +24701,7 @@
         "adventure",
         "bright"
       ],
-      "recommended_use_zh": "像素冒险、探索、任务推进、游戏式解释",
+      "recommended_use_zh": "Pixel adventure, exploration, quest progression, game-style explainer",
       "author": "Kevin MacLeod",
       "source_id": "bgm-bit-quest",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500073",
@@ -24756,7 +24756,7 @@
         "bossa-nova",
         "warm"
       ],
-      "recommended_use_zh": "温暖咖啡馆、都市日常、较轻的爵士律动",
+      "recommended_use_zh": "Warm cafe, urban everyday life, light jazz groove",
       "author": "Kevin MacLeod",
       "source_id": "bgm-bossabossa",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600055",
@@ -24815,7 +24815,7 @@
         "grooving",
         "information"
       ],
-      "recommended_use_zh": "知识解释、科技信息、工作流程、节奏蒙太奇",
+      "recommended_use_zh": "Knowledge explainer, tech info, workflow, rhythmic montage",
       "author": "Kevin MacLeod",
       "source_id": "bgm-cipher",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844",
@@ -24874,7 +24874,7 @@
         "horror",
         "unnerving"
       ],
-      "recommended_use_zh": "怪异童话、悬疑危机、隐约不安",
+      "recommended_use_zh": "Eerie fairy tale, suspenseful crisis, subtle unease",
       "author": "Kevin MacLeod",
       "source_id": "bgm-darkest-child",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100783",
@@ -24929,7 +24929,7 @@
         "dramatic",
         "loopable"
       ],
-      "recommended_use_zh": "选择前的压力、秘密揭示、低频悬念",
+      "recommended_use_zh": "Pressure before a choice, secret reveal, low-frequency suspense",
       "author": "Kevin MacLeod",
       "source_id": "bgm-decisions",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100756",
@@ -24984,7 +24984,7 @@
         "relaxed",
         "voiceover-friendly"
       ],
-      "recommended_use_zh": "轻松解释、温和叙述、少抢对白的背景",
+      "recommended_use_zh": "Light explainer, gentle narration, unobtrusive background",
       "author": "Kevin MacLeod",
       "source_id": "bgm-easy-lemon",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076",
@@ -25044,7 +25044,7 @@
         "battle",
         "building"
       ],
-      "recommended_use_zh": "集结、战场、连续升级的史诗大场面",
+      "recommended_use_zh": "Gathering forces, battlefield, escalating epic spectacle",
       "author": "Kevin MacLeod",
       "source_id": "bgm-five-armies",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100875",
@@ -25099,7 +25099,7 @@
         "light-dance",
         "clean"
       ],
-      "recommended_use_zh": "干净电子节奏、操作步骤、效率与完成感",
+      "recommended_use_zh": "Clean electronic beat, action steps, efficiency and completion",
       "author": "Kevin MacLeod",
       "source_id": "bgm-getting-it-done",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800004",
@@ -25158,7 +25158,7 @@
         "action",
         "dark"
       ],
-      "recommended_use_zh": "强者登场、冲突升级、历史或神话动作场面",
+      "recommended_use_zh": "Heavy hitter entrance, escalating conflict, historical or mythic action",
       "author": "Kevin MacLeod",
       "source_id": "bgm-hitman",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300013",
@@ -25213,7 +25213,7 @@
         "guitar",
         "grooving"
       ],
-      "recommended_use_zh": "松弛日常、暖色生活场景、慢节奏解释",
+      "recommended_use_zh": "Relaxed everyday life, warm living spaces, slow-paced explainer",
       "author": "Kevin MacLeod",
       "source_id": "bgm-impact-moderato",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100618",
@@ -25273,7 +25273,7 @@
         "retro-game",
         "upbeat"
       ],
-      "recommended_use_zh": "90年代游戏式轻快喜剧、信息列举、利落动作",
+      "recommended_use_zh": "90s game-style upbeat comedy, item lists, crisp actions",
       "author": "Kevin MacLeod",
       "source_id": "bgm-jaunty-gumption",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300017",
@@ -25330,7 +25330,7 @@
         "fast",
         "bouncy"
       ],
-      "recommended_use_zh": "快速喜剧追逐、越忙越乱、轻快蒙太奇",
+      "recommended_use_zh": "Fast comedy chase, escalating chaos, brisk montage",
       "author": "Kevin MacLeod",
       "source_id": "bgm-meatball-parade",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500014",
@@ -25387,7 +25387,7 @@
         "comedy",
         "clumsy"
       ],
-      "recommended_use_zh": "笨拙失误、老式闹剧、动作连锁反应",
+      "recommended_use_zh": "Clumsy blunder, classic slapstick, chain-reaction comedy",
       "author": "Kevin MacLeod",
       "source_id": "bgm-merry-go",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100731",
@@ -25444,7 +25444,7 @@
         "jazzy",
         "grooving"
       ],
-      "recommended_use_zh": "古怪日常、繁琐办事、冷幽默蒙太奇",
+      "recommended_use_zh": "Quirky routine, tedious errands, deadpan comedy montage",
       "author": "Kevin MacLeod",
       "source_id": "bgm-quirky-dog",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500053",
@@ -25500,7 +25500,7 @@
         "sneaking",
         "mysterious"
       ],
-      "recommended_use_zh": "诈骗小计划、潜行、一步步推进的小阴谋",
+      "recommended_use_zh": "Petty scam scheme, sneaking, step-by-step mischief",
       "author": "Kevin MacLeod",
       "source_id": "bgm-sneaky-adventure",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100644",
@@ -25557,7 +25557,7 @@
         "plucked",
         "storytelling"
       ],
-      "recommended_use_zh": "古代故事开场、旅行、平静的历史叙述；古代感配乐而非历史考据复原",
+      "recommended_use_zh": "Ancient story opening, journey, calm historical narration; ancient-inspired score rather than historical reconstruction",
       "author": "Kevin MacLeod",
       "source_id": "bgm-teller-of-the-tales",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400020",
@@ -25612,7 +25612,7 @@
         "mystical",
         "dark"
       ],
-      "recommended_use_zh": "古代神庙、希腊神话氛围、神秘仪式；古代感配乐而非历史考据复原",
+      "recommended_use_zh": "Ancient temple, Greek myth atmosphere, mystery ritual; ancient-inspired score rather than historical reconstruction",
       "author": "Kevin MacLeod",
       "source_id": "bgm-temple-of-the-manes",
       "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100053",
@@ -49196,9 +49196,9 @@
   "selection_profiles": {
     "B1": {
       "opening": {
-        "intent": "极简线稿：可选开场配乐；先确认故事语气",
+        "intent": "Minimal Line Art: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -49208,17 +49208,17 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "极简线稿：只强调一次读得懂的反应",
+        "intent": "Minimal Line Art: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": null
       },
       "prop-handoff": {
-        "intent": "极简线稿：道具接触对齐手部接触帧",
+        "intent": "Minimal Line Art: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -49228,9 +49228,9 @@
         }
       },
       "walk": {
-        "intent": "极简线稿：脚步跟随落脚与地面",
+        "intent": "Minimal Line Art: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -49240,9 +49240,9 @@
         }
       },
       "transition": {
-        "intent": "极简线稿：少量有动因的声音转场",
+        "intent": "Minimal Line Art: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": {
@@ -49252,9 +49252,9 @@
         }
       },
       "tension": {
-        "intent": "极简线稿：悬念只在剧情需要时启用",
+        "intent": "Minimal Line Art: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -49264,9 +49264,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "极简线稿：温暖、松弛段落",
+        "intent": "Minimal Line Art: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -49276,9 +49276,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "极简线稿：只在有真实信息状态变化时提示",
+        "intent": "Minimal Line Art: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -49288,9 +49288,9 @@
         }
       },
       "ambience": {
-        "intent": "极简线稿：由地点和天气选择环境底",
+        "intent": "Minimal Line Art: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -49300,9 +49300,9 @@
         }
       },
       "action": {
-        "intent": "极简线稿：接触先于装饰",
+        "intent": "Minimal Line Art: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -49313,9 +49313,9 @@
         }
       },
       "ending": {
-        "intent": "极简线稿：结尾允许留白",
+        "intent": "Minimal Line Art: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": null
@@ -49323,9 +49323,9 @@
     },
     "B2": {
       "opening": {
-        "intent": "彩色手绘：可选开场配乐；先确认故事语气",
+        "intent": "Colorful Hand-Drawn: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -49335,17 +49335,17 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "彩色手绘：只强调一次读得懂的反应",
+        "intent": "Colorful Hand-Drawn: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": null
       },
       "prop-handoff": {
-        "intent": "彩色手绘：道具接触对齐手部接触帧",
+        "intent": "Colorful Hand-Drawn: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -49355,9 +49355,9 @@
         }
       },
       "walk": {
-        "intent": "彩色手绘：脚步跟随落脚与地面",
+        "intent": "Colorful Hand-Drawn: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -49367,17 +49367,17 @@
         }
       },
       "transition": {
-        "intent": "彩色手绘：少量有动因的声音转场",
+        "intent": "Colorful Hand-Drawn: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": null
       },
       "tension": {
-        "intent": "彩色手绘：悬念只在剧情需要时启用",
+        "intent": "Colorful Hand-Drawn: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -49387,9 +49387,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "彩色手绘：温暖、松弛段落",
+        "intent": "Colorful Hand-Drawn: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -49399,9 +49399,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "彩色手绘：只在有真实信息状态变化时提示",
+        "intent": "Colorful Hand-Drawn: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -49411,9 +49411,9 @@
         }
       },
       "ambience": {
-        "intent": "彩色手绘：由地点和天气选择环境底",
+        "intent": "Colorful Hand-Drawn: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -49423,9 +49423,9 @@
         }
       },
       "action": {
-        "intent": "彩色手绘：接触先于装饰",
+        "intent": "Colorful Hand-Drawn: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -49436,9 +49436,9 @@
         }
       },
       "ending": {
-        "intent": "彩色手绘：结尾允许留白",
+        "intent": "Colorful Hand-Drawn: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": null
@@ -49446,9 +49446,9 @@
     },
     "B3": {
       "opening": {
-        "intent": "复古电视：可选开场配乐；先确认故事语气",
+        "intent": "Retro TV: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -49458,17 +49458,17 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "复古电视：只强调一次读得懂的反应",
+        "intent": "Retro TV: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": null
       },
       "prop-handoff": {
-        "intent": "复古电视：道具接触对齐手部接触帧",
+        "intent": "Retro TV: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -49478,9 +49478,9 @@
         }
       },
       "walk": {
-        "intent": "复古电视：脚步跟随落脚与地面",
+        "intent": "Retro TV: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -49490,9 +49490,9 @@
         }
       },
       "transition": {
-        "intent": "复古电视：少量有动因的声音转场",
+        "intent": "Retro TV: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": {
@@ -49502,9 +49502,9 @@
         }
       },
       "tension": {
-        "intent": "复古电视：悬念只在剧情需要时启用",
+        "intent": "Retro TV: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -49514,9 +49514,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "复古电视：温暖、松弛段落",
+        "intent": "Retro TV: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -49526,9 +49526,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "复古电视：只在有真实信息状态变化时提示",
+        "intent": "Retro TV: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -49538,9 +49538,9 @@
         }
       },
       "ambience": {
-        "intent": "复古电视：由地点和天气选择环境底",
+        "intent": "Retro TV: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -49550,9 +49550,9 @@
         }
       },
       "action": {
-        "intent": "复古电视：接触先于装饰",
+        "intent": "Retro TV: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -49563,9 +49563,9 @@
         }
       },
       "ending": {
-        "intent": "复古电视：结尾允许留白",
+        "intent": "Retro TV: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": null
@@ -49573,9 +49573,9 @@
     },
     "B4": {
       "opening": {
-        "intent": "求生短剧：可选开场配乐；先确认故事语气",
+        "intent": "Survival Thriller: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -49585,17 +49585,17 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "求生短剧：只强调一次读得懂的反应",
+        "intent": "Survival Thriller: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": null
       },
       "prop-handoff": {
-        "intent": "求生短剧：道具接触对齐手部接触帧",
+        "intent": "Survival Thriller: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -49605,9 +49605,9 @@
         }
       },
       "walk": {
-        "intent": "求生短剧：脚步跟随落脚与地面",
+        "intent": "Survival Thriller: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -49617,17 +49617,17 @@
         }
       },
       "transition": {
-        "intent": "求生短剧：少量有动因的声音转场",
+        "intent": "Survival Thriller: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": null
       },
       "tension": {
-        "intent": "求生短剧：悬念只在剧情需要时启用",
+        "intent": "Survival Thriller: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -49637,9 +49637,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "求生短剧：温暖、松弛段落",
+        "intent": "Survival Thriller: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -49649,9 +49649,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "求生短剧：只在有真实信息状态变化时提示",
+        "intent": "Survival Thriller: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -49661,9 +49661,9 @@
         }
       },
       "ambience": {
-        "intent": "求生短剧：由地点和天气选择环境底",
+        "intent": "Survival Thriller: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -49673,9 +49673,9 @@
         }
       },
       "action": {
-        "intent": "求生短剧：接触先于装饰",
+        "intent": "Survival Thriller: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -49686,9 +49686,9 @@
         }
       },
       "ending": {
-        "intent": "求生短剧：结尾允许留白",
+        "intent": "Survival Thriller: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": null
@@ -49696,9 +49696,9 @@
     },
     "B5": {
       "opening": {
-        "intent": "角色解说：可选开场配乐；先确认故事语气",
+        "intent": "Avatar Explainer: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -49708,9 +49708,9 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "角色解说：只强调一次读得懂的反应",
+        "intent": "Avatar Explainer: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": {
@@ -49720,9 +49720,9 @@
         }
       },
       "prop-handoff": {
-        "intent": "角色解说：道具接触对齐手部接触帧",
+        "intent": "Avatar Explainer: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -49732,9 +49732,9 @@
         }
       },
       "walk": {
-        "intent": "角色解说：脚步跟随落脚与地面",
+        "intent": "Avatar Explainer: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -49744,9 +49744,9 @@
         }
       },
       "transition": {
-        "intent": "角色解说：少量有动因的声音转场",
+        "intent": "Avatar Explainer: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": {
@@ -49756,9 +49756,9 @@
         }
       },
       "tension": {
-        "intent": "角色解说：悬念只在剧情需要时启用",
+        "intent": "Avatar Explainer: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -49768,9 +49768,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "角色解说：温暖、松弛段落",
+        "intent": "Avatar Explainer: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -49780,9 +49780,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "角色解说：只在有真实信息状态变化时提示",
+        "intent": "Avatar Explainer: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -49792,9 +49792,9 @@
         }
       },
       "ambience": {
-        "intent": "角色解说：由地点和天气选择环境底",
+        "intent": "Avatar Explainer: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -49804,9 +49804,9 @@
         }
       },
       "action": {
-        "intent": "角色解说：接触先于装饰",
+        "intent": "Avatar Explainer: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -49817,9 +49817,9 @@
         }
       },
       "ending": {
-        "intent": "角色解说：结尾允许留白",
+        "intent": "Avatar Explainer: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": {
@@ -49835,9 +49835,9 @@
     },
     "B6": {
       "opening": {
-        "intent": "动感 Meme：可选开场配乐；先确认故事语气",
+        "intent": "Dynamic Meme: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -49847,9 +49847,9 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "动感 Meme：只强调一次读得懂的反应",
+        "intent": "Dynamic Meme: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": {
@@ -49859,9 +49859,9 @@
         }
       },
       "prop-handoff": {
-        "intent": "动感 Meme：道具接触对齐手部接触帧",
+        "intent": "Dynamic Meme: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -49871,9 +49871,9 @@
         }
       },
       "walk": {
-        "intent": "动感 Meme：脚步跟随落脚与地面",
+        "intent": "Dynamic Meme: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -49883,9 +49883,9 @@
         }
       },
       "transition": {
-        "intent": "动感 Meme：少量有动因的声音转场",
+        "intent": "Dynamic Meme: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": {
@@ -49895,9 +49895,9 @@
         }
       },
       "tension": {
-        "intent": "动感 Meme：悬念只在剧情需要时启用",
+        "intent": "Dynamic Meme: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -49907,9 +49907,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "动感 Meme：温暖、松弛段落",
+        "intent": "Dynamic Meme: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -49919,9 +49919,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "动感 Meme：只在有真实信息状态变化时提示",
+        "intent": "Dynamic Meme: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -49931,9 +49931,9 @@
         }
       },
       "ambience": {
-        "intent": "动感 Meme：由地点和天气选择环境底",
+        "intent": "Dynamic Meme: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -49943,9 +49943,9 @@
         }
       },
       "action": {
-        "intent": "动感 Meme：接触先于装饰",
+        "intent": "Dynamic Meme: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -49956,9 +49956,9 @@
         }
       },
       "ending": {
-        "intent": "动感 Meme：结尾允许留白",
+        "intent": "Dynamic Meme: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": {
@@ -49974,9 +49974,9 @@
     },
     "B7": {
       "opening": {
-        "intent": "像素剧场：可选开场配乐；先确认故事语气",
+        "intent": "Pixel Theater: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -49986,9 +49986,9 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "像素剧场：只强调一次读得懂的反应",
+        "intent": "Pixel Theater: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": {
@@ -50002,9 +50002,9 @@
         }
       },
       "prop-handoff": {
-        "intent": "像素剧场：道具接触对齐手部接触帧",
+        "intent": "Pixel Theater: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -50014,9 +50014,9 @@
         }
       },
       "walk": {
-        "intent": "像素剧场：脚步跟随落脚与地面",
+        "intent": "Pixel Theater: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -50026,9 +50026,9 @@
         }
       },
       "transition": {
-        "intent": "像素剧场：少量有动因的声音转场",
+        "intent": "Pixel Theater: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": {
@@ -50038,9 +50038,9 @@
         }
       },
       "tension": {
-        "intent": "像素剧场：悬念只在剧情需要时启用",
+        "intent": "Pixel Theater: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -50050,9 +50050,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "像素剧场：温暖、松弛段落",
+        "intent": "Pixel Theater: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -50062,9 +50062,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "像素剧场：只在有真实信息状态变化时提示",
+        "intent": "Pixel Theater: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -50074,9 +50074,9 @@
         }
       },
       "ambience": {
-        "intent": "像素剧场：由地点和天气选择环境底",
+        "intent": "Pixel Theater: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -50086,9 +50086,9 @@
         }
       },
       "action": {
-        "intent": "像素剧场：接触先于装饰",
+        "intent": "Pixel Theater: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -50098,9 +50098,9 @@
         }
       },
       "ending": {
-        "intent": "像素剧场：结尾允许留白",
+        "intent": "Pixel Theater: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": {
@@ -50116,9 +50116,9 @@
     },
     "B8": {
       "opening": {
-        "intent": "希腊神话：可选开场配乐；先确认故事语气",
+        "intent": "Greek Mythology: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -50128,17 +50128,17 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "希腊神话：只强调一次读得懂的反应",
+        "intent": "Greek Mythology: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": null
       },
       "prop-handoff": {
-        "intent": "希腊神话：道具接触对齐手部接触帧",
+        "intent": "Greek Mythology: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -50148,9 +50148,9 @@
         }
       },
       "walk": {
-        "intent": "希腊神话：脚步跟随落脚与地面",
+        "intent": "Greek Mythology: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": {
@@ -50160,9 +50160,9 @@
         }
       },
       "transition": {
-        "intent": "希腊神话：少量有动因的声音转场",
+        "intent": "Greek Mythology: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": {
@@ -50172,9 +50172,9 @@
         }
       },
       "tension": {
-        "intent": "希腊神话：悬念只在剧情需要时启用",
+        "intent": "Greek Mythology: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": {
           "roles_any": [
@@ -50184,9 +50184,9 @@
         "sfx": null
       },
       "warm": {
-        "intent": "希腊神话：温暖、松弛段落",
+        "intent": "Greek Mythology: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -50196,9 +50196,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "希腊神话：只在有真实信息状态变化时提示",
+        "intent": "Greek Mythology: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -50208,9 +50208,9 @@
         }
       },
       "ambience": {
-        "intent": "希腊神话：由地点和天气选择环境底",
+        "intent": "Greek Mythology: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": {
@@ -50220,9 +50220,9 @@
         }
       },
       "action": {
-        "intent": "希腊神话：接触先于装饰",
+        "intent": "Greek Mythology: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -50233,9 +50233,9 @@
         }
       },
       "ending": {
-        "intent": "希腊神话：结尾允许留白",
+        "intent": "Greek Mythology: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": null
@@ -50243,9 +50243,9 @@
     },
     "B9": {
       "opening": {
-        "intent": "白板图解：可选开场配乐；先确认故事语气",
+        "intent": "Whiteboard Animation: optional opening score; confirm story tone first",
         "notes": [
-          "延续已确认配乐时跳过本次选曲；候选不表示全部叠加。"
+          "Skip track selection when continuing an approved score; candidates are not meant to be stacked together."
         ],
         "music": {
           "roles_any": [
@@ -50255,17 +50255,17 @@
         "sfx": null
       },
       "reaction": {
-        "intent": "白板图解：只强调一次读得懂的反应",
+        "intent": "Whiteboard Animation: emphasize only a single readable reaction",
         "notes": [
-          "表情先成立，音效可留空；笑声只用于确有笑声的场面，禁止每次反应都播罐头笑声。"
+          "Let the expression land first—SFX can stay empty; use laughter only when someone actually laughs, never canned laughter on every reaction."
         ],
         "music": null,
         "sfx": null
       },
       "prop-handoff": {
-        "intent": "白板图解：道具接触对齐手部接触帧",
+        "intent": "Whiteboard Animation: prop contacts align to hand-contact frames",
         "notes": [
-          "先按实际道具用 search 精选纸张、硬币或衣料；没有可闻接触可保持静音。"
+          "Use search to pick paper, coin, or cloth sounds per actual prop; stay silent if there is no audible contact."
         ],
         "music": null,
         "sfx": {
@@ -50275,17 +50275,17 @@
         }
       },
       "walk": {
-        "intent": "白板图解：脚步跟随落脚与地面",
+        "intent": "Whiteboard Animation: footsteps follow footfalls and surface",
         "notes": [
-          "按画面地面和远近试听；不可连续平铺脚步，不可把环境人群的移动都配成近景主角脚步。"
+          "Audition against on-screen surface and distance; never loop footsteps flatly or score crowd movement as close-up hero footsteps."
         ],
         "music": null,
         "sfx": null
       },
       "transition": {
-        "intent": "白板图解：少量有动因的声音转场",
+        "intent": "Whiteboard Animation: sparing, motivated sound transitions",
         "notes": [
-          "切镜不自动加 whoosh。B3 的界面切换声是风格化候选，不冒称真实电视开关或 CRT 录音。"
+          "Do not auto-add whoosh on cuts. B3 UI switch sounds are stylized candidates, not real TV switch or CRT recordings."
         ],
         "music": null,
         "sfx": {
@@ -50295,17 +50295,17 @@
         }
       },
       "tension": {
-        "intent": "白板图解：悬念只在剧情需要时启用",
+        "intent": "Whiteboard Animation: use suspense only when plot requires it",
         "notes": [
-          "不要因画风固定悬疑配乐；对白重点可选择突然抽空音乐。"
+          "Do not lock suspense music to a style; key dialogue beats may drop music out suddenly."
         ],
         "music": null,
         "sfx": null
       },
       "warm": {
-        "intent": "白板图解：温暖、松弛段落",
+        "intent": "Whiteboard Animation: warm, relaxed passages",
         "notes": [
-          "不是所有场景都要有音乐；B8古代感是现代配乐选择，不是历史考据复原。"
+          "Not every scene needs music; B8 ancient feel is a modern scoring choice, not historical reconstruction."
         ],
         "music": {
           "roles_any": [
@@ -50315,9 +50315,9 @@
         "sfx": null
       },
       "diagram": {
-        "intent": "白板图解：只在有真实信息状态变化时提示",
+        "intent": "Whiteboard Animation: cue only on real information state changes",
         "notes": [
-          "选中/完成只保留一个柔和点声。B9 禁止给每笔线条、每次滚动持续叠加拟音。"
+          "Keep only a single soft dot sound for selection/completion. B9 forbids stacking continuous Foley on every line stroke or scroll."
         ],
         "music": null,
         "sfx": {
@@ -50327,17 +50327,17 @@
         }
       },
       "ambience": {
-        "intent": "白板图解：由地点和天气选择环境底",
+        "intent": "Whiteboard Animation: choose ambience bed by location and weather",
         "notes": [
-          "用地点、天气和 indoor/outdoor 继续过滤；自然声不能当餐厅 room tone，loop-candidate 不等于无缝循环。"
+          "Filter further by location, weather, and indoor/outdoor; nature audio cannot replace restaurant room tone, and loop-candidate does not mean seamless loop."
         ],
         "music": null,
         "sfx": null
       },
       "action": {
-        "intent": "白板图解：接触先于装饰",
+        "intent": "Whiteboard Animation: contact before decoration",
         "notes": [
-          "SFX 是接触候选，按材质和动作核对；禁止只因画面移动就随机播放碰撞声。"
+          "SFX are contact candidates—verify against material and action; never play random impacts just because something moves on screen."
         ],
         "music": null,
         "sfx": {
@@ -50347,9 +50347,9 @@
         }
       },
       "ending": {
-        "intent": "白板图解：结尾允许留白",
+        "intent": "Whiteboard Animation: silence/space allowed at the ending",
         "notes": [
-          "短音乐句是可选落点，不计入长配乐，也不和整段配乐无脑叠加。"
+          "Musical stingers are optional landing cues, not counted as full music, and should not be blindly stacked over full scores."
         ],
         "music": null,
         "sfx": null
@@ -50357,9 +50357,9 @@
     },
     "*": {
       "paper-handoff": {
-        "intent": "纸张、信件、书本接触候选",
+        "intent": "Paper, letter, and book contact candidates",
         "notes": [
-          "按递交、放下、折叠或翻页的实际动作 search 二筛；不换掉已确认配音。"
+          "Filter via search by actual handoff, set-down, fold, or page-turn action; do not replace approved voiceover."
         ],
         "music": null,
         "sfx": {
@@ -50369,9 +50369,9 @@
         }
       },
       "drinking": {
-        "intent": "杯具、喝饮料候选",
+        "intent": "Cup and drinking candidates",
         "notes": [
-          "按杯具材质和接触选择，不把玻璃碎裂声用于喝茶。"
+          "Choose by cup material and contact; do not use glass shattering for drinking tea."
         ],
         "music": null,
         "sfx": {
@@ -50382,9 +50382,9 @@
         }
       },
       "street": {
-        "intent": "街道环境或车辆事件候选",
+        "intent": "Street ambience or vehicle event candidates",
         "notes": [
-          "区分持续底声与一次经过；高速公路底声不能冒充安静小巷。"
+          "Distinguish continuous beds from single pass-bys; highway noise cannot pass for a quiet alley."
         ],
         "music": null,
         "sfx": {
@@ -50395,9 +50395,9 @@
         }
       },
       "rain": {
-        "intent": "按画面雨量选择雨底",
+        "intent": "Choose rain bed by on-screen rain intensity",
         "notes": [
-          "核对室内外、雨量和循环接缝。"
+          "Check indoor/outdoor, rain intensity, and loop seams."
         ],
         "music": null,
         "sfx": {
@@ -50407,9 +50407,9 @@
         }
       },
       "forest": {
-        "intent": "自然环境候选",
+        "intent": "Nature ambience candidates",
         "notes": [
-          "按地点与时段选择，不把鸟鸣默认铺进城市室内。"
+          "Choose by location and time of day; do not default birdsong into urban interiors."
         ],
         "music": null,
         "sfx": {
@@ -50420,9 +50420,9 @@
         }
       },
       "applause": {
-        "intent": "确有掌声的场景",
+        "intent": "Scenes with actual applause",
         "notes": [
-          "整段是来源录音，按实际人数/空间取合适片段；禁止把人物惊讶自动配成掌声。"
+          "Full clip is a source recording—trim to fit crowd size and space; never auto-score character surprise as applause."
         ],
         "music": null,
         "sfx": {
@@ -50432,9 +50432,9 @@
         }
       },
       "phone": {
-        "intent": "可见电话操作的拟音候选",
+        "intent": "Foley candidates for visible phone actions",
         "notes": [
-          "按年代和画面电话的真实动作核对。"
+          "Verify against era and actual on-screen phone action."
         ],
         "music": null,
         "sfx": {
@@ -50444,9 +50444,9 @@
         }
       },
       "money": {
-        "intent": "钱币、纸钞接触候选",
+        "intent": "Coin and banknote contact candidates",
         "notes": [
-          "按实际道具二筛，不把零钱声配在纸钞飘落上。"
+          "Filter by actual prop; do not put coin clinks on falling paper bills."
         ],
         "music": null,
         "sfx": {
@@ -50456,9 +50456,9 @@
         }
       },
       "water": {
-        "intent": "水动作或水底声候选",
+        "intent": "Water action or water-bed candidates",
         "notes": [
-          "先区分泼水、倒水、溪流或持续水底，再搜索具体词。"
+          "Distinguish splashes, pouring, streams, or continuous water beds first before searching specific terms."
         ],
         "music": null,
         "sfx": {
@@ -50470,9 +50470,9 @@
         }
       },
       "door": {
-        "intent": "开关、门锁与门接触候选",
+        "intent": "Switch, lock, and door contact candidates",
         "notes": [
-          "锁、钥匙、木门和车门不互换；选与画面接触一致的声音。"
+          "Do not swap locks, keys, wooden doors, and car doors; pick the sound matching on-screen contact."
         ],
         "music": null,
         "sfx": {
@@ -50482,9 +50482,9 @@
         }
       },
       "animal": {
-        "intent": "剧情确需的动物候选",
+        "intent": "Animal sound candidates when genuinely needed by plot",
         "notes": [
-          "按实际物种、表情和远近搜索，不自动对所有背景动物加声。"
+          "Search by actual species, expression, and distance; do not auto-add sound to all background animals."
         ],
         "music": null,
         "sfx": {
@@ -50494,9 +50494,9 @@
         }
       },
       "horse": {
-        "intent": "马匹落蹄的拟音候选",
+        "intent": "Horse hoof-step Foley candidates",
         "notes": [
-          "按步态/地面/蹄触帧编辑；有些是手工拟音，不是实马录音，也不是完整马车车轮与木架声。"
+          "Edit to gait, surface, and hoof-contact frames; some are handmade Foley rather than real horse recordings or full carriage wheel/wood audio."
         ],
         "music": null,
         "sfx": {
@@ -50506,9 +50506,9 @@
         }
       },
       "comic-cut": {
-        "intent": "喜剧停顿或包袱落点",
+        "intent": "Comedic pause or punchline landing",
         "notes": [
-          "Record scratch、rimshot 和鼓滚只选适合笑点的一种；不是每个切镜都加，也不自动改变配音速度。"
+          "Pick only one of record scratch, rimshot, or drum roll when it fits the punchline; do not add to every cut or alter narration speed."
         ],
         "music": null,
         "sfx": {
@@ -50518,9 +50518,9 @@
         }
       },
       "indoor-appliance": {
-        "intent": "画面确有冷柜的机械底噪",
+        "intent": "Scene actually has cooler mechanical hum",
         "notes": [
-          "目前是便利店饮料冰柜声，不冒称安静 room tone 或餐厅人群交谈；按景别弱铺。"
+          "Currently a convenience-store beverage cooler hum; do not pass off as quiet room tone or restaurant chatter; lay low by shot size."
         ],
         "music": null,
         "sfx": {

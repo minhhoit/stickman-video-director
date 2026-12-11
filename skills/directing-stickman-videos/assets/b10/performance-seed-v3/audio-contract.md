@@ -1,17 +1,17 @@
-# V2 声音约定
+# V2 Audio Contract
 
-原音乐、环境声及全部原接触声继续复用。新增两次小步落地与一次叶片轻触，严格从已确认 V2 动作节点派生，不给摆腿、字幕或松手凭空添加响声。新增声具有很短的露台墙面反射，轻、近、干，不改变原曲节奏。
+The original music, ambience, and all original contact sounds continue to be reused. Two small foot-landing steps and one gentle leaf touch are added, strictly derived from confirmed V2 action nodes without inventing sounds for leg swings, captions, or finger releases. The new sounds feature a very short balcony-wall reflection—light, close, and dry—without altering the original musical tempo.
 
-音乐 `audio/music.wav` 和环境声 `audio/ambience.wav` 文件 SHA256 与 V1 一致。`audio/effects-v2-additions.wav` 仅含新增声；`audio/effects.wav` 是完整音效轨。与音乐、环境声同为全长 18 秒、48 kHz 双声道浮点 WAV，可线性相加重组 `audio/mix.wav`（只存在浮点舍入误差）。V1 原基底与合成源码存档在 `audio/basis/`；当前 `source/make_audio.py` 只做局部合成补丁，不重新谱曲。
+The `audio/music.wav` and `audio/ambience.wav` file SHA-256 hashes match V1 identically. `audio/effects-v2-additions.wav` contains only the added sounds; `audio/effects.wav` is the complete SFX track. Together with music and ambience, all are full-length 18-second, 48 kHz stereo float WAVs that sum linearly to reconstruct `audio/mix.wav` (with only floating-point rounding error). The original V1 basis and synthesis source code are archived in `audio/basis/`; the current `source/make_audio.py` performs only an additive local patch without rescoring.
 
-# V2 声音局部更新
+# V2 Local Audio Update
 
-- 原配乐 `music.wav` 与环境声 `ambience.wav` 按文件 SHA256 原样复用，未重新合成、调音、限幅或归一化。
-- 仅加三处：3.35 秒小步踩地、10.48 秒回步踩地、14.65 秒指尖轻触叶片。脚步为露台陶土地砖上的轻接触，叶片为柔软鲜叶摩擦；没有硬鞋跟、重跺脚、电子点击或魔法音。
-- 摆腿起点 2.76/10.05 秒不额外发声；15.12 秒松叶不添加假接触声。原落籽、压土、纸包、握壶、提壶、7.40–8.92 秒水流和9.75 秒落壶均保留。
-- 新增全长分轨 `effects-v2-additions.wav`，与原音效相加为 `effects.wav`；`mix.wav` 为原实际混音加局部新增声。新事件以外，原音效及原混音的采样均逐点不变。
-- 最终 WAV **-15.99 LUFS / -2.83 dBTP**；18 秒，48 kHz 双声道。分轨相加误差 6.9e-08 为浮点舍入。
-- 历史 V1 原音效、原混音、源码、cue及报告保存在 `audio/basis/`，避免把旧编码测量当作 V2 证明。没有执行视频渲染或封装。
-- 这些是本地合成、哈希及客观测量；实际听感与最终 AAC 听审仍为 **not_checked**，未声称听审通过。全部本地，未上传或发布。
+- Original score `music.wav` and ambience `ambience.wav` are reused bit-for-bit by file SHA-256 without re-synthesis, gain adjustment, limiting, or normalization.
+- Only three additions: small forward step landing at 3.35s, return step landing at 10.48s, and gentle fingertip leaf touch at 14.65s. Footsteps are light contacts on terracotta balcony tiles and the leaf touch is soft fresh-leaf friction—no hard heels, heavy stomps, electronic clicks, or magic pops.
+- Leg-swing starts at 2.76/10.05s add no extra sound; leaf release at 15.12s adds no fake contact sound. Original seed drop, soil press, paper packet, can grip, can lift, 7.40–8.92s water pour, and 9.75s can set-down are all retained.
+- Added full-length stem `effects-v2-additions.wav`, summed with original SFX to produce `effects.wav`; `mix.wav` is the original mix plus local additions. Outside the new event windows, original SFX and mix samples are bit-exact unchanged.
+- Final WAV: **-15.99 LUFS / -2.83 dBTP**; 18 seconds, 48 kHz stereo. Stem summation error of 6.9e-08 is floating-point rounding.
+- Historical V1 original SFX, original mix, source code, cues, and reports are preserved in `audio/basis/` to avoid treating older encoded measurements as V2 proof. No video rendering or muxing was performed here.
+- These are local synthesis, hashes, and objective measurements; actual perceived listening and final AAC listening remain **not_checked**, with no listening pass claimed. Everything is local, unuploaded, and unpublished.
 
-具体来源、音符、cue、哈希、测量见 `audio-sources.json`、`audio/cue-manifest.json`、`audio/measurements.json`、`audio/verification.json`。V1 历史声音来源说明继续有效；V2 新声同样为本项目原创程序合成，没有外部音源或新增署名要求。这不等于承诺平台 Content ID 清权。
+Detailed provenance, notes, cues, hashes, and measurements are in `audio-sources.json`, `audio/cue-manifest.json`, `audio/measurements.json`, and `audio/verification.json`. V1 historical audio provenance notes remain valid; V2 additions are likewise original procedural synthesis within this project, with no external audio sources or new attribution requirements. This does not imply platform Content ID clearance.

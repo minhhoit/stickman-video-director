@@ -6,9 +6,9 @@ Plan independent music, narration, native dialogue, SFX and ambience under the [
 
 Style 3 (Prehistoric Hand-Drawn / Dark Comedy) is also supported. Before planning it, read `prehistoric-dark-comedy.md`; its cast-card, earthy palette, setup/escalation/payoff and reaction-pause rules override the generic five-stage, mandatory discussion-ending and device-count checks here. Include distinguishable cast cards and a location/prop continuity plan in Phase A. Treat the story as fictional analogy, not invented historical fact.
 
-Style 4 (Cozy Storytelling / 治愈故事风) uses `cozy-storytelling.md`. In Phase A name a different recognizable main setting for each new planned segment by default, plus wide/close/moving shots inside it. Lock character design, important props and narration; scenery changes intentionally. Respect an explicit single-location request or approved callback. Do not call this style hand-drawn or require the same table/room across all segments.
+Style 4 (Cozy Storytelling) uses `cozy-storytelling.md`. In Phase A name a different recognizable main setting for each new planned segment by default, plus wide/close/moving shots inside it. Lock character design, important props and narration; scenery changes intentionally. Respect an explicit single-location request or approved callback. Do not call this style hand-drawn or require the same table/room across all segments.
 
-Style 5 (Historical Cartoon / 历史卡通风) uses `historical-cartoon.md`. Include its era pack, complete cast cards, location/prop states, exact VO and shared `voice-continuity.md` profile in Phase A. Keep the drawing grammar while adapting clothing, architecture, palette and music to the era. Its narrative-short ending and physical-action pacing override generic discussion-ending and four-device requirements; reactions may pause deliberately. Separate historical facts from invented comic scenes.
+Style 5 (Historical Cartoon) uses `historical-cartoon.md`. Include its era pack, complete cast cards, location/prop states, exact VO and shared `voice-continuity.md` profile in Phase A. Keep the drawing grammar while adapting clothing, architecture, palette and music to the era. Its narrative-short ending and physical-action pacing override generic discussion-ending and four-device requirements; reactions may pause deliberately. Separate historical facts from invented comic scenes.
 
 ## Rewrite the source
 
@@ -42,16 +42,16 @@ When speech is wanted, propose a source-appropriate coherent voice profile after
 
 To break through the 60%+ video completion rate threshold, structure every script through this emotional heartbeat progression:
 
-1. **Stage 1: Golden Hook (黄金钩子)**
+1. **Stage 1: Golden Hook**
    - **Timing**: Flexible based on duration (in short 30s/60s videos, delivered rapidly within the first 2–5 seconds / `[0–3s]` of Clip 1; in 3–5min videos, establishes the premise across the first 5–15 seconds).
    - **Goal**: Ask an unexpected, counter-intuitive question or present a striking visual paradox that instantly creates an irresistible information gap. Never open with slow throat-clearing.
-2. **Stage 2: Disrupting Assumptions (打破常识)**
+2. **Stage 2: Disrupting Assumptions**
    - **Goal**: Articulate the common belief or conventional wisdom that everyone assumes to be true, then shatter it in a single decisive sentence to create cognitive conflict and suspense.
-3. **Stage 3: Unveiling Insider Secrets (拉出内幕)**
+3. **Stage 3: Unveiling Insider Secrets**
    - **Goal**: Pull back the curtain on a little-known technical mechanism, hidden friction, or systemic secret that keeps the audience captivated and curious.
-4. **Stage 4: Ultimate Truth Revelation (真相揭秘)**
+4. **Stage 4: Ultimate Truth Revelation**
    - **Goal**: Deliver the underlying business logic, scientific mechanism, or human psychological truth with complete clarity. Give the audience the satisfying "aha!" breakthrough.
-5. **Stage 5: Elevation & High-Engagement Discussion (升华互动)**
+5. **Stage 5: Elevation & High-Engagement Discussion**
    - **Goal**: Crystallize the takeaway into a memorable punchline, and finish with a provocative, open-ended discussion question that compels viewers to take sides and debate in the comments.
 
 ### Clip allocation by narrative beats and supported duration

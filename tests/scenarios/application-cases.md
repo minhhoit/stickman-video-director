@@ -2,7 +2,7 @@
 
 ## Chinese motivational copy
 
-Source: “别等到完全准备好才开始。行动会暴露问题，也会创造答案。”
+Source: "Don't wait until you're completely ready to start. Action exposes problems and also creates answers."
 
 Settings: 16:9, dark theme
 
@@ -26,7 +26,7 @@ Check: source expansion remains faithful and uses stacked vertical composition.
 
 ## Long source
 
-Source: “你是不是也经常这样？明明什么都还没做，但感觉自己已经累坏了。还没迈出第一步，你的脑子里就已经提前演练了一百种失败的结局。‘万一搞砸了怎么办？’‘别人会怎么笑话我？’最终，你被自己的想法死死困在原地。但真正让你痛苦的往往不是现实，而是脑海中幻想出来的恐惧。真正能打败焦虑的，不是无限地深思熟虑，而是立刻行动。别等一切准备就绪再出发。哪怕只迈出一小步，你也已经赢了那个反复纠结的自己。去试、去犯错、去成长。”
+Source: "Do you often feel this way? You haven't done anything yet, but you already feel exhausted. Before taking the first step, your mind has already rehearsed a hundred failing endings. 'What if I mess it up?' 'How will others laugh at me?' Eventually, you're trapped in place by your own thoughts. Yet what hurts you most is rarely reality—it's the fear invented in your mind. What truly defeats anxiety isn't endless overthinking, but taking action immediately. Don't wait until everything is ready to set off. Even taking one small step means you've already beaten the version of yourself that kept hesitating. Try, make mistakes, and grow."
 
 Settings: 16:9, dark theme
 

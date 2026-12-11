@@ -1,4 +1,4 @@
-# B10 · 生活哲思风 — installed production workflow
+# B10 · Slice of Life — installed production workflow
 
 B10 is a project-local production module of this Skill, not another installation. Read [production](b10-scene-storytelling.md), the mandatory [performance/gait contract](b10-performance-direction.md), [acceptance](b10-scene-storytelling-acceptance.md) and [reference index](../assets/b10/reference-index.json). Choose a palette appropriate to the story; dark/cool and warm-life are equal existing reference branches, not an exhaustive palette list. Honor an existing choice rather than asking again. Defaults: no narration; semantic animated captions, music, Foley and ambience.
 

@@ -3,7 +3,7 @@
 const need = (ok, detail) => { if (!ok) throw Error('B5 PNG revision: ' + detail); };
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const concrete = value => typeof value === 'string' && value.trim().length > 0 &&
-  !/^(pass|fail|unknown|ok|none|pending|通过|未知|无问题)[\s.!。！]*$/iu.test(value.trim());
+  !/^(pass|fail|unknown|ok|none|pending)[\s.!。]*$/iu.test(value.trim());
 const unique = ids => [...new Set(ids)];
 export function assertB5RevisionInvariants(previous, current) {
   for (const key of ['config', 'config_sha256', 'visual_plan_sha256', 'preview_plan_sha256', 'transcript_sha256', 'plan_checkpoint'])

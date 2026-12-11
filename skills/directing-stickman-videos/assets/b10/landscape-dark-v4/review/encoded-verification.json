@@ -1,6 +1,6 @@
 {
   "verified_at": "2026-11-14T13:17:02.575300+00:00",
-  "file": "historical-project/outputs/B10生活剧场风横屏样片/深色夜景-V4窗外昼夜/深色夜景-横屏V4.mp4",
+  "file": "historical-project/outputs/B10-slice-of-life-landscape-samples/dark-night-V4-window-day-night/dark-night-landscape-V4.mp4",
   "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
   "bytes": 4707585,
   "duration": "16.000000",
@@ -53,7 +53,7 @@
   },
   "user_visual_acceptance": {
     "status": "approved",
-    "quote": "可以的，替换吧",
+    "quote": "This works, replace it",
     "scope": "Current dark native 16:9 V4 sample replacement; no release authorization",
     "output_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
     "recorded_at": "2026-11-14T13:27:19.484666+00:00"

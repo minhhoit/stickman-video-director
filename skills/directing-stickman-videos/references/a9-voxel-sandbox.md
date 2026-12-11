@@ -1,4 +1,4 @@
-# A9 · 方块沙盒风 / Voxel Sandbox
+# A9 · Voxel Sandbox
 
 Use the [shared Model Engine workflow](mode-execution-boundaries.md#a-unified-workflow), [production and review contract](a-production-and-review.md) and the A9 requirements below when A9 is selected. For a Flow text-to-video request, submit a standalone prompt with all approved shots, without attaching a still or a prior clip. Use prior takes to identify failures and retain the approved staging and pacing.
 

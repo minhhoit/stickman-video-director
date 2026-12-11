@@ -12,7 +12,7 @@
   "approval": {
     "date": "2026-11-02",
     "source": "crazymei/references/baseline.md",
-    "statement": "这个版本可以"
+    "statement": "This version works"
   },
   "quality_scope": [
     "16:9",

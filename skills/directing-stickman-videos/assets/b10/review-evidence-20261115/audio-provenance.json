@@ -362,8 +362,8 @@
       "audio_description": {
         "speakers": [],
         "dialogue": "",
-        "music": "轻柔治愈的氛围电子合成音",
-        "effects": "手机振动声、微弱提示音"
+        "music": "Soft, soothing ambient electronic synth",
+        "effects": "Phone vibration sound, faint notification chimes"
       },
       "warnings": [
         "Exact video duration is unknown; durationSeconds is an analysis estimate."
@@ -378,8 +378,8 @@
       "audio_description": {
         "speakers": [],
         "dialogue": "",
-        "music": "轻柔低缓的合成器电子乐，伴随着时钟滴答声和舒缓吉他尾音。",
-        "effects": "刷手机的微弱音效和物体放置声。"
+        "music": "Soft, mellow synth electronic music accompanied by clock ticking and a soothing guitar tail.",
+        "effects": "Faint phone-swiping sound effects and object placement sound."
       },
       "warnings": [
         "Exact video duration is unknown; durationSeconds is an analysis estimate."
@@ -394,8 +394,8 @@
       "audio_description": {
         "speakers": [],
         "dialogue": "",
-        "music": "轻快且富有戏剧张力的器乐配乐",
-        "effects": "手机震动蜂鸣声、滑动界面音、时钟嘀嗒声"
+        "music": "Light and dramatic instrumental score",
+        "effects": "Phone vibration buzz, UI swipe sounds, clock ticking"
       },
       "warnings": [
         "Exact video duration is unknown; durationSeconds is an analysis estimate."
@@ -410,8 +410,8 @@
       "audio_description": {
         "speakers": [],
         "dialogue": "",
-        "music": "轻快滑稽的电子低保真合成器节奏乐。",
-        "effects": "极微弱的碗具端起声。"
+        "music": "Light, comical lo-fi electronic synth rhythm track.",
+        "effects": "Very faint sound of lifting a bowl."
       },
       "warnings": [
         "Exact video duration is unknown; durationSeconds is an analysis estimate."

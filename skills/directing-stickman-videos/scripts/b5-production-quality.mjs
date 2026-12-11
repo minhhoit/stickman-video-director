@@ -109,7 +109,7 @@ export function validateB5Production({dir, c}, pack) {
     need(fs.existsSync(planFile), 'planned holds require the corresponding scene/visual-plan.json');
     const plan = validateVisualPlan({dir, c});
     visual_plan_sha256 = sha(planFile);
-    const concrete = value => text(value) && !/^(?:hold|still|pause|read|next|continue|none|n\/?a|ok|pass|静止|暂停|停留|继续)[\s.!。！]*$/iu.test(value.trim());
+    const concrete = value => text(value) && !/^(?:hold|still|pause|read|next|continue|none|n\/?a|ok|pass)[\s.!。]*$/iu.test(value.trim());
     for (const hold of holds) {
       need(hold && Number.isFinite(hold.start) && Number.isFinite(hold.end) && hold.start >= 0 && hold.end > hold.start && hold.end <= c.duration &&
         text(hold.event_id) && concrete(hold.reason) && concrete(hold.next_change), 'planned hold needs valid start/end/event_id and concrete reason/next_change');

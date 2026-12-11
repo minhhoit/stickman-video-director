@@ -17,40 +17,40 @@
       "beat": 1,
       "start": 0.0,
       "end": 1.6,
-      "name": "冲突开场",
-      "visual": "夜里躺在床上划屏，保持连续机位。",
+      "name": "Conflict Opening",
+      "visual": "Lying in bed scrolling at night, holding a continuous camera shot.",
       "on_screen": "Last one."
     },
     {
       "beat": 2,
       "start": 1.6,
       "end": 3.65,
-      "name": "地点与规则",
-      "visual": "墙端线从开场可见，人物从被缘握住自由端，靠近并沿手机底端插接；接触后反馈。保持单卧室原生横屏构图。",
+      "name": "Setting & Rules",
+      "visual": "Wall-side cable is visible from the opening; character grips the free end from the quilt edge, approaches, and inserts along the phone's bottom port; charging feedback follows contact. Preserves single-bedroom native landscape composition.",
       "on_screen": "Just charging."
     },
     {
       "beat": 3,
       "start": 3.65,
       "end": 9.1,
-      "name": "熬夜升级",
-      "visual": "身体连续变换卧姿、时钟跳转、天色变亮；松手后手机落在被子上熄屏，手收回被子。",
+      "name": "Late-Night Escalation",
+      "visual": "Body shifts sleeping positions continuously, clock jumps forward, sky brightens; after letting go, phone drops onto the quilt and screen turns off, hand pulls back under the quilt.",
       "on_screen": "One more. → Still scrolling. → Zzz..."
     },
     {
       "beat": 4,
       "start": 9.1,
       "end": 13.65,
-      "name": "早晨后果",
-      "visual": "来电时手机满电，人物迟缓醒来，伸手刚够到手机时来电已经结束；拿起后看到未接来电，垂头疲惫。",
+      "name": "Morning Consequence",
+      "visual": "Phone is fully charged when a call arrives; character wakes sluggishly, reaches out just as the call ends; picks it up, sees Missed Call, and hangs head in exhaustion.",
       "on_screen": "7:30 AM. The call. → Missed call."
     },
     {
       "beat": 5,
       "start": 13.65,
       "end": 16.0,
-      "name": "主题收束",
-      "visual": "维持疲惫坐姿，保留 V4 横屏镜头与场景；HUD退出后，两行收束文案浮现，16秒在可见场景结束。",
+      "name": "Theme Resolution",
+      "visual": "Maintains exhausted seated posture, retaining V4 landscape camera and scene; after HUD exits, two-line closing copy fades in, and 16s ends on the visible scene.",
       "on_screen": "A better tomorrow begins with one small / choice tonight."
     }
   ],
@@ -67,7 +67,7 @@
     "pickup_end": 11.94
   },
   "ending_adaptation": "One character keeps the charged phone but misses the call from exhaustion. This preserves the source night-before/morning-consequence theme without restoring its two-character comparison.",
-  "source_reference": "historical-references/优质火柴人参考视频/videoplayback (1).mp4",
+  "source_reference": "historical-references/quality-stickman-reference-video/videoplayback (1).mp4",
   "reused": "Original AAC and all approved composition/acting after local contact repair; original encoded video frame250 onward retained in delivered revision.",
   "clock_keys": [
     [

@@ -1,4 +1,4 @@
-# B6 · 动感 Meme 风 / Dynamic Meme Animation
+# B6 · Dynamic Meme Animation
 
 Use this module inside **directing-stickman-videos**. B6 is not a new Skill, B5 presenter layout, a video-model preset or a promise of a one-click 1:1 replica. It combines deliberately imperfect painted meme characters, soft light, large layered environments and code-directed acting/camera work. Changing the story or cast must preserve the drawing grammar, not Victor's identity.
 

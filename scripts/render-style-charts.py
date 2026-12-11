@@ -24,7 +24,7 @@ def render(rows, language, regular_font, bold_font, destination):
     width, header, divider = 940, 50, 194
     ink, muted, border = "#1f2328", "#404953", "#d0d7de"
     x = divider + 20
-    fit_label = "适合题材  " if language == "zh-CN" else "Good for  "
+    fit_label = "Good for  "
     measure = ImageDraw.Draw(Image.new("RGB", (1, 1)))
     layout = []
     for style, name, blurb, topics in rows:
@@ -40,7 +40,7 @@ def render(rows, language, regular_font, bold_font, destination):
     chart = Image.new("RGB", (width, height), "white")
     draw = ImageDraw.Draw(chart)
     draw.rectangle((0, 0, width, header), fill="#f0f3f6")
-    headings = ("预览", "画风") if language == "zh-CN" else ("Preview", "Style")
+    headings = ("Preview", "Style")
     for label_x, label in zip((16, x), headings):
         draw.text((label_x, header // 2), label, font=bold_font, fill=ink, anchor="lm")
 

@@ -1,6 +1,6 @@
 {
   "reviewed_at": "2026-11-15T03:41:01.867017+00:00",
-  "source_mp4": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+  "source_mp4": "historical-project/outputs/B10-final-review-20261115/dark-portrait-two-line-caption-revision/dark-portrait-two-line-caption-revision.mp4",
   "source_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
   "scope": "Observed actual decoded frame samples and seven adjacent native join frames. Not a full1x visual review or final-audio listening pass.",
   "frames": [

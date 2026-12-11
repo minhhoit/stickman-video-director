@@ -1,10 +1,10 @@
-# Style 4 — Cozy Storytelling / 治愈故事风
+# Style 4 — Cozy Storytelling
 
 Date: 2026-10-14. This is a targeted extension of the existing director skill, not a new package or architecture redesign. Separate prior-art discovery is not applicable: the design comes from the owner's supplied visual references, Flow trials and explicit feedback. No upstream author branding, skill renaming or install-layout migration is introduced.
 
 ## User-approved direction
 
-- Full-color cartoon story environments with an expressive minimalist white-filled character; the owner rejected “hand-drawn” naming and chose 治愈故事风.
+- Full-color cartoon story environments with an expressive minimalist white-filled character; the owner rejected “hand-drawn” naming and chose Cozy Storytelling.
 - Each new ten-second segment normally enters a different story location. The accepted revised story used office → metro platform → outdoor cafe, with internal wide views, close-ups and lateral movement.
 - Character, important prop, direction and narrator provide continuity; different tables/backgrounds after planned scene changes are not errors. Single-location requests and approved callbacks remain supported.
 

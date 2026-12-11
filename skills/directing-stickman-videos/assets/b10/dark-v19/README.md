@@ -1,10 +1,10 @@
-# 深色竖屏 V19 · 两行结尾修订
+# Dark Portrait V19 · Two-Line Ending Revision
 
-本地代码修订，暂不发布。只调整13.90–16.00秒的结尾断行、排版；原 V18、已认可的画风与音轨原样保留。
+Local code revision, unpublished. Only adjusts line breaks and layout for the ending at 13.90–16.00s; original V18, approved visual style, and original audio track remain untouched.
 
-- [观看当前待审修订](reference.mp4)：9:16，1080×1920，16秒，60fps。
-- 结尾两行：`A better tomorrow begins` / `with one small choice tonight.`；保留原字号、金色重点及微动画。
-- 前750帧解码像素与V18一致，尾段210帧由局部代码渲染；原AAC编码负载保持一致。实际检查见 `revision-verification.json` 和上级 `review-evidence-20261115/`。
-- `source/` 含完整画面源码、原AAC、时间线、字体/OFL与重建方法。完整重建会重新编码，输出哈希须重新绑定。
+- [Watch Current Revision Pending Review](reference.mp4): 9:16, 1080×1920, 16s, 60fps.
+- Two-line ending: `A better tomorrow begins` / `with one small choice tonight.`; preserves original font size, gold emphasis, and micro-animation.
+- First 750 frames match V18 decoded pixels identically; final 210 frames are rendered locally from code; original AAC payload remains identical. Actual verification is in `revision-verification.json` and parent `review-evidence-20261115/`.
+- `source/` contains full visual source code, original AAC, timeline, font/OFL, and rebuild instructions. A full rebuild re-encodes the video and requires re-binding the output hash.
 
-局部编码帧核对通过，不等于全程1倍速观感与最终编码听审通过。用户对旧版的风格反馈不自动变成此修订全片认可。
+Passing partial encoded-frame checks does not equal passing full 1x normal-speed viewing or final encoded audio listening. Style feedback from the user on an older version does not automatically constitute full-film approval of this revision.

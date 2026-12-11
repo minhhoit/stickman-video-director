@@ -53,8 +53,8 @@ sections = {
     "style-catalog.md": {
         "## 2. Style 1: Classic Minimalist": "37d6137eac3272550250426f450034a57aa771d45c68c848c023600dc436a999",
         "### Character DNA Anchors (Anti-Deformation Lock)": "27debae2e35b933a21f5b31ea035e886bd9ed06ce557091d32bf2e0089211c94",
-        "### Sub-Style 2B: Cinematic Story (彩色故事风)": "c7ebb1ab9d9a7eddc2e9e0aeccea0bca9bb804ff0d16a0212061d9123fe1d1ae",
-        "## 5. Style 5: Historical Cartoon (历史卡通风)": "6a5b3f6dfdd4470a89b57ce165fcf802c5e6f34eb879fef073fc0680305a2239",
+        "### Sub-Style 2B: Cinematic Story": "15ec66f0d37fbec14cefea3bd925b2b16acd57541feba7c55ee8c07f5b869af1",
+        "## 5. Style 5: Historical Cartoon": "4a3de455f2210ff51adb3d47f8fd4a1412929316650921786bd3921ba773f31a",
     },
     "prehistoric-dark-comedy.md": {
         "## Fixed style, variable cast": "7a0aeeac78e9ed4c74d4b0079a807a17224ea818f0bab23b3225047c6394f0f6",
@@ -85,8 +85,8 @@ for name, headings in sections.items():
 # the exact Pacing bullet whose fixed ten-second requirement was superseded.
 catalog = (references / "style-catalog.md").read_text()
 frozen("2A scene, negatives and physical motion", bounded(
-    catalog, "### Sub-Style 2A: Modern Studio Tech (极简科技风)\n", "- **Pacing**:"),
-    "05d1ac8483eaea78af60b0603b8ea92f034e0fec6d93835493bc05ed42747f74")
+    catalog, "### Sub-Style 2A: Modern Studio Tech\n", "- **Pacing**:"),
+    "c6e5ec5ba5785cd18e6fc1a774116816bdf8de0d95a0b496495e20c965c1eac6")
 
 # The entry's A1–A5 content moved into a reference. Freeze its surviving anatomy,
 # palette, scene/continuity instructions and full Zeke identity independently of

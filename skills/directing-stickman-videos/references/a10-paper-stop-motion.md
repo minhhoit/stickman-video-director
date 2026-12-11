@@ -1,4 +1,4 @@
-# A10 · 纸艺定格风
+# A10 · Paper Stop-Motion
 
 Use the [shared Model Engine workflow](mode-execution-boundaries.md#a-unified-workflow) and [production and review contract](a-production-and-review.md) when A10 is selected. Apply the A10 gates below to the actual candidate before presenting it.
 
@@ -38,7 +38,7 @@ Submit only the checked text. Repeat preflight after any edit, including changes
 
 Frame the character's hand, contact points, the prop's starting state and the immediate result together in one uninterrupted shot for each story-critical interaction. Choose an angle that keeps the operating hand and the prop's moving part separately readable at playback speed. Describe the action in ordered beats and leave enough screen time for each cause and effect to register.
 
-For **《他把乌云晾了起来》**, keep the same cloud, clothespin and single pot with the original wilted flowers in view. Align the pot under the cloud so the route to the soil is visible. Show this sequence:
+For **"He Hung the Dark Cloud Out to Dry"**, keep the same cloud, clothespin and single pot with the original wilted flowers in view. Align the pot under the cloud so the route to the soil is visible. Show this sequence:
 
 1. The puppet visibly squeezes the clothespin handle, positions the cloud, then lets the jaws close on it.
 2. The puppet releases the handle and takes its hands away. The same cloud stays clipped to the line.

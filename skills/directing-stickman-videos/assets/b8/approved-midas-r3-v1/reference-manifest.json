@@ -6,7 +6,7 @@
   "duration_seconds": 20,
   "user_visual_feedback": {
     "date": "2026-11-13",
-    "quote": "哇，这个效果好多了，所以不要让我一遍遍说嘛，这个才应该是标准",
+    "quote": "Whoa, this effect is way better—don't make me repeat myself over and over, this is what the standard should be",
     "scope": "Visual effect and drawing family of this exact trial; no inferred listening approval, new-story production or publication authorization."
   },
   "limits": [
@@ -78,7 +78,7 @@
   ],
   "portrait_visual_feedback": {
     "date": "2026-11-13",
-    "quote": "这次好多了",
+    "quote": "Much better this time",
     "version": "midas-b8-portrait-v5.mp4",
     "sha256": "87f6a4297ed4cdd487620cdd8384bf40bfa1ddf6cb870ab3e4a4919b8873e6f9",
     "scope": "Positive visual feedback for this exact Midas portrait V5 version only. No inferred acceptance of Kingdom Without Dawn, independent listening, future multi-character films or publication."

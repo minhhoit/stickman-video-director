@@ -16,7 +16,7 @@ from typography import CARDS, title_transform
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT/'review'
-FILM = ROOT/'B10-先种下再等待-V3-竖屏预览.mp4'
+FILM = ROOT/'B10-plant-first-wait-after-V3-portrait-preview.mp4'
 
 def file_sha256(path):
     digest = hashlib.sha256()

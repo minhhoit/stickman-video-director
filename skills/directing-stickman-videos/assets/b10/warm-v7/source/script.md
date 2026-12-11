@@ -1,13 +1,13 @@
-# 《再看一条》声音与画面同步版
+# "Just One More" — Audio-Visual Sync Edition
 
-16秒竖屏，无配音；人物、场景沿用已建立的餐厅画风。
+16-second portrait, no voice-over; character and scene retain the established dining-room style.
 
-| 时间 | 字幕与动作 | 音乐、音效和画面反馈 |
+| Time | Captions & Action | Music, SFX & Visual Feedback |
 | --- | --- | --- |
-| 0–2秒 | **Just one more.** 已经在刷手机；手指滑动，人物轻点头。 | 轻快的木质拨奏与柔和键盘直接进入；指尖摩擦声贴着滑动，手机旁出现短动作线。 |
-| 2–4秒 | **Dinner won't wait.** 看向碗又回到手机；显示19:00、72°C，镜头推近。 | 字幕进入配轻敲音，镜头推进配很轻的空气声。音乐继续建立节奏。 |
-| 4–9.35秒 | **And one more. → And another. → Now dinner is cold.** 三次滑动让时钟跳到19:05、19:20、19:45，温度降到58、38、21°C；热气消失。 | 三次动作相隔一个音乐小节。滑动声、加速钟表声逐次增强，字幕和信息框随动作强调。饭凉时两音下落，鼓点收住；碰碗配轻微陶瓷声与冷色局部线。 |
-| 9.35–12.8秒 | **The next one / can wait.** 人物反应后扣手机，落桌后松手；双手碰到碗后端起。 | 衣料声跟随身体和手臂。10.24秒干净落桌声同步接触线、字幕强调。音乐短暂让位，再轻轻返回；11.18和11.38秒分别配握碗、端碗的陶瓷声。 |
-| 12.8–16秒 | **The feed can wait. / Your life can't.** 保持端碗姿势，手机留在桌上；文字最后0.5秒淡出。 | 暖色和弦在文案出现时解决，尾音与画面收尾；场景保留，无黑尾。 |
+| 0–2s | **Just one more.** Already scrolling on the phone; finger swipes, character gives a light nod. | Bright wooden plucks and soft keys enter directly; fingertip friction aligns with swipe, short motion lines appear beside phone. |
+| 2–4s | **Dinner won't wait.** Glances toward the bowl then back to the phone; displays 19:00 and 72°C as camera pushes in. | Caption entrance pairs with a light tap, camera push-in pairs with gentle air movement. Music continues building rhythm. |
+| 4–9.35s | **And one more. → And another. → Now dinner is cold.** Three swipes jump clock to 19:05, 19:20, 19:45, temperature drops to 58, 38, 21°C; steam disappears. | Three actions spaced one musical bar apart. Swipe SFX and accelerating clock ticks intensify step by step; captions and info box emphasize on action. Two descending notes when dinner cools, drums drop out; touching bowl pairs with light ceramic tap and cool local lines. |
+| 9.35–12.8s | **The next one / can wait.** Character reacts and places phone face-down, releases hand; both hands touch and lift the bowl. | Cloth rustle follows torso and arm movement. Clean table-contact sound at 10.24s syncs with contact lines and caption emphasis. Music briefly ducks, then gently returns; ceramic grip and lift sounds align at 11.18s and 11.38s. |
+| 12.8–16s | **The feed can wait. / Your life can't.** Holds bowl-lifting posture while phone stays on table; text fades out over final 0.5s. | Warm chord resolves as closing copy appears, tail resonates with ending frame; scene remains visible with no black tail. |
 
-时间点以 `timeline.json` 为准，声音和画面读取同一组 `sync_cues`，避免靠手动估算对齐。字幕按语义分行，关键词柔和发光；不开全屏闪光，不加入镜头抖动。
+Timestamps follow `timeline.json`, with audio and visuals reading the same `sync_cues` set to avoid manual alignment guesswork. Captions break semantically with soft keyword glow; no full-screen flashes and no camera shake are added.

@@ -172,7 +172,7 @@ Start before your fear finishes the story.
 
 Use the master prompt in one generation. If Omni Flash has separate fields, put the narration in the voiceover field and the storyboard in the visual prompt field. Use a calm, warm neutral voice and enable automatic English subtitles.
 
-发布提示：成片含 AI 生成画面及 AI 配音时，请按发布平台要求添加生成合成内容标识。
+Publishing note: When the finished cut includes AI-generated visuals and AI voiceover, please add synthetic/AI-generated content labels as required by the publishing platform.
 ~~~~
 
 ### setup-3

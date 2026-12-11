@@ -4,7 +4,7 @@
 
 *Bridging the Gap* and *One Umbrella for Two* use excerpts of [Tiptoes by Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE), trimmed, faded and mixed under narration. See [the artist’s usage terms](https://www.thedarkpiano.com/faq).
 
-## The Fake Recharge / 虚假充电 — V29 and V30
+## The Fake Recharge — V29 and V30
 
 Music: TipToes by Myuu (Nicolas Gasparini) — https://www.youtube.com/watch?v=lJKeIzPzrWE
 
@@ -14,7 +14,7 @@ The artist's track page permits credited use. The official FAQ separately qualif
 
 Existing Foley credits and source links remain in [the V29 credit record](historical/landscape-v29/sound-credits.md). Those asset-specific credits are independent of the Myuu music finding.
 
-## The Ctrl+Z Button / 人生撤回按钮 — accepted landscape v2
+## The Ctrl+Z Button — accepted landscape v2
 
 No background music. Restrained undo/button effects are original project-local synthesis; the existing authorized narration is reused unchanged. See [audio contract](historical/ctrlz-v2/audio-contract.json).
 

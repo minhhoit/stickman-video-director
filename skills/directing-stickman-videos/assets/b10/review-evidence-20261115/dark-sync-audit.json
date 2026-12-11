@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-11-15T04:55:02.663573+00:00",
-  "objective": "对B10深色竖横两片及本地字幕修版做只读实际音轨/接触与来电帧时间证据核对。",
+  "objective": "Read-only audit of actual audio track, contact, and incoming-call frame timing evidence for the B10 dark portrait/landscape pair and the local caption revision.",
   "constraints": [
     "local-only",
     "no generation",
@@ -8,7 +8,7 @@
     "no full1x sensory listening approval from measurements"
   ],
   "stage": "objective_audio_visual_timing_audit_complete; final sensory listening pending",
-  "verdict": "未确证需要修改混音的声画错位、关键FX缺失或编码新增突刺；保留待感官听审，不能宣称整片视听验收通过。",
+  "verdict": "No confirmed audio-visual misalignment, missing key FX, or encoding-introduced spikes requiring a remix were found; keep pending sensory listening, and full-clip audiovisual acceptance cannot be claimed passed.",
   "files": {
     "dark-v18": {
       "path": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
@@ -31,7 +31,7 @@
       "full_scale_samples": 0
     },
     "portrait-caption-revision": {
-      "path": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+      "path": "historical-project/outputs/B10-final-review-20261115/dark-portrait-two-line-caption-revision/dark-portrait-two-line-caption-revision.mp4",
       "sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
       "samples_per_channel": 768000,
       "duration_s": 16.0,
@@ -259,10 +259,10 @@
     }
   ],
   "source_chain": [
-    "V14原始本地程序合成：120 BPM G-major音乐、玻璃滑动/塑料插头/布料/被子轻碰/原创来电与未接UI音，低水平室内空气。make_audio.py、真实WAV与来源清单均在archive。",
-    "V15复用真实三分轨，末段13.84s起只给音乐增加原创G6 pad，延至17s，关键事件无重映射。",
-    "V16保留前16s，对最后20ms施加cos²音频边缘渐出，再AAC编码。三分轨按同样截断/边缘处理后与保存的16s master最大误差3.5763e-7。",
-    "V18复制原AAC；横屏V4也复用同一AAC，当前两行字幕修版亦相同。三个实际文件的AAC payload与解码PCM双重hash一致。"
+    "V14 original local procedural synthesis: 120 BPM G-major music, glass swipe / plastic plug / cloth / soft quilt tap / original incoming-call and missed-call UI sounds, and low-level room tone. make_audio.py, real WAVs, and provenance manifest are all in archive.",
+    "V15 reuses the three real stems, adding only an original G6 pad to music from 13.84 s onward and extending to 17 s, with no remapping of key events.",
+    "V16 keeps the first 16 s, applies a cos² audio edge fade-out over the last 20 ms, and encodes to AAC. Applying the same truncation and edge fade to the three stems matches the saved 16 s master within 3.5763e-7 max error.",
+    "V18 copies the original AAC; landscape V4 also reuses the same AAC, as does the current two-line caption revision. Both AAC payload and decoded PCM hashes match across all three actual files."
   ],
   "source_duration_note": "V15 cues/stems are17s archival material; current16s comes from truncate-to16 plus20ms cosine-squared audio edge ramp. All six measured events are before12s and no timing remap was found.17s source cue duration must not be mistaken for current delivery duration.",
   "provenance_scope": "Archive describes original local procedural composition/FX with no external samples. Synth source, actual aligned stems, trim script and final master are present and cross-checked. This is a traceable local provenance chain, not an independent legal ownership judgment.",
@@ -270,8 +270,8 @@
     {
       "event": "charging connector/confirmation",
       "source_time_s": 1.6,
-      "observation": "两片1.50–1.85s原生连续帧显示手机降低、线缆显现及click文字；插接物理点被遮挡。",
-      "precision": "不能建立清晰的单帧插入锚点",
+      "observation": "Native consecutive frames from 1.50–1.85 s in both clips show the phone lowering, cable emerging, and 'click' text; the physical insertion point is occluded.",
+      "precision": "Cannot establish a clear single-frame insertion anchor",
       "evidence_paths": [
         "historical-project/work/b10-final-review-20261115/dark/dark-v18/plug-consecutive-board.jpg",
         "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/plug-consecutive-board.jpg"
@@ -280,8 +280,8 @@
     {
       "event": "phone lands on quilt",
       "source_time_s": 7.74,
-      "observation": "两片7.35–7.85s连续帧显示手机连续下落/旋转成水平并贴近被子，随后手撤走。7.7333/7.7500s跨越planned contact；没有观察到音轨整体延迟。",
-      "precision": "图像时间量化1/60s，柔软接触非清晰冲击点",
+      "observation": "Consecutive frames from 7.35–7.85 s in both clips show the phone continuously lowering/rotating horizontal near the quilt, followed by hand retraction. 7.7333/7.7500 s straddles planned contact; no global audio track lag was observed.",
+      "precision": "Visual timing quantized at 1/60 s; soft contact has no sharp impact instant",
       "evidence_paths": [
         "historical-project/work/b10-final-review-20261115/dark/dark-v18/drop-consecutive-board.jpg",
         "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/drop-consecutive-board.jpg"
@@ -290,8 +290,8 @@
     {
       "event": "screen off",
       "source_time_s": 8.06,
-      "observation": "两片n480/8.0000s仍见正在淡出的原屏幕，n482/8.0333s非常暗，n484/8.0667s视觉上熄灭；8.06s tick在淡灭末端。",
-      "precision": "观察区间8.0–8.1s；不声称tick感官可听",
+      "observation": "At n480/8.0000 s in both clips the fading screen is still visible, n482/8.0333 s is very dim, and n484/8.0667 s is visually off; the 8.06 s tick sits at the end of this fade-out.",
+      "precision": "Observation window 8.0–8.1 s; makes no claim that the tick is perceptually audible",
       "evidence_paths": [
         "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-screen-off-board.jpg",
         "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-screen-off-board.jpg"
@@ -300,8 +300,8 @@
     {
       "event": "incoming call",
       "source_time_s": 9.1,
-      "observation": "两片n546/9.1000s仍黑屏，n547/9.1167s首次在本组相邻帧见绿色来电UI与振动线；9.2s见BZZZ。",
-      "precision": "视觉相对声源设计起点≤16.7ms；未进行完整1×听看",
+      "observation": "At n546/9.1000 s in both clips the screen is still dark; n547/9.1167 s first shows the green incoming-call UI and vibration lines in this adjacent-frame set; BZZZ appears at 9.2 s.",
+      "precision": "Visual onset within <=16.7 ms of source audio cue start; full 1x watch/listen not performed",
       "evidence_paths": [
         "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-incoming-board.jpg",
         "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-incoming-board.jpg"
@@ -310,8 +310,8 @@
     {
       "event": "missed call",
       "source_time_s": 11.15,
-      "observation": "两片n668/11.1333s仍绿色，n669/11.1500s为红色未接UI；源下行提示音起点11.15s。",
-      "precision": "所查原生帧的状态切换与源cue时刻相符",
+      "observation": "At n668/11.1333 s in both clips the UI is still green, and n669/11.1500 s shows the red missed-call UI; source descending chime starts at 11.15 s.",
+      "precision": "State switch in examined native frames aligns with the source cue time",
       "evidence_paths": [
         "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-missed-board.jpg",
         "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-missed-board.jpg"
@@ -320,8 +320,8 @@
     {
       "event": "hand contact",
       "source_time_s": 11.18,
-      "observation": "两片11.05–11.35s连续帧见手靠近手机/即将抬起；未接来电状态已经出现，精确接触点受遮挡。",
-      "precision": "细小接触点不能单帧确证；声音又与未接提示重叠",
+      "observation": "Consecutive frames from 11.05–11.35 s in both clips show the hand approaching the phone and about to lift; missed-call state is already active, and the exact contact point is occluded.",
+      "precision": "Subtle contact point cannot be certified from a single frame; sound also overlaps the missed-call chime",
       "evidence_paths": [
         "historical-project/work/b10-final-review-20261115/dark/dark-v18/contact-consecutive-board.jpg",
         "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/contact-consecutive-board.jpg"
@@ -332,26 +332,26 @@
     {
       "id": "DARK-SYNC-01",
       "severity": "no_confirmed_audio_repair_needed",
-      "finding": "在核查的实际音轨与真实分轨中，没有发现全局时移、关键FX整体丢失、满幅削波或与原始master显著不一致的新增数字突刺。六个局部窗口的最佳残差/FX时移均为0ms。该结论不表示感官音质或所有单独子声源可辨性通过。",
-      "action": "保留原混音；无需仅凭cue表重新混音。"
+      "finding": "Across the audited actual audio tracks and real stems, no global time shift, wholesale missing key FX, full-scale clipping, or newly introduced digital spikes significantly diverging from the original master were found. Best residual-to-FX lag was 0 ms across all six local windows. This conclusion does not mean perceptual sound quality or individual sub-source audibility passed.",
+      "action": "Keep the original mix; no need to remix solely based on the cue sheet."
     },
     {
       "id": "DARK-SYNC-02",
       "severity": "perceptual_review_pending",
-      "finding": "8.06s熄屏tick的FX能量约-47.41dBFS RMS，整个混音约-29.95dBFS RMS；11.18s手触声与11.15s未接来电旋律重叠。聚合FX波形一致不证明这些细声在手机外放中分别清楚可辨。",
-      "action": "最终MP4以正常音量完整1×播放，再单独听8.0–8.2s和11.1–11.4s；无确证前不提高增益。"
+      "finding": "The 8.06 s screen-off tick has FX energy around -47.41 dBFS RMS against roughly -29.95 dBFS RMS for the full mix; the 11.18 s hand-touch sound overlaps the 11.15 s missed-call motif. Aggregate FX waveform match does not prove these subtle sounds are individually distinct on phone speakers.",
+      "action": "Play the final MP4 at normal volume at full 1x speed, then listen separately to 8.0–8.2 s and 11.1–11.4 s; do not raise gain without confirmation."
     },
     {
       "id": "DARK-SYNC-03",
       "severity": "visual_contact_evidence_limited",
-      "finding": "1.60s充电反馈与线缆显现相邻，但插入部位被被子/手臂遮挡。11.18s细小手指接触同样无法从轮廓准确定位；不能给精确物理接触同步盖章。",
-      "action": "保留原有DARK-ACT-02人工审片项；若正常速度仍读不出插接/触碰，再局部修接触动作，不能拿声音补偿不明动作。"
+      "finding": "The 1.60 s charging feedback sits adjacent to cable emergence, but the insertion site is occluded by the quilt/arm. Similarly, the subtle 11.18 s finger contact cannot be precisely pinned from silhouettes; exact physical contact sync cannot be stamped.",
+      "action": "Retain the existing DARK-ACT-02 manual review item; if plugging or touching remains unreadable at normal speed, locally fix the contact animation rather than using audio to compensate for unclear motion."
     },
     {
       "id": "DARK-META-01",
       "severity": "low_metadata_only",
-      "finding": "横屏source/timeline.json的resolution是1920×1080、ratio是16:9，但aspect_ratio仍残留9:16；animation/timeline.json是保留的竖屏来源资料。",
-      "action": "候选集成时可只修横屏主timeline的aspect_ratio字段，来源archive不必改；本次只读未修改。"
+      "finding": "Landscape source/timeline.json has resolution 1920x1080 and ratio 16:9, but aspect_ratio still retains 9:16; animation/timeline.json is preserved portrait source material.",
+      "action": "During candidate integration, only the aspect_ratio field in the main landscape timeline may be fixed, leaving source archives untouched; read-only here with no edits made."
     }
   ],
   "inputs": [
@@ -473,6 +473,6 @@
   "full_1x_visual_review_status": "not performed by this audit",
   "final_audio_listening_status": "pending; not performed by agent",
   "changes_performed": "Only reports, extracted frames, analysis script and energy chart written under followup/dark-sync plus this report pair. No original/candidate/package edited.",
-  "next_step": "root集成客观证据；最终MP4完整1×听看，重点8.06s弱tick、11.18s重叠触碰、结尾音乐自然度与手机外放平衡。未发现确定缺陷前保留已确认混音。",
+  "next_step": "Integrate objective evidence at root; run full 1x watch/listen on final MP4s focusing on the quiet 8.06 s tick, overlapping 11.18 s touch, ending music naturalness, and phone-speaker balance. Keep the confirmed mix unless a concrete defect is found.",
   "running_processes": []
 }

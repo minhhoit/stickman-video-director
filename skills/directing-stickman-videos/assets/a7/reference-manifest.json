@@ -1,6 +1,6 @@
 {
   "style_id": "A7",
-  "name_zh": "橡皮管动画风",
+  "name_zh": "Rubber Hose Animation",
   "name_en": "Rubber Hose Animation",
   "publication": "a7_director_mode",
   "prompt_lock": "approved-prompt-lock.json",
@@ -51,7 +51,7 @@
     "provenance_limit": "Bundled kitchen.jpg is a clean MV frame, not certified byte-identical to the saved Flow reference used in the two accepted tests; see validated-workflow.json"
   },
   "historical_showcase": {
-    "title": "烂奇迹",
+    "title": "Rotten Miracle",
     "sha256": "fe87ac87bea7399967fa70cf47e6db7c9b2e65a8c568feca7cf2c5f01ea86d63",
     "ratio": "16:9",
     "width": 1280,
@@ -63,11 +63,11 @@
     "existing_review": "Sampled frames and technical checks; no invented continuous viewing/listening pass",
     "status": "Retained in local project archive; replaced in README by user-selected A7.1/A7.2",
     "original_repo_relative_file": "assets/readme/style-7-rubber-hose.mp4",
-    "project_archive_relative_file": "work/a-flow-experiments-20261115/music25-lanqiji/v2-lyric-cut/烂奇迹_V2_歌词剧情版_720p.mp4",
+    "project_archive_relative_file": "work/a-flow-experiments-20261115/music25-lanqiji/v2-lyric-cut/Rotten_Miracle_V2_Lyric_Story_720p.mp4",
     "bundled_in_current_repo": false
   },
   "showcase": {
-    "title": "样片 1：乌云追逐",
+    "title": "Sample 1: Dark Cloud Chase",
     "repo_relative_file": "assets/readme/style-7-rubber-hose.mp4",
     "sha256": "0cc4c5e37a947d35fb3aabf0e18e2296b84d583588118f5a916f36825b9c64aa",
     "source_name": "A7.1.mp4",
@@ -83,7 +83,7 @@
   },
   "additional_showcases": [
     {
-      "title": "样片 2：雨中街头",
+      "title": "Sample 2: Street in the Rain",
       "repo_relative_file": "assets/readme/style-7-rubber-hose-2.mp4",
       "sha256": "8fdea675c52d21566d54877fd72b40ce364f184756353b08d913242215d358db",
       "source_name": "A7.2.mp4",

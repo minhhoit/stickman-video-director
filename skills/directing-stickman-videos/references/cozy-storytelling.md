@@ -1,4 +1,4 @@
-# Style 4 — Cozy Storytelling / 治愈故事风
+# Style 4 — Cozy Storytelling
 
 ## Visual identity
 

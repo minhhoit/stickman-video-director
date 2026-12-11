@@ -29,9 +29,9 @@ function wav(seed) {
   return Buffer.concat([header, audio]);
 }
 function fixture(t, sounds = 2) {
-  const base = fs.mkdtempSync(path.join(os.tmpdir(), 'B audio 测试 '));
+  const base = fs.mkdtempSync(path.join(os.tmpdir(), 'B audio test '));
   t.after(() => fs.rmSync(base, {recursive: true, force: true}));
-  const root = path.join(base, 'library 原始');
+  const root = path.join(base, 'library original');
   fs.mkdirSync(path.join(root, 'audio'), {recursive: true});
   fs.mkdirSync(path.join(root, 'licenses'));
   fs.mkdirSync(path.join(root, 'evidence'));
@@ -46,7 +46,7 @@ function fixture(t, sounds = 2) {
   }
   const save = () => fs.writeFileSync(path.join(root, 'catalog.json'), JSON.stringify(catalog, null, 2));
   save();
-  return {base, root, catalog, save, out: path.join(base, 'project 新目录', 'audio library')};
+  return {base, root, catalog, save, out: path.join(base, 'project new dir', 'audio library')};
 }
 function run(f, args, options = {}) {
   const result = spawnSync(process.execPath, [cli, ...args, '--library', f.root], {encoding: 'utf8', ...options});

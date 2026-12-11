@@ -1,4 +1,4 @@
-# B2 · Colorful Hand-Drawn / 彩色手绘风
+# B2 · Colorful Hand-Drawn
 
 Read after Autopilot and its shared production QA. This is an independent local illustration-and-micro-animation style, not B1 with a color filter, A6 or Flow video generation. A file/terminal-capable agent can author the scenes and render them with the bundled runtime. If a particular job needs an unavailable tool, explain the specific gap rather than substituting a different style.
 

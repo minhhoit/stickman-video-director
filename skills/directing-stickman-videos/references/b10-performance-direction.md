@@ -1,77 +1,77 @@
-# B10：生活哲思风—动作、步态与镜头标准
+# B10: Slice of Life — Performance, Gait, and Camera Standards
 
-本文件是 [制作标准](b10-scene-storytelling.md) 与 [六项验收](b10-scene-storytelling-acceptance.md) 的必读补充，横竖屏、所有语言及新场景均适用。采用已确认雨站 V3 的动作方法，以及种植 V3 的全身演出、镜头、醒目短字幕与直观时间流逝方法；不把这些故事、色调、步幅或时间点作为通用模板。已确认画风仍是柔白实心人物、统一二维插画空间、克制光影；可以设计许多场景和颜色。
+This document is a required companion to [Production Standards](b10-scene-storytelling.md) and [Six-Gate Acceptance](b10-scene-storytelling-acceptance.md), applying to both portrait and landscape, all languages, and new scenes. It adopts the motion approach from the approved Rain Station V3 and the full-body acting, camera, bold short captions, and intuitive time-passage approach from Seed V3—without treating those specific stories, palettes, stride lengths, or timestamps as universal templates. The approved style remains softly luminous solid white characters, a unified 2D illustrated space, and restrained lighting; many scenes and color palettes can be designed.
 
-## 先演清楚故事，再加装饰动效
+## Act Out the Story First, Then Add Decorative Motion
 
-每段先写「触发 → 准备 → 身体/道具动作或接触 → 可见后果 → 反应/选择 → 回位」，再排字幕、镜头和声音。相邻段可共同完成一条因果链，不为填字段硬加动作。角色停下观察、犹豫或承受后果可以成立，但要在画面中有具体对象和故事理由；不能用常驻呼吸、字幕变化、计数器或全局缩放充当故事进展。
+For each segment, write `trigger → preparation → body/prop action or contact → visible consequence → reaction/choice → recovery` first, then plan captions, camera, and sound. Adjacent segments may jointly complete one causal chain; never force extra motion just to fill fields. A character pausing to observe, hesitate, or absorb a consequence is valid when it has a concrete object and story reason on screen; never use idle breathing, caption changes, counters, or global zoom as a substitute for story progress.
 
-- 失败、错过、疼痛、放弃与重新选择都要改变身体姿态、道具状态或空间关系。文字拿掉后，主要事件仍应看得懂。
-- 重复行为必须带来递进结果；反应有速度差、重量和停顿，不把所有关键帧均匀慢漂。
-- 为关键动作预留准备、接触、结果的可读时间。接触前后保持连续因果，不靠切镜遮住不成立的姿态或瞬移。
-- 参考片没有音轨时，只据其画面研究演出与节奏，不推定其配乐或音效；本片仍须落实 B 模式完整声音规则。
+- Failures, misses, pain, giving up, and renewed choices must all alter body posture, prop state, or spatial relationships. Even with text removed, the main events should remain understandable.
+- Repeated actions must produce progressive results; reactions need speed contrast, weight, and pauses rather than drifting every keyframe at a uniform slow pace.
+- Reserve readable time for preparation, contact, and consequence in key actions. Maintain continuous causality before and after contact; never hide invalid poses or teleportation behind cuts.
+- When a reference clip has no audio track, study only its visual performance and pacing without assuming its score or SFX; your film must still implement the full Mode B sound rules.
 
-## 全身姿态、手臂与道具
+## Full-Body Posture, Arms, and Props
 
-1. **先设计完整姿态。** 先画关键姿势的头、肩、躯干、骨盆、膝与足，再解算必要的手/脚接触。固定骨长只是基础，动作意图、重心、轮廓与关节走向也必须自然。不能只给手腕几个坐标，再依赖 IK 自动补出全部演出。
-2. **接触目标必须可达。** 让人物身体靠近目标或调整姿势；不得静默夹紧超出臂长/腿长的目标，造成手未碰到物体、肢体拉伸或关节翻面。选择稳定肘/膝弯曲分支，连续插值角度，检查穿过角度边界时的路径。
-3. **胳膊有合理起止。** 手由髋侧、腿上、桌面等真实支撑/休息姿态出发，按准备—伸手—握持—使用—释放—回位演出。无事时自然回位，不长期架肘、僵直伸手或空挥。拿伞等持续任务可保持握持手，空闲手只作与重量相符的少量反向摆动。
-4. **物体服从实际接触。** 握持期间使用实际绘制手掌的变换和握持偏移；放开后才交给重力、桌面或其他真实支撑。遮挡关系明确，不能先松手后物体仍跟随，或手穿过物体后才出现接触音。
-5. **承重传到全身。** 坐姿有椅面，站姿有地面，抬物/后退/失衡有肩、骨盆和支撑腿配合；不能只移动前臂或脚，身体悬空不受力。
+1. **Design the complete pose first.** Draw the head, shoulders, torso, pelvis, knees, and feet for key poses first, then solve necessary hand/foot contacts. Fixed bone lengths are only the baseline; action intent, center of gravity, silhouette, and joint orientation must also look natural. Never supply only a few wrist coordinates and rely on IK to auto-fill the entire performance.
+2. **Contact targets must be reachable.** Move the character's body closer to the target or adjust posture; never silently clamp a target beyond arm/leg reach, causing hands to miss objects, limbs to stretch, or joints to flip. Choose stable elbow/knee bend branches, interpolate angles continuously, and check paths crossing angle boundaries.
+3. **Arms have natural starts and returns.** Hands start from real supported/resting poses—at the hips, on the lap, on a tabletop—and perform `prepare → reach → grip → use → release → return`. When idle, return naturally rather than holding elbows out, reaching stiffly, or waving in midair. Continuous tasks such as holding an umbrella may keep the gripping hand fixed while the free arm swings slightly in proportion to weight.
+4. **Objects obey actual contact.** During a hold, use the transform and grip offset of the actually drawn hand; only hand the object over to gravity, a tabletop, or another real support after release. Occlusion order must be clear—an object cannot keep following after release, nor can a contact sound play after the hand passes through the object.
+5. **Weight transfer reaches the whole body.** Seated poses rest on a chair surface, standing poses rest on the floor, and lifting, stepping back, or losing balance engages shoulders, pelvis, and supporting leg together; never move only a forearm or foot while the body floats weightlessly.
 
-将关键动作的完整准备、使用、可见后果与回位画出来。种植 V3 的犹豫收手、靠近、放种/按土、提壶/倾倒/放回和发现新叶，是不同的全身状态，不能简化成同一站姿上的手腕往返。新故事按自己的动作和物体重新设计。逐项辨认近手/远手、手掌/把手与物体前后层次；遮挡补绘须维护实际握持归属，不能用白色补片掩盖穿模或悬空。短距离靠近/退回同样要有真实支撑、离地与落脚，切近景前后保留关键承重状态，不靠裁掉脚来隐藏滑步。
+Draw the complete preparation, use, visible consequence, and recovery of key actions. Seed V3's hesitant hand withdrawal, stepping closer, placing/pressing the seed, lifting/pouring/setting down the watering can, and spotting the new sprout are distinct full-body states—not wrist oscillations on a single static stance. Redesign around your own actions and objects for new stories. Identify near/far hands, palm/handle, and front/back object layering item by item; occlusion paint-overs must preserve real grip ownership, never using white patches to hide clipping or floating. Short approaches and retreats also need real ground support, lift-off, and footfalls; preserve key weight-bearing states before and after close-up cuts rather than cropping feet to hide sliding.
 
-## 走路必须成为连续的承重过程
+## Walking Must Be a Continuous Weight-Bearing Process
 
-先标真实行走区间、支撑脚交替与落脚点，再建立连续 root/骨盆轨迹和腿部姿态。路径、速度、步幅、脚掌滚动与身体尺寸共同决定步态。雨站的谨慎小步仅是一个已确认例子；快走、负重、上下台阶应独立设计。
+Mark the actual walk interval, alternating support feet, and footfall points first, then build a continuous root/pelvis trajectory and leg poses. Path, speed, stride, foot roll, and body proportions jointly determine the gait. Rain Station's cautious small steps are only one approved example; brisk walking, carrying weight, and stairs must be designed independently.
 
-- **连续向前。** 正常连续行走的身体轨迹不在每半步、每次落脚或摆腿顶点重新归零速度。只在故事要求的起步、停步或真实障碍处加减速；禁止对每个落脚关键帧单独 ease-in/ease-out，形成走一步停一下。
-- **支撑与摆动分开。** 在世界/地面坐标检查支撑脚，连同镜头变换核验足底接触；不能用屏幕位置不动冒充贴地。支撑脚承重后再抬起，摆动脚有离地净空，穿过另一脚后落地，重心交给新支撑腿。不能双脚同时滑行、交叉缠腿或反复蹲跳。
-- **脚掌有滚动。** 按步态实现落地、脚掌承重和脚尖离地；脚尖离地时围绕实际脚尖转动。小心翼翼的平脚走法可以成立，但须有实际表演依据，不能所有步态都画成两块始终水平的滑板脚。
-- **膝和骨盆共同运动。** 适度屈膝吸收落地，身体经过支撑脚；不全程深蹲、不突然锁膝/翻膝、不让骨盆定死使腿被迫够地面。步幅、抬脚高度和节奏须符合角色、地面与情绪，不套固定角度或固定像素值。
-- **起步和收步完整。** 起步有重心转移；停止时速度与摆腿一起收住，双脚找到可承重的稳定姿势，手臂和上身随后安定。不能 root 已停、双腿仍走，或末帧突然折膝。
-- **同步实际落脚。** 落脚、溅水、地面影子与 Foley 对齐同一个真实接触时刻/位置。局部改步态先复用已确认音轨；只在接触确已改变时调整受影响 cue，不无故重配音乐。
+- **Continuous forward motion.** A normal continuous walk's body trajectory does not reset velocity to zero at every half-step, footfall, or swing apex. Accelerate/decelerate only for story-motivated starts, stops, or real obstacles; never apply individual ease-in/ease-out to every footfall keyframe, which creates a walk-stop-walk-stop stutter.
+- **Separate support from swing.** Check the support foot in world/ground coordinates along with camera transforms to verify sole contact; never fake grounding by keeping screen position static. The support foot lifts only after bearing weight; the swing foot clears the ground, passes the other leg, and lands to transfer weight to the new support leg. Never slide both feet together, tangle legs, or bounce repeatedly.
+- **Foot roll.** Implement heel/sole landing, weight-bearing flat foot, and toe-off per the gait, pivoting around the actual toe at toe-off. Cautious flat-footed steps can be valid when motivated by performance, but not every gait should look like two perpetually horizontal skateboards.
+- **Knees and pelvis move together.** Bend knees appropriately to absorb landing as the body passes over the support foot; avoid constant deep squatting, sudden knee locking/flipping, or freezing the pelvis so legs are forced to stretch toward the ground. Stride, lift height, and rhythm must fit the character, surface, and emotion—not fixed angles or pixel constants.
+- **Complete starts and stops.** Starts show weight shift; stops settle velocity and leg swing together as both feet find a stable weight-bearing stance, followed by arms and upper body settling. Never stop the root while legs keep walking, or snap knees bent on the final frame.
+- **Sync actual footfalls.** Align footfalls, splashes, ground shadows, and Foley to the exact same real contact time and position. For local gait fixes, reuse approved audio tracks first; only adjust affected cues when contacts actually changed, never re-scoring music unnecessarily.
 
-## 镜头与画面意义
+## Camera and Visual Meaning
 
-建立完整行动空间；当新信息、接触后果或角色选择值得看近时，再使用有限的推进、跟随、反应近景或细节插入，并回到可读空间关系。静镜头可以成立。镜头不能每秒漂移，也不能代替角色行动。人物始终是主视觉，背景有材质和空间层次但退后；不为填横屏增加无剧情房间或抢眼装饰。横竖屏分别安排动作路线、道具和字幕，不裁切关键关系。
+Establish the full action space; when new information, contact consequences, or character choices warrant a closer look, use limited push-ins, tracking, reaction close-ups, or detail inserts, then return to readable spatial relationships. Static shots are valid. The camera must not drift every second or substitute for character action. Characters remain the primary visual focus while backgrounds provide texture and spatial depth in the background; never add story-irrelevant rooms or distracting decor just to fill widescreen. Stage action paths, props, and captions natively for landscape and portrait without cropping key relationships.
 
-- **景别有具体任务。** 全景/全身镜头交代人物、支撑与目标；接触插入让观众看见手如何接近、使用、释放物体；后果/反应镜头让观众看见状态改变及人物如何回应。按本故事所需取舍，不强制每段套一轮景别，也不靠增加切镜数量制造节奏。
-- **推进与拉回有起止。** 用有限推进把注意力交给即将发生的事件，用拉回重新交代结果或空间；到位后安定可读。不能全片持续慢漂、无尽缩放，或用镜头动感抵消人物动作平淡。节奏差来自准备、执行、后果与反应的差别。
-- **切镜保留因果与方向。** 接触近景中仍能辨认手臂归属、目标和行动方向；落脚、放下、释放等关键状态不被切镜藏掉。回到较宽景别时人物、道具及支撑的位置连续，不靠镜头跳变修补动作。
+- **Shot sizes have specific jobs.** Wide/full shots establish character, support, and target; contact inserts show how hands approach, use, and release objects; consequence/reaction shots show state changes and how the character responds. Choose what the story needs rather than forcing every shot type per segment or inflating cut counts for artificial pacing.
+- **Push-ins and pull-backs have clear starts and stops.** Use limited push-ins to direct attention to an imminent event, and pull-backs to re-establish results or space; settle cleanly once in position. Avoid continuous slow drift, endless zooming, or using camera motion to mask flat character acting. Pacing contrast comes from preparation, execution, consequence, and reaction.
+- **Cuts preserve causality and direction.** Even in contact close-ups, arm ownership, target, and action direction remain readable; key states like footfalls, setting down, and releasing are not hidden by cuts. Returning to a wider shot keeps character, prop, and support positions continuous rather than patching motion with jump cuts.
 
-## 醒目的语义短字幕
+## Bold Semantic Short Captions
 
-字幕按语义与实际停顿断句，最多两行；保留短语、专名与修饰关系，长句先重选意群和时间安排，不能按固定字数/词数截断。无旁白是 B10 默认；BGM、动作音效和合理环境声仍需齐全。
+Break captions by semantic phrasing and natural pauses, up to two lines; keep phrases, proper nouns, and modifiers intact—re-chunk long sentences by meaning and timing rather than truncating at fixed character/word counts. No narration is the B10 default; BGM, action SFX, and appropriate ambience remain required.
 
-- 用简短当前语义、清楚的主副层次、足够字重与背景对比，让关键词比辅助词更醒目；强调跟随语义转折或实际动作节点。少量着色、克制描边/投影可保持白色人物之外的文字焦点，不把整句所有字同时放大、发光。
-- 换句有可感知的有限入场，关键词可作一次有限强调，随后安定阅读，再按语义退出。微动画必须在实际编码画面中看得见；参数存在、整句硬切或常驻抖动不能代替效果，也不为每个词强加弹跳。
-- 在手机实际显示尺寸查看目标语言的真实字形、字重、行距和关键词层次，核对入场极值、稳定帧及退出时不裁边、不遮人物和接触点。不能只看高分辨率预览，或只凭字体文件存在、文字框未越界判定清楚。其他语言保持同等可读性与动效质量，使用实际覆盖该语言的合规字体。
-- 种植 V3 在 1080 像素宽的竖片中采用约 72–128 px 的名义字号，作为这条片的主副比例示例；不是所有视频的固定字号，不限定字体、英语或种植故事。新片依目标语言、画幅、实际字形与手机观看结果排版，不能缩成细小字幕来迁就长文。
+- Use concise present-tense semantics, clear primary/secondary hierarchy, strong font weight, and background contrast so keywords stand out over helper words; tie emphasis to semantic turns or actual action beats. Restrained color accents and subtle outlines/shadows keep text focused without competing with white characters—never scale or glow every word at once.
+- Line changes need a perceptible, bounded entry; keywords may have one bounded emphasis before settling for reading and exiting semantically. Micro-animation must be visible in the actual encoded video; merely having parameters, hard-cutting full lines, or constant jitter does not count, nor should every word bounce.
+- Check the target language's actual glyphs, weights, line spacing, and keyword hierarchy at actual phone viewing size, verifying entry extremes, settled frames, and exits do not clip edges or cover characters and contact points. Do not rely solely on high-res previews or assume clarity just because a font file exists and a bounding box didn't overflow. Maintain equal legibility and motion quality across other languages using compliant fonts that actually cover those scripts.
+- Seed V3 uses ~72–128 px nominal font size on a 1080 px wide portrait frame as an example of primary/secondary ratio for that film—not a fixed size for all videos, nor restricted to English or the Seed story. Lay out new films by target language, aspect ratio, actual glyphs, and phone-size viewing results without shrinking long text into tiny subtitles.
 
-## 关键时间流逝必须大且直观
+## Key Time Passage Must Be Large and Intuitive
 
-当等待、累积或时间代价是剧情关键时，把时间提示作为观众必须看懂的叙事信息，放大到实际观看尺寸下可立即辨认，不能缩成角落里读不清的小 HUD。时间提示与场景/物体后果共同表达变化，不能只让数字翻动，或只叠一层微弱明暗滤镜。
+When waiting, accumulation, or time cost drives plot consequences, treat the time indicator as essential narrative information—large enough to read immediately at actual viewing size, never tucked into a tiny unreadable corner HUD. Express change jointly through time indicators and scene/object consequences rather than merely flipping numbers or overlaying a faint brightness filter.
 
-- 种植 V3 以醒目的 `DAY 1 → DAY 2 → DAY 3` 和三格进度明确先后，同时用有限的白昼—夜晚—清晨变化、太阳/月亮与相应环境状态说明流逝，再用出芽、长叶及人物反应兑现等待后的后果。文字信息与画面状态相互印证，日夜变化有清楚状态和终点，不循环闪烁。
-- 提示卡及太阳/月亮须与主字幕、人物头部、动作路线和关键道具分开；检查角色移动、俯身及入场/退出极值的全部占位，不能只看卡片出现时的一帧。环境改变时人物、手与关键物体仍清楚可读，时间信息不能遮住故事后果。
-- 新故事独立选择适合的时间单位、信息样式与环境/物体变化；不要求三天、三格进度、窗户、日夜更替或植物生长，更不照搬 V3 的持续时间、坐标或颜色。沿用的是“时间清楚可读、变化有序、后果可见”的质量要求。
+- Seed V3 uses a bold `DAY 1 → DAY 2 → DAY 3` and three-step progress to clarify sequence alongside finite day–night–morning shifts, sun/moon, and matching environmental states, then pays off the wait with sprouting, new leaves, and character reaction. Text info and visual state corroborate each other, and day/night transitions have clear states and endpoints without looping flicker.
+- Keep indicator cards and sun/moon elements separate from main captions, character heads, action paths, and key props; inspect full bounding areas across character movement, bending, and entry/exit extremes rather than checking only one frame when the card appears. Characters, hands, and key objects must remain readable as the environment shifts, and time indicators must never obscure story consequences.
+- New stories independently choose fitting time units, info styling, and environmental/object changes; three days, three-step bars, windows, day/night cycles, or plant growth are not required, and V3's durations, coordinates, or colors should not be copied verbatim. What carries over is the quality requirement: clear readable time, orderly change, and visible consequence.
 
-## 交付前必须留下的实际审片记录
+## Actual Review Records Required Before Delivery
 
-沿用六项 gate，不新增只勾选即可通过的技术清单。在 [模板](b10-scene-storytelling-review-template.json) 填写：
+Keep the six gates without adding a rubber-stamp technical checklist. Fill out [the template](b10-scene-storytelling-review-template.json):
 
-- `performance_review`：全片 1× 成片观察与覆盖证据；`events` 逐条记录起止、准备、动作、后果、回位/有理由的停顿、结论与覆盖整个事件的 1× 证据。每个 semantic beat 至少对应一条有效动作事件。
-- `locomotion_review`：有走动时 `pass` 且列出全部实际行走 `segments`，逐段记录重心/支撑转移、足底滚动、轨迹连续性、肢体自然度、起步收步与覆盖本段的 1× 成片证据。确无走动时才可 `not_applicable`，填写实际画面原因和正常速度证据，不能为规避审核删掉步行条目。
-- `camera_review`：全片景别/镜头清单、每镜信息动机、细节可读性与接触连续性，绑定整镜1×证据。
-- `captions.readability_review` 与各条字幕 `readability`：在实际手机视口记录真实字形的动画外接范围、主副层次、有限入场和稳定阅读区间；不能只声明字号。
-- `time_passage_review`：盘点实际时间/状态变化，适用时记录清楚的状态与单位、有限转换、环境和后果的呼应以及不遮挡检查；确无此类叙事才附全片证据说明不适用。
-- 所有证据绑定当前 MP4 的 SHA256、区间和具体观察。慢放、接触帧拼板、骨长/可达性、速度曲线、编码播放成功只能辅助定位；最后必须在正常速度下检查人物是否自然、有重量、是否讲清事件。缺项、失败、无证据或仅技术通过均不得通过完整性交付门禁。
+- `performance_review`: full-film 1× finished-cut observation and coverage evidence; `events` logs each item's start/end, preparation, action, consequence, recovery/motivated pause, verdict, and 1× evidence covering the entire event. Every semantic beat must map to at least one valid action event.
+- `locomotion_review`: `pass` when walking exists, listing all actual walking `segments` with per-segment weight/support transfer, foot roll, trajectory continuity, limb naturalness, start/stop, and 1× finished-cut evidence covering that segment. Only use `not_applicable` when there is genuinely no walking, with real on-screen reason and 1× evidence; never delete walk entries to bypass review.
+- `camera_review`: full-film shot/framing inventory, per-shot informational motivation, detail legibility, and contact continuity, bound to full-shot 1× evidence.
+- `captions.readability_review` and per-caption `readability`: record animated glyph bounding boxes, primary/secondary hierarchy, bounded entry, and stable reading intervals at an actual phone viewport—not just declared font sizes.
+- `time_passage_review`: inventory actual time/state changes; when applicable, record clear states and units, bounded transitions, environmental/consequence correlation, and non-occlusion checks; only mark `not_applicable` with full-film evidence when no such narrative exists.
+- Bind all evidence to the current MP4's SHA256, time ranges, and concrete observations. Slow-motion, contact strips, bone-length/reachability, velocity curves, and decode success are only diagnostic aids; final inspection must verify at 1× speed that characters look natural, carry weight, and communicate events clearly. Missing fields, failures, missing evidence, or technical-only passes block completeness delivery gates.
 
-校验器能拦截缺记录、无覆盖和错误状态，不能证明观察内容属实或判定艺术质量。不得编造审片、自动填通过，或把用户对雨站 V3、种植 V3 的画面认可当成新视频、其他场景、所有既有样片或最终音轨的批准。种植 V3 的视觉确认不替代最终编码音轨听审与各输出自己的六项审核。
+Validators catch missing records, coverage gaps, and invalid statuses, but cannot prove observations are truthful or judge artistic quality. Never fabricate reviews, auto-fill passes, or treat user visual approval of Rain Station V3 or Seed V3 as approval for new videos, other scenes, existing samples, or final audio tracks. Seed V3's visual confirmation does not substitute for final encoded audio listening or each output's own six-gate review.
 
-## 已确认的补充动作参考
+## Approved Supplemental Motion References
 
-[`performance-rain-v3/reference.mp4`](../assets/b10/performance-rain-v3/reference.mp4) 保留了已确认的完整姿态、连续步态、脚掌滚动和停步方法；源码、分轨与范围明确的用户反馈一并保存在该目录。研究方法后为新故事重新设计。原深色/暖色横竖样片及其音轨保留，主页样片不增加。补充参考并不清空原样片未完成的六项审核、最终编码听审或未来发布许可。
+[`performance-rain-v3/reference.mp4`](../assets/b10/performance-rain-v3/reference.mp4) preserves the approved full-body posture, continuous gait, foot roll, and stopping methods; source code, stems, and scoped user feedback are saved in that directory. Study the method and redesign for new stories. Original dark/warm portrait and landscape samples and their audio are preserved; homepage showcase slots do not increase. Supplemental references do not clear incomplete six-gate reviews, final encoded listening, or future publish permissions for other samples.
 
-[`performance-seed-v3/reference.mp4`](../assets/b10/performance-seed-v3/reference.mp4) 是已获用户视觉确认的种植 V3 补充参考，用于研究完整全身动作、真实支撑与握持归属、动机明确的景别变化、醒目语义短字幕和直观时间流逝。复用表达方法，不复用其文案、英语、种植故事或三天结构；其视觉确认不扩展成最终音轨听审通过或所有 B10 样片通过。
+[`performance-seed-v3/reference.mp4`](../assets/b10/performance-seed-v3/reference.mp4) is the visually user-approved Seed V3 supplemental reference for studying complete full-body acting, real support and grip ownership, motivated shot-size changes, bold semantic short captions, and intuitive time passage. Reuse the expressive method, not its copy, English text, seed story, or three-day structure; its visual confirmation does not extend to final audio-track listening approval or blanket approval of all B10 samples.

@@ -16,7 +16,7 @@
   "final_encoded_listening": "not_checked",
   "historical_provenance": {
     "music": {
-      "source": "historical-project/outputs/B10多场景10秒测试/01-rain/stems/music.wav",
+      "source": "historical-project/outputs/B10-multi-scene-10s-test/01-rain/stems/music.wav",
       "sha256": "abd3a39f8b967c77522dbf825434e7a38c7e48b53e8d40c5c90ffad60f5d067a",
       "origin": "Reused original local procedural B10 score",
       "third_party": false
