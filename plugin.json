@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "stickman-video-director",
   "displayName": "Stickman Video Director",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn topics, notes, articles, or scripts into finished 2D stickman & whiteboard animated MP4 videos across 20 visual styles (Model Engine A1-A10 & Code Engine B1-B10).",
   "author": {
     "name": "minhhoit",

@@ -12,7 +12,7 @@
       "name": "stickman-video-director",
       "source": "./",
       "description": "Turn topics, notes, articles, or scripts into finished 2D stickman & whiteboard animated MP4 videos across 20 visual styles (Model Engine A1-A10 & Code Engine B1-B10).",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "minhhoit",
         "url": "https://github.com/minhhoit"

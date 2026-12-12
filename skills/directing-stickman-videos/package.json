@@ -1,6 +1,6 @@
 {
   "name": "directing-stickman-videos-runtime",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Local Autopilot runtime inside the existing directing-stickman-videos Skill",
